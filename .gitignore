@@ -8,3 +8,4 @@ data/raw/**/*
 data/warehouse/*.db
 data/warehouse/*.sqlite
 .DS_Store
+/exports
