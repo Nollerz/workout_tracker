@@ -288,6 +288,7 @@ def _pull_daily_endpoints(
     existing: dict,
     pause_s: float = 0.7,
     include_steps_fallback: bool = False,
+    summaries_only: bool = False,
 ) -> dict:
     daily_summaries = dict(existing.get("daily_summaries", {}))
     steps_map = dict(existing.get("steps", {}))
@@ -304,7 +305,7 @@ def _pull_daily_endpoints(
         _fetch_chunked_endpoint(
             label="daily summaries",
             fetch_fn=client.get_daily_summaries,
-            normalize_fn=lambda r: _normalize_items(r, ("dailySummaries",)),
+            normalize_fn=lambda r: _normalize_items(r, ("data", "dailySummaries", "summaries")),
             target_map=daily_summaries,
             start_d=start_d,
             end_d=end_d,
@@ -317,6 +318,9 @@ def _pull_daily_endpoints(
             skip_on_400=False,
         )
         _checkpoint()
+
+        if summaries_only:
+            return _checkpoint()
 
         # 2. Optional daily steps fallback -- only needed if daily_summaries lacks totalSteps
         if include_steps_fallback:
@@ -341,7 +345,7 @@ def _pull_daily_endpoints(
         _fetch_chunked_endpoint(
             label="sleep summaries",
             fetch_fn=client.get_daily_sleep_summaries,
-            normalize_fn=lambda r: _normalize_items(r, ("dailySleepSummaries",)),
+            normalize_fn=lambda r: _normalize_items(r, ("data", "dailySleepSummaries")),
             target_map=sleep_map,
             start_d=start_d,
             end_d=end_d,
@@ -359,7 +363,7 @@ def _pull_daily_endpoints(
         _fetch_chunked_endpoint(
             label="weight measurements",
             fetch_fn=client.get_weight_measurements,
-            normalize_fn=lambda r: _normalize_items(r, ("dailyWeightSummaries", "dateWeightList")),
+            normalize_fn=lambda r: _normalize_items(r, ("data", "dailyWeightSummaries", "dateWeightList")),
             target_map=weight_map,
             start_d=start_d,
             end_d=end_d,
@@ -384,14 +388,17 @@ def sync_garmin(
     days: int | None = None,
     activities_only: bool = False,
     skip_activities: bool = False,
+    summaries_only: bool = False,
     include_steps_fallback: bool = False,
     key_file: str | None = None,
     pause_s: float = 0.7,
 ) -> dict:
     load_dotenv_file()
 
-    if activities_only and skip_activities:
-        raise ValueError("Cannot pass both --activities-only and --skip-activities.")
+    if activities_only and (skip_activities or summaries_only):
+        raise ValueError("Cannot combine --activities-only with --skip-activities or --summaries-only.")
+    if summaries_only:
+        skip_activities = True
 
     try:
         from garmin_personal_api import (
@@ -461,6 +468,7 @@ def sync_garmin(
                     existing_daily,
                     pause_s=pause_s,
                     include_steps_fallback=include_steps_fallback,
+                    summaries_only=summaries_only,
                 )
                 all_dates = (
                     set(daily_payload["daily_summaries"])
@@ -512,6 +520,11 @@ def main() -> None:
         help="Skip activities sync and pull daily biometric endpoints only.",
     )
     parser.add_argument(
+        "--summaries-only",
+        action="store_true",
+        help="Pull only daily summaries (steps + resting HR) and preserve existing activities, sleep, and weight.",
+    )
+    parser.add_argument(
         "--include-steps-fallback",
         action="store_true",
         help="Also pull the redundant daily steps endpoint (28d chunks, off by default).",
@@ -533,6 +546,7 @@ def main() -> None:
         days=args.days,
         activities_only=args.activities_only,
         skip_activities=args.skip_activities,
+        summaries_only=args.summaries_only,
         include_steps_fallback=args.include_steps_fallback,
         key_file=args.key_file,
         pause_s=args.pause,

@@ -227,12 +227,23 @@ def _parse_rhr(summary_item: dict | None) -> float | None:
 
 
 def _parse_steps(summary_item: dict | None, step_item: dict | None) -> int | None:
+    if isinstance(summary_item, dict):
+        movement = summary_item.get("movement")
+        if isinstance(movement, dict):
+            steps_obj = movement.get("steps")
+            if isinstance(steps_obj, dict) and steps_obj.get("value") is not None:
+                return to_int(steps_obj.get("value"))
+            if isinstance(steps_obj, (int, float)):
+                return to_int(steps_obj)
     for item in (summary_item, step_item):
         if not isinstance(item, dict):
             continue
         for k in ("totalSteps", "steps"):
-            if item.get(k) is not None:
-                return to_int(item.get(k))
+            val = item.get(k)
+            if isinstance(val, dict) and val.get("value") is not None:
+                return to_int(val.get("value"))
+            if val is not None and not isinstance(val, dict):
+                return to_int(val)
     return None
 
 
