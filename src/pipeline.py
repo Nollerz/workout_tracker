@@ -43,7 +43,10 @@ def run_pipeline(use_sample: bool = False, db_path: Path = DB_PATH) -> dict:
             _collect_files(RAW_DIR / "fitnotes", ("*.fitnotes", "*.db", "*.sqlite", "*.sqlite3", "*.csv")),
             conn,
         )
-        counts["liftosaur"] = ingest_liftosaur(_collect_csvs(RAW_DIR / "liftosaur"), conn)
+        counts["liftosaur"] = ingest_liftosaur(
+            _collect_files(RAW_DIR / "liftosaur", ("*.json", "*.csv")),
+            conn,
+        )
         counts["macrofactor"] = ingest_macrofactor(_collect_csvs(RAW_DIR / "macrofactor"), conn)
         counts["garmin_activities"] = ingest_garmin_activities(_collect_csvs(RAW_DIR / "garmin", "*activit*.csv"), conn)
         counts["garmin_daily"] = ingest_garmin_daily(_collect_csvs(RAW_DIR / "garmin", "*daily*.csv"), conn)
