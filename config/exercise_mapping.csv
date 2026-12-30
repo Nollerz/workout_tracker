@@ -1,46 +1,64 @@
 source_app,raw_exercise_name,canonical_exercise_id,canonical_exercise_name,primary_muscle,movement_pattern,equipment
 fitnotes,Hip Abduction (In),hip_adduction_machine,Hip Adduction Machine,adductors,isolation,machine
+liftosaur,Hip Adductor (Leverage Machine),hip_adduction_machine,Hip Adduction Machine,adductors,isolation,machine
 macrofactor,Hip Adduction (Machine),hip_adduction_machine,Hip Adduction Machine,adductors,isolation,machine
 fitnotes,Back Extension,back_extension,Back Extension,back,hinge,bodyweight
 fitnotes,Band Seated Cable Row,band_seated_row,Band Seated Row,back,horizontal_pull,band
 fitnotes,Barbell Row,barbell_bent_over_row,Barbell Bent-Over Row,back,horizontal_pull,barbell
 liftosaur,Bent Over Row,barbell_bent_over_row,Barbell Bent-Over Row,back,horizontal_pull,barbell
+liftosaur,Bent Over Row (Barbell),barbell_bent_over_row,Barbell Bent-Over Row,back,horizontal_pull,barbell
 macrofactor,Bent-Over Row (Barbell),barbell_bent_over_row,Barbell Bent-Over Row,back,horizontal_pull,barbell
 fitnotes,Barbell Shrug,barbell_shrug,Barbell Shrug,back,isolation,barbell
+liftosaur,Bent Over Row (Cable),cable_bent_over_row,Cable Bent-Over Row,back,horizontal_pull,cable
 fitnotes,Chin Up,chin_up,Chin-Up,back,vertical_pull,bodyweight
+liftosaur,Chin Up (Bodyweight),chin_up,Chin-Up,back,vertical_pull,bodyweight
 fitnotes,Dumbbell Pull Over,dumbbell_pullover,Dumbbell Pullover,back,isolation,dumbbell
 fitnotes,Hammer Strength Row,hammer_strength_row,Hammer Strength Row,back,horizontal_pull,machine
 fitnotes,High Cable Pull,high_cable_pull,High Cable Pull,back,horizontal_pull,cable
 fitnotes,High Cable Row,high_cable_row,High Cable Row,back,horizontal_pull,cable
+liftosaur,Incline Row (Dumbbell),incline_dumbbell_row,Incline Dumbbell Row,back,horizontal_pull,dumbbell
+liftosaur,Inverted Row (Bodyweight),inverted_row,Inverted Row,back,horizontal_pull,bodyweight
 fitnotes,Lat Pulldown,lat_pulldown,Lat Pulldown,back,vertical_pull,cable
+liftosaur,Lat Pulldown (Cable),lat_pulldown,Lat Pulldown,back,vertical_pull,cable
 macrofactor,Lat Pulldown (Cable),lat_pulldown,Lat Pulldown,back,vertical_pull,cable
 fitnotes,Parallel Hand Lat Pull Down,lat_pulldown_neutral_grip,Neutral-Grip Lat Pulldown,back,vertical_pull,cable
 fitnotes,Lat Pulldown Underhand,lat_pulldown_underhand,Underhand Lat Pulldown,back,vertical_pull,cable
+liftosaur,High Row (Leverage Machine),machine_high_row,Machine High Row,back,horizontal_pull,machine
 fitnotes,Low Row Machine,machine_low_row,Machine Low Row,back,horizontal_pull,machine
 fitnotes,Pendlay Row,pendlay_row,Pendlay Row,back,horizontal_pull,barbell
+liftosaur,Pendlay Row (Barbell),pendlay_row,Pendlay Row,back,horizontal_pull,barbell
 fitnotes,Power Clean,power_clean,Power Clean,back,olympic,barbell
 fitnotes,Pull Up,pull_up,Pull-Up,back,vertical_pull,bodyweight
 liftosaur,Pull Up,pull_up,Pull-Up,back,vertical_pull,bodyweight
+liftosaur,Pull Up (Bodyweight),pull_up,Pull-Up,back,vertical_pull,bodyweight
 macrofactor,Pull-Up,pull_up,Pull-Up,back,vertical_pull,bodyweight
 fitnotes,Pull Up Neutral Grip,pull_up_neutral_grip,Neutral-Grip Pull-Up,back,vertical_pull,bodyweight
 fitnotes,Seated Cable Row,seated_cable_row,Seated Cable Row,back,horizontal_pull,cable
+liftosaur,Seated Row (Cable),seated_cable_row,Seated Cable Row,back,horizontal_pull,cable
 fitnotes,One Arm Bent Over Row,single_arm_dumbbell_row,Single-Arm Dumbbell Row,back,horizontal_pull,dumbbell
+liftosaur,Bent Over One Arm Row (Dumbbell),single_arm_dumbbell_row,Single-Arm Dumbbell Row,back,horizontal_pull,dumbbell
 fitnotes,T-Bar Row,t_bar_row,T-Bar Row,back,horizontal_pull,barbell
 fitnotes,Band Curls,band_bicep_curl,Band Bicep Curl,biceps,isolation,band
 fitnotes,Band Hammer Curl,band_hammer_curl,Band Hammer Curl,biceps,isolation,band
 fitnotes,Band Overhand Curl,band_reverse_curl,Band Overhand Curl,biceps,isolation,band
 fitnotes,Barbell Curl,barbell_curl,Barbell Curl,biceps,isolation,barbell
+liftosaur,Bicep Curl (Barbell),barbell_curl,Barbell Curl,biceps,isolation,barbell
 fitnotes,Barbell Hammer Curl,barbell_hammer_curl,Barbell Hammer Curl,biceps,isolation,barbell
 fitnotes,21s,bicep_curl_21s,Bicep Curl 21s,biceps,isolation,ez_bar
 fitnotes,Cable Curl,cable_bicep_curl,Cable Bicep Curl,biceps,isolation,cable
+liftosaur,Bicep Curl (Cable),cable_bicep_curl,Cable Bicep Curl,biceps,isolation,cable
 fitnotes,Dumbbell Curl,dumbbell_bicep_curl,Dumbbell Bicep Curl,biceps,isolation,dumbbell
+liftosaur,Bicep Curl (Dumbbell),dumbbell_bicep_curl,Dumbbell Bicep Curl,biceps,isolation,dumbbell
 fitnotes,Dumbbell Concentration Curl,dumbbell_concentration_curl,Dumbbell Concentration Curl,biceps,isolation,dumbbell
 fitnotes,Dumbbell Hammer Curl,dumbbell_hammer_curl,Dumbbell Hammer Curl,biceps,isolation,dumbbell
+liftosaur,Hammer Curl (Dumbbell),dumbbell_hammer_curl,Dumbbell Hammer Curl,biceps,isolation,dumbbell
 fitnotes,Dumbbell Preacher Curl,dumbbell_preacher_curl,Dumbbell Preacher Curl,biceps,isolation,dumbbell
 fitnotes,EZ-Bar Curl,ez_bar_curl,EZ-Bar Curl,biceps,isolation,ez_bar
 fitnotes,EZ-Bar Preacher Curl,ez_bar_preacher_curl,EZ-Bar Preacher Curl,biceps,isolation,ez_bar
 fitnotes,Seated Incline Dumbbell Curl,incline_dumbbell_curl,Incline Dumbbell Curl,biceps,isolation,dumbbell
+liftosaur,Incline Curl (Dumbbell),incline_dumbbell_curl,Incline Dumbbell Curl,biceps,isolation,dumbbell
 fitnotes,Seated Machine Curl,machine_bicep_curl,Seated Machine Bicep Curl,biceps,isolation,machine
+liftosaur,Bicep Curl (Leverage Machine),machine_bicep_curl,Seated Machine Bicep Curl,biceps,isolation,machine
 fitnotes,Overhand Curl,overhand_curl,Overhand Curl,biceps,isolation,barbell
 fitnotes,Single Arm Cable Curl,single_arm_cable_curl,Single-Arm Cable Curl,biceps,isolation,cable
 fitnotes,Straight Bar Curl,straight_bar_curl,Straight Bar Curl,biceps,isolation,cable
@@ -52,9 +70,11 @@ fitnotes,Standing Calf Raise Machine,standing_calf_raise,Standing Calf Raise,cal
 fitnotes,band pec fly,band_chest_fly,Band Chest Fly,chest,isolation,band
 fitnotes,Flat Barbell Bench Press,barbell_bench_press,Barbell Bench Press,chest,horizontal_push,barbell
 liftosaur,Bench Press,barbell_bench_press,Barbell Bench Press,chest,horizontal_push,barbell
+liftosaur,Bench Press (Barbell),barbell_bench_press,Barbell Bench Press,chest,horizontal_push,barbell
 macrofactor,Bench Press (Barbell),barbell_bench_press,Barbell Bench Press,chest,horizontal_push,barbell
 fitnotes,Floor Press,barbell_floor_press,Floor Press,chest,horizontal_push,barbell
 fitnotes,Bent Over Cable Pec Fly,cable_chest_fly,Cable Chest Fly,chest,isolation,cable
+liftosaur,Chest Fly (Cable),cable_chest_fly,Cable Chest Fly,chest,isolation,cable
 fitnotes,Cable Flat Bench Press,cable_chest_press,Cable Chest Press,chest,horizontal_push,cable
 fitnotes,Decline Barbell Bench Press,decline_barbell_bench_press,Decline Barbell Bench Press,chest,horizontal_push,barbell
 fitnotes,Decline Pec Fly,decline_chest_fly,Decline Chest Fly,chest,isolation,dumbbell
@@ -62,17 +82,23 @@ fitnotes,Decline Dumbbell Press,decline_dumbbell_bench_press,Decline Dumbbell Be
 fitnotes,Slight Decline Dumbbell Chest Press,decline_dumbbell_bench_press,Decline Dumbbell Bench Press,chest,horizontal_push,dumbbell
 fitnotes,Dips,dips,Dips,chest,horizontal_push,bodyweight
 fitnotes,Flat Dumbbell Fly,dumbbell_chest_fly,Dumbbell Chest Fly,chest,isolation,dumbbell
+liftosaur,Chest Fly (Dumbbell),dumbbell_chest_fly,Dumbbell Chest Fly,chest,isolation,dumbbell
 fitnotes,Flat Dumbbell Bench Press,flat_dumbbell_bench_press,Flat Dumbbell Bench Press,chest,horizontal_push,dumbbell
 fitnotes,Hammer Strength Chest Press,hammer_strength_chest_press,Hammer Strength Chest Press,chest,horizontal_push,machine
+liftosaur,Chest Press (Leverage Machine),hammer_strength_chest_press,Hammer Strength Chest Press,chest,horizontal_push,machine
 fitnotes,High To Low Cable Pec Fly,high_to_low_cable_fly,High-to-Low Cable Fly,chest,isolation,cable
 fitnotes,Incline Barbell Bench Press,incline_barbell_bench_press,Incline Barbell Bench Press,chest,horizontal_push,barbell
+liftosaur,Incline Bench Press (Barbell),incline_barbell_bench_press,Incline Barbell Bench Press,chest,horizontal_push,barbell
 fitnotes,Incline Dumbbell Fly,incline_dumbbell_fly,Incline Dumbbell Fly,chest,isolation,dumbbell
 fitnotes,Incline Dumbbell Bench Press,incline_dumbbell_press,Incline Dumbbell Press,chest,horizontal_push,dumbbell
 liftosaur,Incline Bench Press,incline_dumbbell_press,Incline Dumbbell Press,chest,horizontal_push,dumbbell
+liftosaur,Incline Bench Press (Dumbbell),incline_dumbbell_press,Incline Dumbbell Press,chest,horizontal_push,dumbbell
+liftosaur,Incline Chest Press (Dumbbell),incline_dumbbell_press,Incline Dumbbell Press,chest,horizontal_push,dumbbell
 macrofactor,Incline Bench Press (Dumbbell),incline_dumbbell_press,Incline Dumbbell Press,chest,horizontal_push,dumbbell
 fitnotes,Incline Hammer Strength Chest Press,incline_hammer_strength_chest_press,Incline Hammer Strength Chest Press,chest,horizontal_push,machine
 fitnotes,Low Cable Pec Fly,low_to_high_cable_fly,Low-to-High Cable Fly,chest,isolation,cable
 fitnotes,Seated Machine Fly,machine_chest_fly,Machine Chest Fly,chest,isolation,machine
+liftosaur,Pec Deck (Leverage Machine),machine_chest_fly,Machine Chest Fly,chest,isolation,machine
 fitnotes,Push Up,push_up,Push-Up,chest,horizontal_push,bodyweight
 fitnotes,reverse grip flat bench press,reverse_grip_barbell_bench_press,Reverse-Grip Barbell Bench Press,chest,horizontal_push,barbell
 fitnotes,Smith Machine Flat Bench Press,smith_machine_bench_press,Smith Machine Bench Press,chest,horizontal_push,smith_machine
@@ -87,29 +113,38 @@ fitnotes,Decline Situp With Medicine Ball,decline_sit_up_medicine_ball,Decline S
 fitnotes,Hanging Knee Raise,hanging_knee_raise,Hanging Knee Raise,core,core,bodyweight
 fitnotes,Hanging Leg Raise,hanging_leg_raise,Hanging Leg Raise,core,core,bodyweight
 fitnotes,Incline Sit Up,incline_sit_up,Incline Sit-Up,core,core,bodyweight
+liftosaur,Flat Leg Raise (Bodyweight),lying_leg_raise,Lying Leg Raise,core,core,bodyweight
 fitnotes,Machine Twist,machine_torso_rotation,Machine Torso Twist,core,core,machine
 fitnotes,Pallof Press,pallof_press,Pallof Press,core,core,cable
 fitnotes,Reverse Crunch,reverse_crunch,Reverse Crunch,core,core,bodyweight
 fitnotes,Russian Twist,russian_twist,Russian Twist,core,core,bodyweight
 fitnotes,Side Bend,side_bend,Side Bend,core,core,dumbbell
+liftosaur,Side Bend (Dumbbell),side_bend,Side Bend,core,core,dumbbell
 fitnotes,Gym Ball Crunch,swiss_ball_crunch,Gym Ball Crunch,core,core,bodyweight
 fitnotes,Hip Thrust,barbell_hip_thrust,Barbell Hip Thrust,glutes,hinge,barbell
 fitnotes,Pull Through,cable_pull_through,Cable Pull-Through,glutes,hinge,cable
 fitnotes,Glute Kick Back,glute_kickback,Glute Kickback,glutes,isolation,cable
 fitnotes,Thigh Abduction (Out),hip_abduction_machine,Hip Abduction Machine,glutes,isolation,machine
+liftosaur,Hip Abductor (Leverage Machine),hip_abduction_machine,Hip Abduction Machine,glutes,isolation,machine
 macrofactor,Hip Abduction (Machine),hip_abduction_machine,Hip Abduction Machine,glutes,isolation,machine
 fitnotes,Sumo Deadlift,sumo_deadlift,Sumo Deadlift,glutes,hinge,barbell
 fitnotes,Deadlift,barbell_deadlift,Barbell Deadlift,hamstrings,hinge,barbell
+liftosaur,Deadlift (Barbell),barbell_deadlift,Barbell Deadlift,hamstrings,hinge,barbell
 fitnotes,Lying Leg Curl Machine,lying_leg_curl,Lying Leg Curl,hamstrings,isolation,machine
 fitnotes,Romanian Deadlift,romanian_deadlift,Romanian Deadlift,hamstrings,hinge,barbell
 liftosaur,Romanian Deadlift,romanian_deadlift,Romanian Deadlift,hamstrings,hinge,barbell
+liftosaur,Romanian Deadlift (Barbell),romanian_deadlift,Romanian Deadlift,hamstrings,hinge,barbell
 macrofactor,Romanian Deadlift (Barbell),romanian_deadlift,Romanian Deadlift,hamstrings,hinge,barbell
 fitnotes,Seated Leg Curl Machine,seated_leg_curl,Seated Leg Curl,hamstrings,isolation,machine
+liftosaur,Stiff Leg Deadlift (Barbell),stiff_leg_deadlift,Stiff-Leg Deadlift,hamstrings,hinge,barbell
 fitnotes,Barbell Back Squat,barbell_back_squat,Barbell Back Squat,quads,squat,barbell
 fitnotes,Barbell Squat,barbell_back_squat,Barbell Back Squat,quads,squat,barbell
 liftosaur,Squat,barbell_back_squat,Barbell Back Squat,quads,squat,barbell
+liftosaur,Squat (Barbell),barbell_back_squat,Barbell Back Squat,quads,squat,barbell
 macrofactor,Back Squat (Barbell),barbell_back_squat,Barbell Back Squat,quads,squat,barbell
 fitnotes,Barbell Front Squat,barbell_front_squat,Barbell Front Squat,quads,squat,barbell
+liftosaur,Front Squat (Barbell),barbell_front_squat,Barbell Front Squat,quads,squat,barbell
+liftosaur,Bulgarian Split Squat (Dumbbell),bulgarian_split_squat,Bulgarian Split Squat,quads,lunge,dumbbell
 fitnotes,Reverse Lunge,dumbbell_reverse_lunge,Dumbbell Reverse Lunge,quads,lunge,dumbbell
 liftosaur,Reverse Lunge,dumbbell_reverse_lunge,Dumbbell Reverse Lunge,quads,lunge,dumbbell
 macrofactor,Reverse Lunge (Dumbbell),dumbbell_reverse_lunge,Dumbbell Reverse Lunge,quads,lunge,dumbbell
@@ -119,18 +154,23 @@ fitnotes,Lunge,lunge,Lunge,quads,lunge,dumbbell
 fitnotes,Reverse Lunge Dynamic,reverse_lunge_dynamic,Dynamic Reverse Lunge,quads,lunge,bodyweight
 fitnotes,Bench Step Ups,step_up,Bench Step-Up,quads,lunge,dumbbell
 fitnotes,Trap Bar Deadlift,trap_bar_deadlift,Trap Bar Deadlift,quads,hinge,trap_bar
+liftosaur,Face Pull (Band),band_face_pull,Band Face Pull,shoulders,horizontal_pull,band
 fitnotes,Band Lateral Raise,band_lateral_raise,Band Lateral Raise,shoulders,isolation,band
 fitnotes,Band Overhead Press,band_overhead_press,Band Overhead Press,shoulders,vertical_push,band
 fitnotes,Band Rear Delt Raise,band_rear_delt_raise,Band Rear Delt Raise,shoulders,isolation,band
 fitnotes,Barbell Overhead Press,barbell_overhead_press,Barbell Overhead Press,shoulders,vertical_push,barbell
 fitnotes,Overhead Press,barbell_overhead_press,Barbell Overhead Press,shoulders,vertical_push,barbell
 liftosaur,Overhead Press,barbell_overhead_press,Barbell Overhead Press,shoulders,vertical_push,barbell
+liftosaur,Overhead Press (Barbell),barbell_overhead_press,Barbell Overhead Press,shoulders,vertical_push,barbell
 macrofactor,Overhead Press (Barbell),barbell_overhead_press,Barbell Overhead Press,shoulders,vertical_push,barbell
 fitnotes,Push Press,barbell_push_press,Barbell Push Press,shoulders,vertical_push,barbell
+liftosaur,Push Press (Barbell),barbell_push_press,Barbell Push Press,shoulders,vertical_push,barbell
 fitnotes,Cable External Rotation,cable_external_rotation,Cable External Rotation,shoulders,isolation,cable
 fitnotes,Cable Face Pull,cable_face_pull,Cable Face Pull,shoulders,horizontal_pull,cable
+liftosaur,Face Pull (Cable),cable_face_pull,Cable Face Pull,shoulders,horizontal_pull,cable
 fitnotes,Internal Rotation,cable_internal_rotation,Internal Rotation,shoulders,isolation,cable
 fitnotes,Cable Lateral Raise Leaning,cable_lateral_raise,Cable Lateral Raise,shoulders,isolation,cable
+liftosaur,Lateral Raise (Cable),cable_lateral_raise,Cable Lateral Raise,shoulders,isolation,cable
 fitnotes,Cable Machine Barbell Overhead Press,cable_overhead_press,Cable Overhead Press,shoulders,vertical_push,cable
 fitnotes,Cable Push Press,cable_push_press,Cable Push Press,shoulders,vertical_push,cable
 fitnotes,Rear Delt Cable Pull One Arm,cable_rear_delt_fly_single_arm,Single-Arm Cable Rear Delt Fly,shoulders,isolation,cable
@@ -138,14 +178,18 @@ fitnotes,Clean And Push,clean_and_push_press,Clean and Push Press,shoulders,olym
 fitnotes,Front And Lateral Raise,dumbbell_front_and_lateral_raise,Dumbbell Front and Lateral Raise,shoulders,isolation,dumbbell
 fitnotes,Front Dumbbell Raise,dumbbell_front_raise,Dumbbell Front Raise,shoulders,isolation,dumbbell
 fitnotes,Lateral Dumbbell Raise,dumbbell_lateral_raise,Dumbbell Lateral Raise,shoulders,isolation,dumbbell
+liftosaur,Lateral Raise (Dumbbell),dumbbell_lateral_raise,Dumbbell Lateral Raise,shoulders,isolation,dumbbell
 fitnotes,Rear Delt Dumbbell Raise,dumbbell_rear_delt_raise,Dumbbell Rear Delt Raise,shoulders,isolation,dumbbell
+liftosaur,Rear Delt Raise,dumbbell_rear_delt_raise,Dumbbell Rear Delt Raise,shoulders,isolation,dumbbell
 fitnotes,Hammer Strength Shoulder Press,hammer_strength_shoulder_press,Hammer Strength Shoulder Press,shoulders,vertical_push,machine
+liftosaur,Shoulder Press (Leverage Machine),hammer_strength_shoulder_press,Hammer Strength Shoulder Press,shoulders,vertical_push,machine
 fitnotes,Incline Lying Lateral Raise,incline_dumbbell_lateral_raise,Incline Lying Lateral Raise,shoulders,isolation,dumbbell
 fitnotes,Lateral Machine Raise,machine_lateral_raise,Machine Lateral Raise,shoulders,isolation,machine
 fitnotes,Rear Delt Machine Fly,machine_rear_delt_fly,Machine Rear Delt Fly,shoulders,isolation,machine
 fitnotes,Rear Delt Rows,rear_delt_row,Rear Delt Row,shoulders,horizontal_pull,dumbbell
 fitnotes,Seated Dumbbell Overhead Press,seated_dumbbell_overhead_press,Seated Dumbbell Overhead Press,shoulders,vertical_push,dumbbell
 fitnotes,Seated Dumbbell Press,seated_dumbbell_overhead_press,Seated Dumbbell Overhead Press,shoulders,vertical_push,dumbbell
+liftosaur,Shoulder Press (Dumbbell),seated_dumbbell_overhead_press,Seated Dumbbell Overhead Press,shoulders,vertical_push,dumbbell
 fitnotes,Smith Machine Overhead Press,smith_machine_overhead_press,Smith Machine Overhead Press,shoulders,vertical_push,smith_machine
 fitnotes,Band Tricep Extensions,band_tricep_extension,Band Tricep Extension,triceps,isolation,band
 fitnotes,Band Tricep Pull Downs,band_tricep_pushdown,Band Tricep Pushdown,triceps,isolation,band
@@ -153,8 +197,11 @@ fitnotes,Cable Overhead Triceps Extension,cable_overhead_tricep_extension,Cable 
 fitnotes,Rope Push Down,cable_rope_tricep_pushdown,Cable Rope Tricep Pushdown,triceps,isolation,cable
 fitnotes,Cable Tricep Pull Downs,cable_tricep_pushdown,Cable Tricep Pushdown,triceps,isolation,cable
 fitnotes,Tricep Pushdown,cable_tricep_pushdown,Cable Tricep Pushdown,triceps,isolation,cable
+liftosaur,Triceps Pushdown (Cable),cable_tricep_pushdown,Cable Tricep Pushdown,triceps,isolation,cable
 fitnotes,Close Grip Barbell Bench Press,close_grip_barbell_bench_press,Close-Grip Barbell Bench Press,triceps,horizontal_push,barbell
+liftosaur,Bench Press Close Grip (Barbell),close_grip_barbell_bench_press,Close-Grip Barbell Bench Press,triceps,horizontal_push,barbell
 fitnotes,Dumbbell Overhead Triceps Extension,dumbbell_overhead_tricep_extension,Dumbbell Overhead Tricep Extension,triceps,isolation,dumbbell
 fitnotes,Lying Triceps Extension,lying_tricep_extension,Lying Tricep Extension,triceps,isolation,ez_bar
 fitnotes,Seated Dip Machine,machine_dip,Seated Dip Machine,triceps,vertical_push,machine
 fitnotes,Parallel Bar Triceps Dip,tricep_dips,Parallel Bar Tricep Dip,triceps,vertical_push,bodyweight
+liftosaur,Triceps Dip (Bodyweight),tricep_dips,Parallel Bar Tricep Dip,triceps,vertical_push,bodyweight
