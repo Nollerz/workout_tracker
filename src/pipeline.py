@@ -17,6 +17,11 @@ def _collect_csvs(folder: Path, pattern: str = "*.csv") -> list[Path]:
         return []
     return sorted(folder.glob(pattern))
 
+def _collect_files(folder: Path, patterns: tuple[str, ...]) -> list[Path]:
+    if not folder.exists():
+        return []
+    matched = {p for pat in patterns for p in folder.glob(pat)}
+    return sorted(matched)
 
 def run_pipeline(use_sample: bool = False, db_path: Path = DB_PATH) -> dict:
     conn = get_connection(db_path)
@@ -34,7 +39,10 @@ def run_pipeline(use_sample: bool = False, db_path: Path = DB_PATH) -> dict:
         counts["fitbit_daily"] = ingest_fitbit_daily(_collect_csvs(SAMPLE_DIR, "fitbit_daily*.csv"), conn)
         counts["runna"] = ingest_runna(_collect_csvs(SAMPLE_DIR, "runna*.csv"), conn)
     else:
-        counts["fitnotes"] = ingest_fitnotes(_collect_csvs(RAW_DIR / "fitnotes"), conn)
+        counts["fitnotes"] = ingest_fitnotes(
+            _collect_files(RAW_DIR / "fitnotes", ("*.fitnotes", "*.db", "*.sqlite", "*.sqlite3", "*.csv")),
+            conn,
+        )
         counts["liftosaur"] = ingest_liftosaur(_collect_csvs(RAW_DIR / "liftosaur"), conn)
         counts["macrofactor"] = ingest_macrofactor(_collect_csvs(RAW_DIR / "macrofactor"), conn)
         counts["garmin_activities"] = ingest_garmin_activities(_collect_csvs(RAW_DIR / "garmin", "*activit*.csv"), conn)

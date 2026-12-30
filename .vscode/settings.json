@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "database": "${workspaceFolder:workout_tracker}/data/raw/fitnotes/FitNotes_Backup_2026_12_30_11_50_51.db",
+            "name": "db_fitnotes"
+        }
+    ]
+}
