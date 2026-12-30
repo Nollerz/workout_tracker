@@ -47,8 +47,14 @@ def run_pipeline(use_sample: bool = False, db_path: Path = DB_PATH) -> dict:
         counts["macrofactor"] = ingest_macrofactor(_collect_csvs(RAW_DIR / "macrofactor"), conn)
         counts["garmin_activities"] = ingest_garmin_activities(_collect_csvs(RAW_DIR / "garmin", "*activit*.csv"), conn)
         counts["garmin_daily"] = ingest_garmin_daily(_collect_csvs(RAW_DIR / "garmin", "*daily*.csv"), conn)
-        counts["fitbit_activities"] = ingest_fitbit_activities(_collect_csvs(RAW_DIR / "fitbit", "*activit*.csv"), conn)
-        counts["fitbit_daily"] = ingest_fitbit_daily(_collect_csvs(RAW_DIR / "fitbit", "*daily*.csv"), conn)
+        counts["garmin_activities"] = ingest_garmin_activities(
+            _collect_files(RAW_DIR / "garmin", ("*activit*.json", "*activit*.csv")),
+            conn,
+        )
+        counts["garmin_daily"] = ingest_garmin_daily(
+            _collect_files(RAW_DIR / "garmin", ("*daily*.json", "*daily*.csv")),
+            conn,
+        )
         counts["runna"] = ingest_runna(_collect_csvs(RAW_DIR / "runna"), conn)
 
     exercise_mapping = load_exercise_mapping(conn)
