@@ -1,0 +1,26 @@
+# Source precedence and deduplication configuration
+# Lower rank number = higher priority
+
+strength_session_precedence:
+  macrofactor: 1
+  liftosaur: 2
+  fitnotes: 3
+  garmin: 4
+  fitbit: 5
+
+running_session_precedence:
+  garmin: 1
+  fitbit: 2
+  runna: 3
+
+daily_metrics_precedence:
+  garmin: 1
+  fitbit: 2
+
+matching_rules:
+  strength_same_day_enrichment: true
+  run_distance_tolerance_pct: 0.12
+  run_time_window_minutes: 45
+  default_weekly_set_target_min: 10
+  default_weekly_set_target_max: 20
+  weekly_km_ramp_warning_pct: 15.0

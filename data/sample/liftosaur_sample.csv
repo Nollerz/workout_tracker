@@ -1,0 +1,2293 @@
+timestamp,exercise,set_number,weight_kg,reps,rpe,is_warmup
+2024-01-01 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-01-01 18:15:00,Bench Press,2,77.5,6,8.5,False
+2024-01-01 18:15:00,Bench Press,3,77.5,6,7.7,False
+2024-01-01 18:15:00,Bench Press,4,77.5,6,8.2,False
+2024-01-01 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-01-01 18:15:00,Overhead Press,2,47.5,8,8.4,False
+2024-01-01 18:15:00,Overhead Press,3,47.5,8,7.6,False
+2024-01-01 18:15:00,Overhead Press,4,47.5,8,7.8,False
+2024-01-01 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-01-01 18:15:00,Incline Bench Press,2,26.0,10,7.9,False
+2024-01-01 18:15:00,Incline Bench Press,3,26.0,10,8.9,False
+2024-01-01 18:15:00,Incline Bench Press,4,26.0,9,7.5,False
+2024-01-03 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-01-03 18:15:00,Bent Over Row,2,70.0,8,7.5,False
+2024-01-03 18:15:00,Bent Over Row,3,70.0,8,7.8,False
+2024-01-03 18:15:00,Bent Over Row,4,70.0,7,8.5,False
+2024-01-03 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-01-03 18:15:00,Pull Up,2,82.0,7,7.9,False
+2024-01-03 18:15:00,Pull Up,3,82.0,7,8.4,False
+2024-01-03 18:15:00,Pull Up,4,82.0,6,8.8,False
+2024-01-08 18:05:00,Bench Press,1,45.0,8,5.0,True
+2024-01-08 18:15:00,Bench Press,2,75.0,6,7.9,False
+2024-01-08 18:15:00,Bench Press,3,75.0,6,7.5,False
+2024-01-08 18:15:00,Bench Press,4,75.0,6,8.0,False
+2024-01-08 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-01-08 18:15:00,Overhead Press,2,47.5,8,7.9,False
+2024-01-08 18:15:00,Overhead Press,3,47.5,8,8.3,False
+2024-01-08 18:15:00,Overhead Press,4,47.5,8,8.5,False
+2024-01-08 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-01-08 18:15:00,Incline Bench Press,2,26.0,10,7.9,False
+2024-01-08 18:15:00,Incline Bench Press,3,26.0,10,8.5,False
+2024-01-08 18:15:00,Incline Bench Press,4,26.0,10,8.4,False
+2024-01-12 18:05:00,Squat,1,57.5,8,5.0,True
+2024-01-12 18:15:00,Squat,2,97.5,6,8.6,False
+2024-01-12 18:15:00,Squat,3,97.5,6,8.9,False
+2024-01-12 18:15:00,Squat,4,97.5,6,7.7,False
+2024-01-12 18:05:00,Romanian Deadlift,1,52.5,8,5.0,True
+2024-01-12 18:15:00,Romanian Deadlift,2,87.5,8,8.6,False
+2024-01-12 18:15:00,Romanian Deadlift,3,87.5,8,7.9,False
+2024-01-12 18:15:00,Romanian Deadlift,4,87.5,8,8.2,False
+2024-01-12 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-01-12 18:15:00,Reverse Lunge,2,18.0,10,8.1,False
+2024-01-12 18:15:00,Reverse Lunge,3,18.0,10,8.4,False
+2024-01-12 18:15:00,Reverse Lunge,4,18.0,9,7.7,False
+2024-01-15 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-01-15 18:15:00,Bench Press,2,77.5,6,8.5,False
+2024-01-15 18:15:00,Bench Press,3,77.5,6,8.5,False
+2024-01-15 18:15:00,Bench Press,4,77.5,6,7.9,False
+2024-01-15 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-01-15 18:15:00,Overhead Press,2,50.0,8,8.2,False
+2024-01-15 18:15:00,Overhead Press,3,50.0,8,8.5,False
+2024-01-15 18:15:00,Overhead Press,4,50.0,8,8.4,False
+2024-01-15 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-01-15 18:15:00,Incline Bench Press,2,26.0,10,8.9,False
+2024-01-15 18:15:00,Incline Bench Press,3,26.0,10,8.8,False
+2024-01-15 18:15:00,Incline Bench Press,4,26.0,9,8.7,False
+2024-01-17 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-01-17 18:15:00,Bent Over Row,2,72.5,8,7.8,False
+2024-01-17 18:15:00,Bent Over Row,3,72.5,8,8.2,False
+2024-01-17 18:15:00,Bent Over Row,4,72.5,7,8.7,False
+2024-01-17 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-01-17 18:15:00,Pull Up,2,82.0,7,8.1,False
+2024-01-17 18:15:00,Pull Up,3,82.0,7,8.1,False
+2024-01-17 18:15:00,Pull Up,4,82.0,7,8.1,False
+2024-01-19 18:05:00,Squat,1,55.0,8,5.0,True
+2024-01-19 18:15:00,Squat,2,92.5,6,8.6,False
+2024-01-19 18:15:00,Squat,3,92.5,6,7.5,False
+2024-01-19 18:15:00,Squat,4,92.5,6,9.0,False
+2024-01-19 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-01-19 18:15:00,Romanian Deadlift,2,90.0,8,7.6,False
+2024-01-19 18:15:00,Romanian Deadlift,3,90.0,8,8.3,False
+2024-01-19 18:15:00,Romanian Deadlift,4,90.0,7,8.4,False
+2024-01-19 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-01-19 18:15:00,Reverse Lunge,2,18.0,10,9.0,False
+2024-01-19 18:15:00,Reverse Lunge,3,18.0,10,8.6,False
+2024-01-19 18:15:00,Reverse Lunge,4,18.0,10,8.2,False
+2024-01-22 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-01-22 18:15:00,Bench Press,2,77.5,6,8.5,False
+2024-01-22 18:15:00,Bench Press,3,77.5,6,8.8,False
+2024-01-22 18:15:00,Bench Press,4,77.5,6,8.6,False
+2024-01-22 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-01-22 18:15:00,Overhead Press,2,45.0,8,8.5,False
+2024-01-22 18:15:00,Overhead Press,3,45.0,8,7.9,False
+2024-01-22 18:15:00,Overhead Press,4,45.0,8,8.6,False
+2024-01-22 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-01-22 18:15:00,Incline Bench Press,2,26.0,10,8.7,False
+2024-01-22 18:15:00,Incline Bench Press,3,26.0,10,8.0,False
+2024-01-22 18:15:00,Incline Bench Press,4,26.0,10,8.9,False
+2024-01-24 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-01-24 18:15:00,Bent Over Row,2,72.5,8,8.6,False
+2024-01-24 18:15:00,Bent Over Row,3,72.5,8,8.5,False
+2024-01-24 18:15:00,Bent Over Row,4,72.5,7,8.2,False
+2024-01-24 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-01-24 18:15:00,Pull Up,2,82.0,7,8.6,False
+2024-01-24 18:15:00,Pull Up,3,82.0,7,7.7,False
+2024-01-24 18:15:00,Pull Up,4,82.0,7,8.9,False
+2024-01-26 18:05:00,Squat,1,57.5,8,5.0,True
+2024-01-26 18:15:00,Squat,2,95.0,6,8.0,False
+2024-01-26 18:15:00,Squat,3,95.0,6,8.4,False
+2024-01-26 18:15:00,Squat,4,95.0,5,8.9,False
+2024-01-26 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-01-26 18:15:00,Romanian Deadlift,2,90.0,8,8.4,False
+2024-01-26 18:15:00,Romanian Deadlift,3,90.0,8,7.7,False
+2024-01-26 18:15:00,Romanian Deadlift,4,90.0,8,8.1,False
+2024-01-26 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-01-26 18:15:00,Reverse Lunge,2,18.0,10,8.6,False
+2024-01-26 18:15:00,Reverse Lunge,3,18.0,10,8.0,False
+2024-01-26 18:15:00,Reverse Lunge,4,18.0,10,7.8,False
+2024-01-29 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-01-29 18:15:00,Bench Press,2,77.5,6,8.9,False
+2024-01-29 18:15:00,Bench Press,3,77.5,6,7.6,False
+2024-01-29 18:15:00,Bench Press,4,77.5,6,7.7,False
+2024-01-29 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-01-29 18:15:00,Overhead Press,2,47.5,8,8.6,False
+2024-01-29 18:15:00,Overhead Press,3,47.5,8,8.8,False
+2024-01-29 18:15:00,Overhead Press,4,47.5,8,7.8,False
+2024-01-29 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-01-29 18:15:00,Incline Bench Press,2,26.0,10,8.6,False
+2024-01-29 18:15:00,Incline Bench Press,3,26.0,10,8.9,False
+2024-01-29 18:15:00,Incline Bench Press,4,26.0,10,8.8,False
+2024-01-31 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-01-31 18:15:00,Bent Over Row,2,70.0,8,7.9,False
+2024-01-31 18:15:00,Bent Over Row,3,70.0,8,7.7,False
+2024-01-31 18:15:00,Bent Over Row,4,70.0,7,8.6,False
+2024-01-31 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-01-31 18:15:00,Pull Up,2,82.0,7,8.6,False
+2024-01-31 18:15:00,Pull Up,3,82.0,7,7.5,False
+2024-01-31 18:15:00,Pull Up,4,82.0,7,8.4,False
+2024-02-02 18:05:00,Squat,1,57.5,8,5.0,True
+2024-02-02 18:15:00,Squat,2,95.0,6,8.8,False
+2024-02-02 18:15:00,Squat,3,95.0,6,8.5,False
+2024-02-02 18:15:00,Squat,4,95.0,6,8.5,False
+2024-02-02 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-02-02 18:15:00,Romanian Deadlift,2,92.5,8,8.1,False
+2024-02-02 18:15:00,Romanian Deadlift,3,92.5,8,7.7,False
+2024-02-02 18:15:00,Romanian Deadlift,4,92.5,7,8.2,False
+2024-02-02 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-02-02 18:15:00,Reverse Lunge,2,18.0,10,8.5,False
+2024-02-02 18:15:00,Reverse Lunge,3,18.0,10,8.3,False
+2024-02-02 18:15:00,Reverse Lunge,4,18.0,9,8.4,False
+2024-02-05 18:05:00,Bench Press,1,45.0,8,5.0,True
+2024-02-05 18:15:00,Bench Press,2,75.0,6,7.5,False
+2024-02-05 18:15:00,Bench Press,3,75.0,6,8.2,False
+2024-02-05 18:15:00,Bench Press,4,75.0,6,7.6,False
+2024-02-05 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-02-05 18:15:00,Overhead Press,2,47.5,8,8.4,False
+2024-02-05 18:15:00,Overhead Press,3,47.5,8,8.5,False
+2024-02-05 18:15:00,Overhead Press,4,47.5,7,7.9,False
+2024-02-05 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-02-05 18:15:00,Incline Bench Press,2,26.0,10,8.6,False
+2024-02-05 18:15:00,Incline Bench Press,3,26.0,10,7.6,False
+2024-02-05 18:15:00,Incline Bench Press,4,26.0,9,7.9,False
+2024-02-07 18:05:00,Bent Over Row,1,40.0,8,5.0,True
+2024-02-07 18:15:00,Bent Over Row,2,67.5,8,7.8,False
+2024-02-07 18:15:00,Bent Over Row,3,67.5,8,7.7,False
+2024-02-07 18:15:00,Bent Over Row,4,67.5,8,8.4,False
+2024-02-07 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-02-07 18:15:00,Pull Up,2,82.0,7,7.9,False
+2024-02-07 18:15:00,Pull Up,3,82.0,7,8.6,False
+2024-02-07 18:15:00,Pull Up,4,82.0,7,8.3,False
+2024-02-09 18:05:00,Squat,1,57.5,8,5.0,True
+2024-02-09 18:15:00,Squat,2,97.5,6,8.0,False
+2024-02-09 18:15:00,Squat,3,97.5,6,7.6,False
+2024-02-09 18:15:00,Squat,4,97.5,6,8.7,False
+2024-02-09 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-02-09 18:15:00,Romanian Deadlift,2,90.0,8,7.7,False
+2024-02-09 18:15:00,Romanian Deadlift,3,90.0,8,8.7,False
+2024-02-09 18:15:00,Romanian Deadlift,4,90.0,8,7.6,False
+2024-02-09 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-02-09 18:15:00,Reverse Lunge,2,18.0,10,9.0,False
+2024-02-09 18:15:00,Reverse Lunge,3,18.0,10,7.8,False
+2024-02-09 18:15:00,Reverse Lunge,4,18.0,10,8.7,False
+2024-02-12 18:05:00,Bench Press,1,45.0,8,5.0,True
+2024-02-12 18:15:00,Bench Press,2,75.0,6,8.1,False
+2024-02-12 18:15:00,Bench Press,3,75.0,6,8.7,False
+2024-02-12 18:15:00,Bench Press,4,75.0,6,8.1,False
+2024-02-12 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-02-12 18:15:00,Overhead Press,2,47.5,8,8.2,False
+2024-02-12 18:15:00,Overhead Press,3,47.5,8,8.2,False
+2024-02-12 18:15:00,Overhead Press,4,47.5,8,8.2,False
+2024-02-12 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-02-12 18:15:00,Incline Bench Press,2,26.0,10,7.9,False
+2024-02-12 18:15:00,Incline Bench Press,3,26.0,10,8.9,False
+2024-02-12 18:15:00,Incline Bench Press,4,26.0,10,8.6,False
+2024-02-14 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-02-14 18:15:00,Bent Over Row,2,70.0,8,8.3,False
+2024-02-14 18:15:00,Bent Over Row,3,70.0,8,7.7,False
+2024-02-14 18:15:00,Bent Over Row,4,70.0,7,7.8,False
+2024-02-14 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-02-14 18:15:00,Pull Up,2,82.0,7,8.7,False
+2024-02-14 18:15:00,Pull Up,3,82.0,7,7.5,False
+2024-02-14 18:15:00,Pull Up,4,82.0,7,8.3,False
+2024-02-16 18:05:00,Squat,1,57.5,8,5.0,True
+2024-02-16 18:15:00,Squat,2,97.5,6,8.2,False
+2024-02-16 18:15:00,Squat,3,97.5,6,7.9,False
+2024-02-16 18:15:00,Squat,4,97.5,5,8.4,False
+2024-02-16 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-02-16 18:15:00,Romanian Deadlift,2,90.0,8,8.1,False
+2024-02-16 18:15:00,Romanian Deadlift,3,90.0,8,8.9,False
+2024-02-16 18:15:00,Romanian Deadlift,4,90.0,8,8.9,False
+2024-02-16 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-02-16 18:15:00,Reverse Lunge,2,18.0,10,8.3,False
+2024-02-16 18:15:00,Reverse Lunge,3,18.0,10,8.8,False
+2024-02-16 18:15:00,Reverse Lunge,4,18.0,10,8.8,False
+2024-02-19 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-02-19 18:15:00,Bench Press,2,77.5,6,8.0,False
+2024-02-19 18:15:00,Bench Press,3,77.5,6,8.8,False
+2024-02-19 18:15:00,Bench Press,4,77.5,5,7.8,False
+2024-02-19 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-02-19 18:15:00,Overhead Press,2,50.0,8,7.6,False
+2024-02-19 18:15:00,Overhead Press,3,50.0,8,8.1,False
+2024-02-19 18:15:00,Overhead Press,4,50.0,8,8.9,False
+2024-02-19 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-02-19 18:15:00,Incline Bench Press,2,26.0,10,7.7,False
+2024-02-19 18:15:00,Incline Bench Press,3,26.0,10,7.8,False
+2024-02-19 18:15:00,Incline Bench Press,4,26.0,10,8.5,False
+2024-02-21 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-02-21 18:15:00,Bent Over Row,2,70.0,8,8.2,False
+2024-02-21 18:15:00,Bent Over Row,3,70.0,8,7.9,False
+2024-02-21 18:15:00,Bent Over Row,4,70.0,8,8.6,False
+2024-02-21 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-02-21 18:15:00,Pull Up,2,82.0,7,7.9,False
+2024-02-21 18:15:00,Pull Up,3,82.0,7,7.7,False
+2024-02-21 18:15:00,Pull Up,4,82.0,7,7.9,False
+2024-02-26 18:05:00,Bench Press,1,45.0,8,5.0,True
+2024-02-26 18:15:00,Bench Press,2,75.0,6,8.0,False
+2024-02-26 18:15:00,Bench Press,3,75.0,6,7.7,False
+2024-02-26 18:15:00,Bench Press,4,75.0,6,8.5,False
+2024-02-26 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-02-26 18:15:00,Overhead Press,2,47.5,8,8.7,False
+2024-02-26 18:15:00,Overhead Press,3,47.5,8,7.7,False
+2024-02-26 18:15:00,Overhead Press,4,47.5,8,8.7,False
+2024-02-26 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-02-26 18:15:00,Incline Bench Press,2,26.0,10,8.6,False
+2024-02-26 18:15:00,Incline Bench Press,3,26.0,10,8.4,False
+2024-02-26 18:15:00,Incline Bench Press,4,26.0,10,7.9,False
+2024-02-28 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-02-28 18:15:00,Bent Over Row,2,72.5,8,8.8,False
+2024-02-28 18:15:00,Bent Over Row,3,72.5,8,8.2,False
+2024-02-28 18:15:00,Bent Over Row,4,72.5,8,8.9,False
+2024-02-28 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-02-28 18:15:00,Pull Up,2,82.0,7,7.6,False
+2024-02-28 18:15:00,Pull Up,3,82.0,7,8.1,False
+2024-02-28 18:15:00,Pull Up,4,82.0,7,8.3,False
+2024-03-01 18:05:00,Squat,1,57.5,8,5.0,True
+2024-03-01 18:15:00,Squat,2,95.0,6,8.3,False
+2024-03-01 18:15:00,Squat,3,95.0,6,8.0,False
+2024-03-01 18:15:00,Squat,4,95.0,5,8.6,False
+2024-03-01 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-03-01 18:15:00,Romanian Deadlift,2,92.5,8,8.3,False
+2024-03-01 18:15:00,Romanian Deadlift,3,92.5,8,7.8,False
+2024-03-01 18:15:00,Romanian Deadlift,4,92.5,7,7.9,False
+2024-03-01 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-03-01 18:15:00,Reverse Lunge,2,18.0,10,7.6,False
+2024-03-01 18:15:00,Reverse Lunge,3,18.0,10,7.7,False
+2024-03-01 18:15:00,Reverse Lunge,4,18.0,10,8.9,False
+2024-03-04 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-03-04 18:15:00,Bench Press,2,77.5,6,8.3,False
+2024-03-04 18:15:00,Bench Press,3,77.5,6,8.7,False
+2024-03-04 18:15:00,Bench Press,4,77.5,5,7.9,False
+2024-03-04 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-03-04 18:15:00,Overhead Press,2,47.5,8,8.4,False
+2024-03-04 18:15:00,Overhead Press,3,47.5,8,8.7,False
+2024-03-04 18:15:00,Overhead Press,4,47.5,8,7.7,False
+2024-03-04 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-03-04 18:15:00,Incline Bench Press,2,26.0,10,7.8,False
+2024-03-04 18:15:00,Incline Bench Press,3,26.0,10,8.6,False
+2024-03-04 18:15:00,Incline Bench Press,4,26.0,10,8.9,False
+2024-03-06 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-03-06 18:15:00,Bent Over Row,2,72.5,8,7.6,False
+2024-03-06 18:15:00,Bent Over Row,3,72.5,8,7.9,False
+2024-03-06 18:15:00,Bent Over Row,4,72.5,7,7.7,False
+2024-03-06 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-03-06 18:15:00,Pull Up,2,82.0,7,8.4,False
+2024-03-06 18:15:00,Pull Up,3,82.0,7,7.5,False
+2024-03-06 18:15:00,Pull Up,4,82.0,7,8.9,False
+2024-03-08 18:05:00,Squat,1,57.5,8,5.0,True
+2024-03-08 18:15:00,Squat,2,97.5,6,8.8,False
+2024-03-08 18:15:00,Squat,3,97.5,6,8.1,False
+2024-03-08 18:15:00,Squat,4,97.5,6,8.7,False
+2024-03-08 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-03-08 18:15:00,Romanian Deadlift,2,90.0,8,7.7,False
+2024-03-08 18:15:00,Romanian Deadlift,3,90.0,8,7.8,False
+2024-03-08 18:15:00,Romanian Deadlift,4,90.0,7,7.7,False
+2024-03-08 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-03-08 18:15:00,Reverse Lunge,2,18.0,10,8.9,False
+2024-03-08 18:15:00,Reverse Lunge,3,18.0,10,8.0,False
+2024-03-08 18:15:00,Reverse Lunge,4,18.0,10,7.7,False
+2024-03-11 18:05:00,Bench Press,1,45.0,8,5.0,True
+2024-03-11 18:15:00,Bench Press,2,75.0,6,8.7,False
+2024-03-11 18:15:00,Bench Press,3,75.0,6,7.7,False
+2024-03-11 18:15:00,Bench Press,4,75.0,6,8.6,False
+2024-03-11 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-03-11 18:15:00,Overhead Press,2,45.0,8,7.7,False
+2024-03-11 18:15:00,Overhead Press,3,45.0,8,8.0,False
+2024-03-11 18:15:00,Overhead Press,4,45.0,7,8.7,False
+2024-03-11 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-03-11 18:15:00,Incline Bench Press,2,26.0,10,8.0,False
+2024-03-11 18:15:00,Incline Bench Press,3,26.0,10,8.2,False
+2024-03-11 18:15:00,Incline Bench Press,4,26.0,10,9.0,False
+2024-03-13 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-03-13 18:15:00,Bent Over Row,2,70.0,8,8.8,False
+2024-03-13 18:15:00,Bent Over Row,3,70.0,8,8.7,False
+2024-03-13 18:15:00,Bent Over Row,4,70.0,7,8.2,False
+2024-03-13 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-03-13 18:15:00,Pull Up,2,82.0,7,8.8,False
+2024-03-13 18:15:00,Pull Up,3,82.0,7,8.3,False
+2024-03-13 18:15:00,Pull Up,4,82.0,7,8.1,False
+2024-03-15 18:05:00,Squat,1,57.5,8,5.0,True
+2024-03-15 18:15:00,Squat,2,97.5,6,8.6,False
+2024-03-15 18:15:00,Squat,3,97.5,6,8.2,False
+2024-03-15 18:15:00,Squat,4,97.5,6,7.5,False
+2024-03-15 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-03-15 18:15:00,Romanian Deadlift,2,92.5,8,7.7,False
+2024-03-15 18:15:00,Romanian Deadlift,3,92.5,8,7.6,False
+2024-03-15 18:15:00,Romanian Deadlift,4,92.5,8,8.4,False
+2024-03-15 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-03-15 18:15:00,Reverse Lunge,2,18.0,10,7.8,False
+2024-03-15 18:15:00,Reverse Lunge,3,18.0,10,7.7,False
+2024-03-15 18:15:00,Reverse Lunge,4,18.0,10,8.1,False
+2024-03-18 18:05:00,Bench Press,1,45.0,8,5.0,True
+2024-03-18 18:15:00,Bench Press,2,75.0,6,7.6,False
+2024-03-18 18:15:00,Bench Press,3,75.0,6,8.4,False
+2024-03-18 18:15:00,Bench Press,4,75.0,6,7.5,False
+2024-03-18 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-03-18 18:15:00,Overhead Press,2,50.0,8,7.9,False
+2024-03-18 18:15:00,Overhead Press,3,50.0,8,8.3,False
+2024-03-18 18:15:00,Overhead Press,4,50.0,7,8.4,False
+2024-03-18 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-03-18 18:15:00,Incline Bench Press,2,26.0,10,8.6,False
+2024-03-18 18:15:00,Incline Bench Press,3,26.0,10,8.0,False
+2024-03-18 18:15:00,Incline Bench Press,4,26.0,10,8.5,False
+2024-03-20 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-03-20 18:15:00,Bent Over Row,2,72.5,8,8.8,False
+2024-03-20 18:15:00,Bent Over Row,3,72.5,8,7.9,False
+2024-03-20 18:15:00,Bent Over Row,4,72.5,7,8.2,False
+2024-03-20 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-03-20 18:15:00,Pull Up,2,82.0,7,8.8,False
+2024-03-20 18:15:00,Pull Up,3,82.0,7,7.6,False
+2024-03-20 18:15:00,Pull Up,4,82.0,7,8.8,False
+2024-03-22 18:05:00,Squat,1,57.5,8,5.0,True
+2024-03-22 18:15:00,Squat,2,97.5,6,8.8,False
+2024-03-22 18:15:00,Squat,3,97.5,6,8.7,False
+2024-03-22 18:15:00,Squat,4,97.5,6,8.2,False
+2024-03-22 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-03-22 18:15:00,Romanian Deadlift,2,90.0,8,8.2,False
+2024-03-22 18:15:00,Romanian Deadlift,3,90.0,8,7.8,False
+2024-03-22 18:15:00,Romanian Deadlift,4,90.0,8,7.6,False
+2024-03-22 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-03-22 18:15:00,Reverse Lunge,2,18.0,10,8.4,False
+2024-03-22 18:15:00,Reverse Lunge,3,18.0,10,8.0,False
+2024-03-22 18:15:00,Reverse Lunge,4,18.0,9,8.6,False
+2024-03-25 18:05:00,Bench Press,1,45.0,8,5.0,True
+2024-03-25 18:15:00,Bench Press,2,75.0,6,7.7,False
+2024-03-25 18:15:00,Bench Press,3,75.0,6,8.1,False
+2024-03-25 18:15:00,Bench Press,4,75.0,5,8.1,False
+2024-03-25 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-03-25 18:15:00,Overhead Press,2,50.0,8,8.2,False
+2024-03-25 18:15:00,Overhead Press,3,50.0,8,7.6,False
+2024-03-25 18:15:00,Overhead Press,4,50.0,8,8.5,False
+2024-03-25 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-03-25 18:15:00,Incline Bench Press,2,26.0,10,8.9,False
+2024-03-25 18:15:00,Incline Bench Press,3,26.0,10,8.2,False
+2024-03-25 18:15:00,Incline Bench Press,4,26.0,9,8.6,False
+2024-03-29 18:05:00,Squat,1,57.5,8,5.0,True
+2024-03-29 18:15:00,Squat,2,97.5,6,8.9,False
+2024-03-29 18:15:00,Squat,3,97.5,6,7.9,False
+2024-03-29 18:15:00,Squat,4,97.5,5,8.9,False
+2024-03-29 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-03-29 18:15:00,Romanian Deadlift,2,92.5,8,8.2,False
+2024-03-29 18:15:00,Romanian Deadlift,3,92.5,8,8.3,False
+2024-03-29 18:15:00,Romanian Deadlift,4,92.5,8,8.9,False
+2024-03-29 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-03-29 18:15:00,Reverse Lunge,2,18.0,10,8.2,False
+2024-03-29 18:15:00,Reverse Lunge,3,18.0,10,8.9,False
+2024-03-29 18:15:00,Reverse Lunge,4,18.0,10,8.7,False
+2024-04-01 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-04-01 18:15:00,Bench Press,2,77.5,6,9.0,False
+2024-04-01 18:15:00,Bench Press,3,77.5,6,8.4,False
+2024-04-01 18:15:00,Bench Press,4,77.5,5,8.7,False
+2024-04-01 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-04-01 18:15:00,Overhead Press,2,47.5,8,7.5,False
+2024-04-01 18:15:00,Overhead Press,3,47.5,8,8.8,False
+2024-04-01 18:15:00,Overhead Press,4,47.5,8,8.8,False
+2024-04-01 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-04-01 18:15:00,Incline Bench Press,2,26.0,10,8.5,False
+2024-04-01 18:15:00,Incline Bench Press,3,26.0,10,8.5,False
+2024-04-01 18:15:00,Incline Bench Press,4,26.0,10,8.1,False
+2024-04-03 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-04-03 18:15:00,Bent Over Row,2,72.5,8,7.6,False
+2024-04-03 18:15:00,Bent Over Row,3,72.5,8,8.2,False
+2024-04-03 18:15:00,Bent Over Row,4,72.5,8,7.5,False
+2024-04-03 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-04-03 18:15:00,Pull Up,2,82.0,7,7.9,False
+2024-04-03 18:15:00,Pull Up,3,82.0,7,8.1,False
+2024-04-03 18:15:00,Pull Up,4,82.0,6,8.2,False
+2024-04-05 18:05:00,Squat,1,57.5,8,5.0,True
+2024-04-05 18:15:00,Squat,2,95.0,6,7.5,False
+2024-04-05 18:15:00,Squat,3,95.0,6,7.5,False
+2024-04-05 18:15:00,Squat,4,95.0,6,8.8,False
+2024-04-05 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-04-05 18:15:00,Romanian Deadlift,2,95.0,8,8.3,False
+2024-04-05 18:15:00,Romanian Deadlift,3,95.0,8,8.6,False
+2024-04-05 18:15:00,Romanian Deadlift,4,95.0,8,7.8,False
+2024-04-05 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-04-05 18:15:00,Reverse Lunge,2,18.0,10,8.4,False
+2024-04-05 18:15:00,Reverse Lunge,3,18.0,10,8.1,False
+2024-04-05 18:15:00,Reverse Lunge,4,18.0,10,8.1,False
+2024-04-10 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-04-10 18:15:00,Bent Over Row,2,72.5,8,7.7,False
+2024-04-10 18:15:00,Bent Over Row,3,72.5,8,8.2,False
+2024-04-10 18:15:00,Bent Over Row,4,72.5,8,7.7,False
+2024-04-10 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-04-10 18:15:00,Pull Up,2,82.0,7,7.9,False
+2024-04-10 18:15:00,Pull Up,3,82.0,7,8.8,False
+2024-04-10 18:15:00,Pull Up,4,82.0,6,8.2,False
+2024-04-12 18:05:00,Squat,1,57.5,8,5.0,True
+2024-04-12 18:15:00,Squat,2,97.5,6,7.8,False
+2024-04-12 18:15:00,Squat,3,97.5,6,7.5,False
+2024-04-12 18:15:00,Squat,4,97.5,5,8.3,False
+2024-04-12 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-04-12 18:15:00,Romanian Deadlift,2,95.0,8,7.7,False
+2024-04-12 18:15:00,Romanian Deadlift,3,95.0,8,8.8,False
+2024-04-12 18:15:00,Romanian Deadlift,4,95.0,7,7.8,False
+2024-04-12 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-04-12 18:15:00,Reverse Lunge,2,18.0,10,8.0,False
+2024-04-12 18:15:00,Reverse Lunge,3,18.0,10,7.8,False
+2024-04-12 18:15:00,Reverse Lunge,4,18.0,10,8.9,False
+2024-04-15 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-04-15 18:15:00,Bench Press,2,77.5,6,8.1,False
+2024-04-15 18:15:00,Bench Press,3,77.5,6,7.8,False
+2024-04-15 18:15:00,Bench Press,4,77.5,6,8.8,False
+2024-04-15 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-04-15 18:15:00,Overhead Press,2,47.5,8,8.7,False
+2024-04-15 18:15:00,Overhead Press,3,47.5,8,8.2,False
+2024-04-15 18:15:00,Overhead Press,4,47.5,8,8.9,False
+2024-04-15 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-04-15 18:15:00,Incline Bench Press,2,26.0,10,7.9,False
+2024-04-15 18:15:00,Incline Bench Press,3,26.0,10,8.1,False
+2024-04-15 18:15:00,Incline Bench Press,4,26.0,10,8.8,False
+2024-04-17 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-04-17 18:15:00,Bent Over Row,2,72.5,8,7.9,False
+2024-04-17 18:15:00,Bent Over Row,3,72.5,8,8.4,False
+2024-04-17 18:15:00,Bent Over Row,4,72.5,8,8.8,False
+2024-04-17 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-04-17 18:15:00,Pull Up,2,82.0,7,7.6,False
+2024-04-17 18:15:00,Pull Up,3,82.0,7,8.8,False
+2024-04-17 18:15:00,Pull Up,4,82.0,7,8.6,False
+2024-04-19 18:05:00,Squat,1,57.5,8,5.0,True
+2024-04-19 18:15:00,Squat,2,95.0,6,8.6,False
+2024-04-19 18:15:00,Squat,3,95.0,6,7.9,False
+2024-04-19 18:15:00,Squat,4,95.0,6,8.1,False
+2024-04-19 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-04-19 18:15:00,Romanian Deadlift,2,95.0,8,8.3,False
+2024-04-19 18:15:00,Romanian Deadlift,3,95.0,8,8.0,False
+2024-04-19 18:15:00,Romanian Deadlift,4,95.0,8,8.1,False
+2024-04-19 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-04-19 18:15:00,Reverse Lunge,2,18.0,10,8.5,False
+2024-04-19 18:15:00,Reverse Lunge,3,18.0,10,8.2,False
+2024-04-19 18:15:00,Reverse Lunge,4,18.0,10,9.0,False
+2024-04-22 18:05:00,Bench Press,1,45.0,8,5.0,True
+2024-04-22 18:15:00,Bench Press,2,75.0,6,8.6,False
+2024-04-22 18:15:00,Bench Press,3,75.0,6,8.8,False
+2024-04-22 18:15:00,Bench Press,4,75.0,6,8.1,False
+2024-04-22 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-04-22 18:15:00,Overhead Press,2,47.5,8,8.2,False
+2024-04-22 18:15:00,Overhead Press,3,47.5,8,7.7,False
+2024-04-22 18:15:00,Overhead Press,4,47.5,8,8.4,False
+2024-04-22 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-04-22 18:15:00,Incline Bench Press,2,26.0,10,8.5,False
+2024-04-22 18:15:00,Incline Bench Press,3,26.0,10,9.0,False
+2024-04-22 18:15:00,Incline Bench Press,4,26.0,10,8.6,False
+2024-04-24 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-04-24 18:15:00,Bent Over Row,2,72.5,8,8.6,False
+2024-04-24 18:15:00,Bent Over Row,3,72.5,8,8.0,False
+2024-04-24 18:15:00,Bent Over Row,4,72.5,8,7.7,False
+2024-04-24 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-04-24 18:15:00,Pull Up,2,82.0,7,8.3,False
+2024-04-24 18:15:00,Pull Up,3,82.0,7,8.9,False
+2024-04-24 18:15:00,Pull Up,4,82.0,6,8.0,False
+2024-04-26 18:05:00,Squat,1,57.5,8,5.0,True
+2024-04-26 18:15:00,Squat,2,95.0,6,7.7,False
+2024-04-26 18:15:00,Squat,3,95.0,6,8.3,False
+2024-04-26 18:15:00,Squat,4,95.0,6,7.6,False
+2024-04-26 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-04-26 18:15:00,Romanian Deadlift,2,92.5,8,7.9,False
+2024-04-26 18:15:00,Romanian Deadlift,3,92.5,8,7.6,False
+2024-04-26 18:15:00,Romanian Deadlift,4,92.5,8,8.6,False
+2024-04-26 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-04-26 18:15:00,Reverse Lunge,2,18.0,10,8.1,False
+2024-04-26 18:15:00,Reverse Lunge,3,18.0,10,7.9,False
+2024-04-26 18:15:00,Reverse Lunge,4,18.0,10,8.4,False
+2024-05-01 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-05-01 18:15:00,Bent Over Row,2,75.0,8,7.9,False
+2024-05-01 18:15:00,Bent Over Row,3,75.0,8,7.7,False
+2024-05-01 18:15:00,Bent Over Row,4,75.0,8,8.4,False
+2024-05-01 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-05-01 18:15:00,Pull Up,2,82.0,7,9.0,False
+2024-05-01 18:15:00,Pull Up,3,82.0,7,8.8,False
+2024-05-01 18:15:00,Pull Up,4,82.0,7,7.8,False
+2024-05-03 18:05:00,Squat,1,57.5,8,5.0,True
+2024-05-03 18:15:00,Squat,2,95.0,6,8.4,False
+2024-05-03 18:15:00,Squat,3,95.0,6,8.5,False
+2024-05-03 18:15:00,Squat,4,95.0,6,7.8,False
+2024-05-03 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-05-03 18:15:00,Romanian Deadlift,2,90.0,8,7.6,False
+2024-05-03 18:15:00,Romanian Deadlift,3,90.0,8,8.9,False
+2024-05-03 18:15:00,Romanian Deadlift,4,90.0,8,7.7,False
+2024-05-03 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-05-03 18:15:00,Reverse Lunge,2,18.0,10,7.9,False
+2024-05-03 18:15:00,Reverse Lunge,3,18.0,10,8.4,False
+2024-05-03 18:15:00,Reverse Lunge,4,18.0,10,8.9,False
+2024-05-06 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-05-06 18:15:00,Bench Press,2,77.5,6,7.9,False
+2024-05-06 18:15:00,Bench Press,3,77.5,6,8.7,False
+2024-05-06 18:15:00,Bench Press,4,77.5,5,7.6,False
+2024-05-06 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-05-06 18:15:00,Overhead Press,2,50.0,8,7.9,False
+2024-05-06 18:15:00,Overhead Press,3,50.0,8,8.4,False
+2024-05-06 18:15:00,Overhead Press,4,50.0,7,8.0,False
+2024-05-06 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-05-06 18:15:00,Incline Bench Press,2,26.0,10,8.1,False
+2024-05-06 18:15:00,Incline Bench Press,3,26.0,10,8.5,False
+2024-05-06 18:15:00,Incline Bench Press,4,26.0,9,7.9,False
+2024-05-08 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-05-08 18:15:00,Bent Over Row,2,75.0,8,8.7,False
+2024-05-08 18:15:00,Bent Over Row,3,75.0,8,7.9,False
+2024-05-08 18:15:00,Bent Over Row,4,75.0,8,7.8,False
+2024-05-08 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-05-08 18:15:00,Pull Up,2,82.0,7,8.0,False
+2024-05-08 18:15:00,Pull Up,3,82.0,7,7.9,False
+2024-05-08 18:15:00,Pull Up,4,82.0,7,8.2,False
+2024-05-10 18:05:00,Squat,1,57.5,8,5.0,True
+2024-05-10 18:15:00,Squat,2,95.0,6,7.7,False
+2024-05-10 18:15:00,Squat,3,95.0,6,8.5,False
+2024-05-10 18:15:00,Squat,4,95.0,6,8.6,False
+2024-05-10 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-05-10 18:15:00,Romanian Deadlift,2,95.0,8,8.3,False
+2024-05-10 18:15:00,Romanian Deadlift,3,95.0,8,8.8,False
+2024-05-10 18:15:00,Romanian Deadlift,4,95.0,7,7.9,False
+2024-05-10 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-05-10 18:15:00,Reverse Lunge,2,18.0,10,9.0,False
+2024-05-10 18:15:00,Reverse Lunge,3,18.0,10,7.7,False
+2024-05-10 18:15:00,Reverse Lunge,4,18.0,10,8.7,False
+2024-05-13 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-05-13 18:15:00,Bench Press,2,77.5,6,8.1,False
+2024-05-13 18:15:00,Bench Press,3,77.5,6,9.0,False
+2024-05-13 18:15:00,Bench Press,4,77.5,6,8.8,False
+2024-05-13 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-05-13 18:15:00,Overhead Press,2,50.0,8,8.3,False
+2024-05-13 18:15:00,Overhead Press,3,50.0,8,8.7,False
+2024-05-13 18:15:00,Overhead Press,4,50.0,8,8.8,False
+2024-05-13 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-05-13 18:15:00,Incline Bench Press,2,26.0,10,8.4,False
+2024-05-13 18:15:00,Incline Bench Press,3,26.0,10,8.1,False
+2024-05-13 18:15:00,Incline Bench Press,4,26.0,10,7.8,False
+2024-05-15 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-05-15 18:15:00,Bent Over Row,2,70.0,8,8.2,False
+2024-05-15 18:15:00,Bent Over Row,3,70.0,8,8.6,False
+2024-05-15 18:15:00,Bent Over Row,4,70.0,8,9.0,False
+2024-05-15 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-05-15 18:15:00,Pull Up,2,82.0,7,8.0,False
+2024-05-15 18:15:00,Pull Up,3,82.0,7,8.8,False
+2024-05-15 18:15:00,Pull Up,4,82.0,7,8.0,False
+2024-05-17 18:05:00,Squat,1,57.5,8,5.0,True
+2024-05-17 18:15:00,Squat,2,97.5,6,7.6,False
+2024-05-17 18:15:00,Squat,3,97.5,6,7.5,False
+2024-05-17 18:15:00,Squat,4,97.5,6,7.8,False
+2024-05-17 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-05-17 18:15:00,Romanian Deadlift,2,95.0,8,8.5,False
+2024-05-17 18:15:00,Romanian Deadlift,3,95.0,8,8.2,False
+2024-05-17 18:15:00,Romanian Deadlift,4,95.0,8,8.0,False
+2024-05-17 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-05-17 18:15:00,Reverse Lunge,2,18.0,10,7.8,False
+2024-05-17 18:15:00,Reverse Lunge,3,18.0,10,8.7,False
+2024-05-17 18:15:00,Reverse Lunge,4,18.0,10,8.7,False
+2024-05-20 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-05-20 18:15:00,Bench Press,2,77.5,6,8.7,False
+2024-05-20 18:15:00,Bench Press,3,77.5,6,8.8,False
+2024-05-20 18:15:00,Bench Press,4,77.5,6,8.1,False
+2024-05-20 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-05-20 18:15:00,Overhead Press,2,50.0,8,8.3,False
+2024-05-20 18:15:00,Overhead Press,3,50.0,8,7.6,False
+2024-05-20 18:15:00,Overhead Press,4,50.0,7,8.6,False
+2024-05-20 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-05-20 18:15:00,Incline Bench Press,2,26.0,10,8.9,False
+2024-05-20 18:15:00,Incline Bench Press,3,26.0,10,8.5,False
+2024-05-20 18:15:00,Incline Bench Press,4,26.0,10,8.7,False
+2024-05-22 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-05-22 18:15:00,Bent Over Row,2,75.0,8,8.8,False
+2024-05-22 18:15:00,Bent Over Row,3,75.0,8,8.9,False
+2024-05-22 18:15:00,Bent Over Row,4,75.0,8,8.1,False
+2024-05-22 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-05-22 18:15:00,Pull Up,2,82.0,7,7.6,False
+2024-05-22 18:15:00,Pull Up,3,82.0,7,8.5,False
+2024-05-22 18:15:00,Pull Up,4,82.0,6,8.2,False
+2024-05-24 18:05:00,Squat,1,60.0,8,5.0,True
+2024-05-24 18:15:00,Squat,2,100.0,6,8.2,False
+2024-05-24 18:15:00,Squat,3,100.0,6,7.7,False
+2024-05-24 18:15:00,Squat,4,100.0,6,7.7,False
+2024-05-24 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-05-24 18:15:00,Romanian Deadlift,2,95.0,8,8.2,False
+2024-05-24 18:15:00,Romanian Deadlift,3,95.0,8,7.8,False
+2024-05-24 18:15:00,Romanian Deadlift,4,95.0,8,8.2,False
+2024-05-24 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-05-24 18:15:00,Reverse Lunge,2,18.0,10,8.7,False
+2024-05-24 18:15:00,Reverse Lunge,3,18.0,10,8.8,False
+2024-05-24 18:15:00,Reverse Lunge,4,18.0,9,8.9,False
+2024-05-27 18:05:00,Bench Press,1,45.0,8,5.0,True
+2024-05-27 18:15:00,Bench Press,2,75.0,6,7.8,False
+2024-05-27 18:15:00,Bench Press,3,75.0,6,7.6,False
+2024-05-27 18:15:00,Bench Press,4,75.0,6,8.5,False
+2024-05-27 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-05-27 18:15:00,Overhead Press,2,50.0,8,7.9,False
+2024-05-27 18:15:00,Overhead Press,3,50.0,8,7.9,False
+2024-05-27 18:15:00,Overhead Press,4,50.0,8,8.2,False
+2024-05-27 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-05-27 18:15:00,Incline Bench Press,2,26.0,10,7.7,False
+2024-05-27 18:15:00,Incline Bench Press,3,26.0,10,7.6,False
+2024-05-27 18:15:00,Incline Bench Press,4,26.0,10,8.3,False
+2024-05-29 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-05-29 18:15:00,Bent Over Row,2,72.5,8,9.0,False
+2024-05-29 18:15:00,Bent Over Row,3,72.5,8,8.5,False
+2024-05-29 18:15:00,Bent Over Row,4,72.5,8,8.2,False
+2024-05-29 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-05-29 18:15:00,Pull Up,2,82.0,7,7.7,False
+2024-05-29 18:15:00,Pull Up,3,82.0,7,8.2,False
+2024-05-29 18:15:00,Pull Up,4,82.0,6,7.9,False
+2024-05-31 18:05:00,Squat,1,57.5,8,5.0,True
+2024-05-31 18:15:00,Squat,2,97.5,6,8.1,False
+2024-05-31 18:15:00,Squat,3,97.5,6,8.6,False
+2024-05-31 18:15:00,Squat,4,97.5,6,7.6,False
+2024-05-31 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-05-31 18:15:00,Romanian Deadlift,2,92.5,8,7.7,False
+2024-05-31 18:15:00,Romanian Deadlift,3,92.5,8,8.1,False
+2024-05-31 18:15:00,Romanian Deadlift,4,92.5,8,8.5,False
+2024-05-31 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-05-31 18:15:00,Reverse Lunge,2,18.0,10,8.8,False
+2024-05-31 18:15:00,Reverse Lunge,3,18.0,10,8.9,False
+2024-05-31 18:15:00,Reverse Lunge,4,18.0,10,8.4,False
+2024-06-05 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-06-05 18:15:00,Bent Over Row,2,72.5,8,7.8,False
+2024-06-05 18:15:00,Bent Over Row,3,72.5,8,8.3,False
+2024-06-05 18:15:00,Bent Over Row,4,72.5,8,8.0,False
+2024-06-05 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-06-05 18:15:00,Pull Up,2,82.0,7,8.3,False
+2024-06-05 18:15:00,Pull Up,3,82.0,7,7.8,False
+2024-06-05 18:15:00,Pull Up,4,82.0,7,9.0,False
+2024-06-07 18:05:00,Squat,1,57.5,8,5.0,True
+2024-06-07 18:15:00,Squat,2,97.5,6,8.2,False
+2024-06-07 18:15:00,Squat,3,97.5,6,9.0,False
+2024-06-07 18:15:00,Squat,4,97.5,6,7.7,False
+2024-06-07 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-06-07 18:15:00,Romanian Deadlift,2,95.0,8,7.6,False
+2024-06-07 18:15:00,Romanian Deadlift,3,95.0,8,8.9,False
+2024-06-07 18:15:00,Romanian Deadlift,4,95.0,8,7.5,False
+2024-06-07 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-06-07 18:15:00,Reverse Lunge,2,18.0,10,8.4,False
+2024-06-07 18:15:00,Reverse Lunge,3,18.0,10,8.7,False
+2024-06-07 18:15:00,Reverse Lunge,4,18.0,10,8.7,False
+2024-06-10 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-06-10 18:15:00,Bench Press,2,77.5,6,8.6,False
+2024-06-10 18:15:00,Bench Press,3,77.5,6,7.7,False
+2024-06-10 18:15:00,Bench Press,4,77.5,5,8.6,False
+2024-06-10 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-06-10 18:15:00,Overhead Press,2,47.5,8,8.8,False
+2024-06-10 18:15:00,Overhead Press,3,47.5,8,8.0,False
+2024-06-10 18:15:00,Overhead Press,4,47.5,8,8.3,False
+2024-06-10 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-06-10 18:15:00,Incline Bench Press,2,26.0,10,8.9,False
+2024-06-10 18:15:00,Incline Bench Press,3,26.0,10,8.5,False
+2024-06-10 18:15:00,Incline Bench Press,4,26.0,10,8.2,False
+2024-06-12 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-06-12 18:15:00,Bent Over Row,2,75.0,8,7.6,False
+2024-06-12 18:15:00,Bent Over Row,3,75.0,8,8.1,False
+2024-06-12 18:15:00,Bent Over Row,4,75.0,8,9.0,False
+2024-06-12 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-06-12 18:15:00,Pull Up,2,82.0,7,7.7,False
+2024-06-12 18:15:00,Pull Up,3,82.0,7,8.8,False
+2024-06-12 18:15:00,Pull Up,4,82.0,7,8.9,False
+2024-06-14 18:05:00,Squat,1,57.5,8,5.0,True
+2024-06-14 18:15:00,Squat,2,97.5,6,8.9,False
+2024-06-14 18:15:00,Squat,3,97.5,6,7.6,False
+2024-06-14 18:15:00,Squat,4,97.5,6,8.4,False
+2024-06-14 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-06-14 18:15:00,Romanian Deadlift,2,95.0,8,8.1,False
+2024-06-14 18:15:00,Romanian Deadlift,3,95.0,8,8.5,False
+2024-06-14 18:15:00,Romanian Deadlift,4,95.0,8,8.2,False
+2024-06-14 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-06-14 18:15:00,Reverse Lunge,2,18.0,10,8.3,False
+2024-06-14 18:15:00,Reverse Lunge,3,18.0,10,8.4,False
+2024-06-14 18:15:00,Reverse Lunge,4,18.0,10,7.6,False
+2024-06-17 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-06-17 18:15:00,Bench Press,2,80.0,6,8.8,False
+2024-06-17 18:15:00,Bench Press,3,80.0,6,8.6,False
+2024-06-17 18:15:00,Bench Press,4,80.0,5,8.9,False
+2024-06-17 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-06-17 18:15:00,Overhead Press,2,50.0,8,8.9,False
+2024-06-17 18:15:00,Overhead Press,3,50.0,8,8.3,False
+2024-06-17 18:15:00,Overhead Press,4,50.0,8,7.5,False
+2024-06-17 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-06-17 18:15:00,Incline Bench Press,2,26.0,10,8.7,False
+2024-06-17 18:15:00,Incline Bench Press,3,26.0,10,7.5,False
+2024-06-17 18:15:00,Incline Bench Press,4,26.0,9,8.9,False
+2024-06-19 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-06-19 18:15:00,Bent Over Row,2,72.5,8,8.9,False
+2024-06-19 18:15:00,Bent Over Row,3,72.5,8,8.2,False
+2024-06-19 18:15:00,Bent Over Row,4,72.5,8,8.7,False
+2024-06-19 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-06-19 18:15:00,Pull Up,2,82.0,7,8.0,False
+2024-06-19 18:15:00,Pull Up,3,82.0,7,8.8,False
+2024-06-19 18:15:00,Pull Up,4,82.0,7,8.8,False
+2024-06-24 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-06-24 18:15:00,Bench Press,2,77.5,6,7.7,False
+2024-06-24 18:15:00,Bench Press,3,77.5,6,8.5,False
+2024-06-24 18:15:00,Bench Press,4,77.5,6,8.7,False
+2024-06-24 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-06-24 18:15:00,Overhead Press,2,50.0,8,8.2,False
+2024-06-24 18:15:00,Overhead Press,3,50.0,8,8.7,False
+2024-06-24 18:15:00,Overhead Press,4,50.0,8,8.1,False
+2024-06-24 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-06-24 18:15:00,Incline Bench Press,2,26.0,10,7.9,False
+2024-06-24 18:15:00,Incline Bench Press,3,26.0,10,7.9,False
+2024-06-24 18:15:00,Incline Bench Press,4,26.0,10,8.8,False
+2024-06-26 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-06-26 18:15:00,Bent Over Row,2,70.0,8,8.0,False
+2024-06-26 18:15:00,Bent Over Row,3,70.0,8,8.0,False
+2024-06-26 18:15:00,Bent Over Row,4,70.0,8,7.6,False
+2024-06-26 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-06-26 18:15:00,Pull Up,2,82.0,7,7.6,False
+2024-06-26 18:15:00,Pull Up,3,82.0,7,7.8,False
+2024-06-26 18:15:00,Pull Up,4,82.0,7,9.0,False
+2024-07-01 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-07-01 18:15:00,Bench Press,2,80.0,6,7.9,False
+2024-07-01 18:15:00,Bench Press,3,80.0,6,7.8,False
+2024-07-01 18:15:00,Bench Press,4,80.0,6,8.5,False
+2024-07-01 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-07-01 18:15:00,Overhead Press,2,47.5,8,8.2,False
+2024-07-01 18:15:00,Overhead Press,3,47.5,8,7.9,False
+2024-07-01 18:15:00,Overhead Press,4,47.5,7,9.0,False
+2024-07-01 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-07-01 18:15:00,Incline Bench Press,2,26.0,10,8.3,False
+2024-07-01 18:15:00,Incline Bench Press,3,26.0,10,8.2,False
+2024-07-01 18:15:00,Incline Bench Press,4,26.0,10,8.3,False
+2024-07-05 18:05:00,Squat,1,57.5,8,5.0,True
+2024-07-05 18:15:00,Squat,2,97.5,6,8.7,False
+2024-07-05 18:15:00,Squat,3,97.5,6,8.3,False
+2024-07-05 18:15:00,Squat,4,97.5,6,8.5,False
+2024-07-05 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-07-05 18:15:00,Romanian Deadlift,2,95.0,8,8.0,False
+2024-07-05 18:15:00,Romanian Deadlift,3,95.0,8,8.6,False
+2024-07-05 18:15:00,Romanian Deadlift,4,95.0,8,8.8,False
+2024-07-05 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-07-05 18:15:00,Reverse Lunge,2,18.0,10,9.0,False
+2024-07-05 18:15:00,Reverse Lunge,3,18.0,10,7.6,False
+2024-07-05 18:15:00,Reverse Lunge,4,18.0,9,8.5,False
+2024-07-08 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-07-08 18:15:00,Bench Press,2,80.0,6,7.8,False
+2024-07-08 18:15:00,Bench Press,3,80.0,6,8.0,False
+2024-07-08 18:15:00,Bench Press,4,80.0,6,9.0,False
+2024-07-08 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-07-08 18:15:00,Overhead Press,2,50.0,8,8.9,False
+2024-07-08 18:15:00,Overhead Press,3,50.0,8,7.7,False
+2024-07-08 18:15:00,Overhead Press,4,50.0,8,8.2,False
+2024-07-08 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-07-08 18:15:00,Incline Bench Press,2,27.0,10,8.0,False
+2024-07-08 18:15:00,Incline Bench Press,3,27.0,10,7.8,False
+2024-07-08 18:15:00,Incline Bench Press,4,27.0,10,9.0,False
+2024-07-10 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-07-10 18:15:00,Bent Over Row,2,70.0,8,7.9,False
+2024-07-10 18:15:00,Bent Over Row,3,70.0,8,7.7,False
+2024-07-10 18:15:00,Bent Over Row,4,70.0,8,8.4,False
+2024-07-10 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-07-10 18:15:00,Pull Up,2,82.0,7,8.6,False
+2024-07-10 18:15:00,Pull Up,3,82.0,7,8.0,False
+2024-07-10 18:15:00,Pull Up,4,82.0,7,8.4,False
+2024-07-12 18:05:00,Squat,1,57.5,8,5.0,True
+2024-07-12 18:15:00,Squat,2,97.5,6,8.3,False
+2024-07-12 18:15:00,Squat,3,97.5,6,8.1,False
+2024-07-12 18:15:00,Squat,4,97.5,6,8.2,False
+2024-07-12 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-07-12 18:15:00,Romanian Deadlift,2,92.5,8,8.0,False
+2024-07-12 18:15:00,Romanian Deadlift,3,92.5,8,8.3,False
+2024-07-12 18:15:00,Romanian Deadlift,4,92.5,8,8.8,False
+2024-07-12 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-07-12 18:15:00,Reverse Lunge,2,18.0,10,8.8,False
+2024-07-12 18:15:00,Reverse Lunge,3,18.0,10,8.9,False
+2024-07-12 18:15:00,Reverse Lunge,4,18.0,10,8.8,False
+2024-07-17 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-07-17 18:15:00,Bent Over Row,2,75.0,8,7.5,False
+2024-07-17 18:15:00,Bent Over Row,3,75.0,8,8.8,False
+2024-07-17 18:15:00,Bent Over Row,4,75.0,7,8.6,False
+2024-07-17 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-07-17 18:15:00,Pull Up,2,82.0,7,8.8,False
+2024-07-17 18:15:00,Pull Up,3,82.0,7,7.7,False
+2024-07-17 18:15:00,Pull Up,4,82.0,7,8.8,False
+2024-07-19 18:05:00,Squat,1,57.5,8,5.0,True
+2024-07-19 18:15:00,Squat,2,97.5,6,8.1,False
+2024-07-19 18:15:00,Squat,3,97.5,6,8.5,False
+2024-07-19 18:15:00,Squat,4,97.5,6,8.9,False
+2024-07-19 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-07-19 18:15:00,Romanian Deadlift,2,95.0,8,8.0,False
+2024-07-19 18:15:00,Romanian Deadlift,3,95.0,8,8.3,False
+2024-07-19 18:15:00,Romanian Deadlift,4,95.0,7,8.2,False
+2024-07-19 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-07-19 18:15:00,Reverse Lunge,2,18.0,10,8.8,False
+2024-07-19 18:15:00,Reverse Lunge,3,18.0,10,7.6,False
+2024-07-19 18:15:00,Reverse Lunge,4,18.0,10,7.6,False
+2024-07-22 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-07-22 18:15:00,Bench Press,2,77.5,6,8.5,False
+2024-07-22 18:15:00,Bench Press,3,77.5,6,7.9,False
+2024-07-22 18:15:00,Bench Press,4,77.5,6,8.4,False
+2024-07-22 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-07-22 18:15:00,Overhead Press,2,47.5,8,8.0,False
+2024-07-22 18:15:00,Overhead Press,3,47.5,8,8.5,False
+2024-07-22 18:15:00,Overhead Press,4,47.5,8,8.4,False
+2024-07-22 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-07-22 18:15:00,Incline Bench Press,2,27.0,10,8.7,False
+2024-07-22 18:15:00,Incline Bench Press,3,27.0,10,7.6,False
+2024-07-22 18:15:00,Incline Bench Press,4,27.0,10,8.1,False
+2024-07-24 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-07-24 18:15:00,Bent Over Row,2,72.5,8,8.5,False
+2024-07-24 18:15:00,Bent Over Row,3,72.5,8,8.9,False
+2024-07-24 18:15:00,Bent Over Row,4,72.5,8,7.7,False
+2024-07-24 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-07-24 18:15:00,Pull Up,2,82.0,7,8.0,False
+2024-07-24 18:15:00,Pull Up,3,82.0,7,8.9,False
+2024-07-24 18:15:00,Pull Up,4,82.0,6,8.2,False
+2024-07-26 18:05:00,Squat,1,57.5,8,5.0,True
+2024-07-26 18:15:00,Squat,2,97.5,6,7.7,False
+2024-07-26 18:15:00,Squat,3,97.5,6,8.0,False
+2024-07-26 18:15:00,Squat,4,97.5,6,8.5,False
+2024-07-26 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-07-26 18:15:00,Romanian Deadlift,2,92.5,8,8.3,False
+2024-07-26 18:15:00,Romanian Deadlift,3,92.5,8,8.9,False
+2024-07-26 18:15:00,Romanian Deadlift,4,92.5,8,7.7,False
+2024-07-26 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-07-26 18:15:00,Reverse Lunge,2,18.0,10,8.5,False
+2024-07-26 18:15:00,Reverse Lunge,3,18.0,10,8.7,False
+2024-07-26 18:15:00,Reverse Lunge,4,18.0,9,7.6,False
+2024-07-29 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-07-29 18:15:00,Bench Press,2,80.0,6,7.7,False
+2024-07-29 18:15:00,Bench Press,3,80.0,6,8.6,False
+2024-07-29 18:15:00,Bench Press,4,80.0,5,8.7,False
+2024-07-29 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-07-29 18:15:00,Overhead Press,2,50.0,8,8.8,False
+2024-07-29 18:15:00,Overhead Press,3,50.0,8,8.7,False
+2024-07-29 18:15:00,Overhead Press,4,50.0,8,8.1,False
+2024-07-29 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-07-29 18:15:00,Incline Bench Press,2,27.0,10,8.1,False
+2024-07-29 18:15:00,Incline Bench Press,3,27.0,10,7.6,False
+2024-07-29 18:15:00,Incline Bench Press,4,27.0,10,8.6,False
+2024-07-31 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-07-31 18:15:00,Bent Over Row,2,72.5,8,8.7,False
+2024-07-31 18:15:00,Bent Over Row,3,72.5,8,8.0,False
+2024-07-31 18:15:00,Bent Over Row,4,72.5,8,8.5,False
+2024-07-31 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-07-31 18:15:00,Pull Up,2,82.0,7,8.1,False
+2024-07-31 18:15:00,Pull Up,3,82.0,7,8.7,False
+2024-07-31 18:15:00,Pull Up,4,82.0,6,7.7,False
+2024-08-02 18:05:00,Squat,1,60.0,8,5.0,True
+2024-08-02 18:15:00,Squat,2,100.0,6,8.3,False
+2024-08-02 18:15:00,Squat,3,100.0,6,8.4,False
+2024-08-02 18:15:00,Squat,4,100.0,6,8.2,False
+2024-08-02 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-08-02 18:15:00,Romanian Deadlift,2,92.5,8,8.2,False
+2024-08-02 18:15:00,Romanian Deadlift,3,92.5,8,7.6,False
+2024-08-02 18:15:00,Romanian Deadlift,4,92.5,8,8.2,False
+2024-08-02 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-08-02 18:15:00,Reverse Lunge,2,18.0,10,7.6,False
+2024-08-02 18:15:00,Reverse Lunge,3,18.0,10,8.4,False
+2024-08-02 18:15:00,Reverse Lunge,4,18.0,10,8.1,False
+2024-08-05 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-08-05 18:15:00,Bench Press,2,77.5,6,8.2,False
+2024-08-05 18:15:00,Bench Press,3,77.5,6,7.6,False
+2024-08-05 18:15:00,Bench Press,4,77.5,6,7.7,False
+2024-08-05 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-08-05 18:15:00,Overhead Press,2,50.0,8,9.0,False
+2024-08-05 18:15:00,Overhead Press,3,50.0,8,8.5,False
+2024-08-05 18:15:00,Overhead Press,4,50.0,8,8.1,False
+2024-08-05 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-08-05 18:15:00,Incline Bench Press,2,27.0,10,9.0,False
+2024-08-05 18:15:00,Incline Bench Press,3,27.0,10,7.6,False
+2024-08-05 18:15:00,Incline Bench Press,4,27.0,10,8.6,False
+2024-08-07 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-08-07 18:15:00,Bent Over Row,2,75.0,8,8.1,False
+2024-08-07 18:15:00,Bent Over Row,3,75.0,8,7.5,False
+2024-08-07 18:15:00,Bent Over Row,4,75.0,8,7.7,False
+2024-08-07 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-08-07 18:15:00,Pull Up,2,82.0,7,7.9,False
+2024-08-07 18:15:00,Pull Up,3,82.0,7,8.4,False
+2024-08-07 18:15:00,Pull Up,4,82.0,7,8.0,False
+2024-08-09 18:05:00,Squat,1,57.5,8,5.0,True
+2024-08-09 18:15:00,Squat,2,97.5,6,8.0,False
+2024-08-09 18:15:00,Squat,3,97.5,6,7.8,False
+2024-08-09 18:15:00,Squat,4,97.5,6,8.1,False
+2024-08-09 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-08-09 18:15:00,Romanian Deadlift,2,95.0,8,7.9,False
+2024-08-09 18:15:00,Romanian Deadlift,3,95.0,8,8.0,False
+2024-08-09 18:15:00,Romanian Deadlift,4,95.0,8,7.5,False
+2024-08-09 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-08-09 18:15:00,Reverse Lunge,2,18.0,10,8.4,False
+2024-08-09 18:15:00,Reverse Lunge,3,18.0,10,7.8,False
+2024-08-09 18:15:00,Reverse Lunge,4,18.0,10,8.1,False
+2024-08-12 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-08-12 18:15:00,Bench Press,2,77.5,6,8.4,False
+2024-08-12 18:15:00,Bench Press,3,77.5,6,8.5,False
+2024-08-12 18:15:00,Bench Press,4,77.5,6,8.3,False
+2024-08-12 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-08-12 18:15:00,Overhead Press,2,50.0,8,7.8,False
+2024-08-12 18:15:00,Overhead Press,3,50.0,8,8.1,False
+2024-08-12 18:15:00,Overhead Press,4,50.0,8,7.9,False
+2024-08-12 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-08-12 18:15:00,Incline Bench Press,2,27.0,10,8.9,False
+2024-08-12 18:15:00,Incline Bench Press,3,27.0,10,7.7,False
+2024-08-12 18:15:00,Incline Bench Press,4,27.0,10,8.1,False
+2024-08-14 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-08-14 18:15:00,Bent Over Row,2,72.5,8,8.3,False
+2024-08-14 18:15:00,Bent Over Row,3,72.5,8,7.8,False
+2024-08-14 18:15:00,Bent Over Row,4,72.5,8,8.2,False
+2024-08-14 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-08-14 18:15:00,Pull Up,2,82.0,7,8.6,False
+2024-08-14 18:15:00,Pull Up,3,82.0,7,7.9,False
+2024-08-14 18:15:00,Pull Up,4,82.0,7,8.6,False
+2024-08-16 18:05:00,Squat,1,57.5,8,5.0,True
+2024-08-16 18:15:00,Squat,2,97.5,6,8.6,False
+2024-08-16 18:15:00,Squat,3,97.5,6,7.7,False
+2024-08-16 18:15:00,Squat,4,97.5,6,8.5,False
+2024-08-16 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-08-16 18:15:00,Romanian Deadlift,2,92.5,8,8.3,False
+2024-08-16 18:15:00,Romanian Deadlift,3,92.5,8,7.5,False
+2024-08-16 18:15:00,Romanian Deadlift,4,92.5,8,8.6,False
+2024-08-16 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-08-16 18:15:00,Reverse Lunge,2,18.0,10,7.9,False
+2024-08-16 18:15:00,Reverse Lunge,3,18.0,10,8.1,False
+2024-08-16 18:15:00,Reverse Lunge,4,18.0,10,8.7,False
+2024-08-19 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-08-19 18:15:00,Bench Press,2,80.0,6,7.8,False
+2024-08-19 18:15:00,Bench Press,3,80.0,6,8.1,False
+2024-08-19 18:15:00,Bench Press,4,80.0,6,7.9,False
+2024-08-19 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-08-19 18:15:00,Overhead Press,2,50.0,8,8.9,False
+2024-08-19 18:15:00,Overhead Press,3,50.0,8,7.7,False
+2024-08-19 18:15:00,Overhead Press,4,50.0,8,8.2,False
+2024-08-19 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-08-19 18:15:00,Incline Bench Press,2,27.0,10,8.2,False
+2024-08-19 18:15:00,Incline Bench Press,3,27.0,10,7.9,False
+2024-08-19 18:15:00,Incline Bench Press,4,27.0,10,8.5,False
+2024-08-21 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-08-21 18:15:00,Bent Over Row,2,72.5,8,7.6,False
+2024-08-21 18:15:00,Bent Over Row,3,72.5,8,7.8,False
+2024-08-21 18:15:00,Bent Over Row,4,72.5,7,7.7,False
+2024-08-21 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-08-21 18:15:00,Pull Up,2,82.0,7,8.4,False
+2024-08-21 18:15:00,Pull Up,3,82.0,7,8.6,False
+2024-08-21 18:15:00,Pull Up,4,82.0,6,7.8,False
+2024-08-23 18:05:00,Squat,1,60.0,8,5.0,True
+2024-08-23 18:15:00,Squat,2,100.0,6,7.8,False
+2024-08-23 18:15:00,Squat,3,100.0,6,8.6,False
+2024-08-23 18:15:00,Squat,4,100.0,5,9.0,False
+2024-08-23 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-08-23 18:15:00,Romanian Deadlift,2,97.5,8,7.9,False
+2024-08-23 18:15:00,Romanian Deadlift,3,97.5,8,7.9,False
+2024-08-23 18:15:00,Romanian Deadlift,4,97.5,8,8.6,False
+2024-08-23 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-08-23 18:15:00,Reverse Lunge,2,18.0,10,8.9,False
+2024-08-23 18:15:00,Reverse Lunge,3,18.0,10,8.9,False
+2024-08-23 18:15:00,Reverse Lunge,4,18.0,9,8.0,False
+2024-08-26 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-08-26 18:15:00,Bench Press,2,80.0,6,7.9,False
+2024-08-26 18:15:00,Bench Press,3,80.0,6,8.5,False
+2024-08-26 18:15:00,Bench Press,4,80.0,6,8.3,False
+2024-08-26 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-08-26 18:15:00,Overhead Press,2,47.5,8,8.0,False
+2024-08-26 18:15:00,Overhead Press,3,47.5,8,8.5,False
+2024-08-26 18:15:00,Overhead Press,4,47.5,8,8.4,False
+2024-08-26 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-08-26 18:15:00,Incline Bench Press,2,27.0,10,7.7,False
+2024-08-26 18:15:00,Incline Bench Press,3,27.0,10,8.6,False
+2024-08-26 18:15:00,Incline Bench Press,4,27.0,9,7.5,False
+2024-08-28 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-08-28 18:15:00,Bent Over Row,2,72.5,8,7.7,False
+2024-08-28 18:15:00,Bent Over Row,3,72.5,8,8.0,False
+2024-08-28 18:15:00,Bent Over Row,4,72.5,8,8.4,False
+2024-08-28 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-08-28 18:15:00,Pull Up,2,82.0,7,7.7,False
+2024-08-28 18:15:00,Pull Up,3,82.0,7,7.7,False
+2024-08-28 18:15:00,Pull Up,4,82.0,7,8.7,False
+2024-08-30 18:05:00,Squat,1,57.5,8,5.0,True
+2024-08-30 18:15:00,Squat,2,95.0,6,8.5,False
+2024-08-30 18:15:00,Squat,3,95.0,6,7.7,False
+2024-08-30 18:15:00,Squat,4,95.0,6,7.9,False
+2024-08-30 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-08-30 18:15:00,Romanian Deadlift,2,95.0,8,8.7,False
+2024-08-30 18:15:00,Romanian Deadlift,3,95.0,8,7.8,False
+2024-08-30 18:15:00,Romanian Deadlift,4,95.0,8,7.9,False
+2024-08-30 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-08-30 18:15:00,Reverse Lunge,2,18.0,10,8.7,False
+2024-08-30 18:15:00,Reverse Lunge,3,18.0,10,7.5,False
+2024-08-30 18:15:00,Reverse Lunge,4,18.0,10,8.1,False
+2024-09-02 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-09-02 18:15:00,Bench Press,2,80.0,6,7.8,False
+2024-09-02 18:15:00,Bench Press,3,80.0,6,7.6,False
+2024-09-02 18:15:00,Bench Press,4,80.0,5,8.4,False
+2024-09-02 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-09-02 18:15:00,Overhead Press,2,47.5,8,8.6,False
+2024-09-02 18:15:00,Overhead Press,3,47.5,8,7.9,False
+2024-09-02 18:15:00,Overhead Press,4,47.5,8,7.9,False
+2024-09-02 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-09-02 18:15:00,Incline Bench Press,2,27.0,10,7.5,False
+2024-09-02 18:15:00,Incline Bench Press,3,27.0,10,8.7,False
+2024-09-02 18:15:00,Incline Bench Press,4,27.0,9,8.7,False
+2024-09-04 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-09-04 18:15:00,Bent Over Row,2,72.5,8,8.7,False
+2024-09-04 18:15:00,Bent Over Row,3,72.5,8,8.7,False
+2024-09-04 18:15:00,Bent Over Row,4,72.5,8,8.4,False
+2024-09-04 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-09-04 18:15:00,Pull Up,2,82.0,7,8.5,False
+2024-09-04 18:15:00,Pull Up,3,82.0,7,8.6,False
+2024-09-04 18:15:00,Pull Up,4,82.0,7,9.0,False
+2024-09-06 18:05:00,Squat,1,57.5,8,5.0,True
+2024-09-06 18:15:00,Squat,2,97.5,6,8.0,False
+2024-09-06 18:15:00,Squat,3,97.5,6,7.7,False
+2024-09-06 18:15:00,Squat,4,97.5,6,8.4,False
+2024-09-06 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-09-06 18:15:00,Romanian Deadlift,2,92.5,8,8.7,False
+2024-09-06 18:15:00,Romanian Deadlift,3,92.5,8,8.3,False
+2024-09-06 18:15:00,Romanian Deadlift,4,92.5,8,7.8,False
+2024-09-06 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-09-06 18:15:00,Reverse Lunge,2,18.0,10,8.7,False
+2024-09-06 18:15:00,Reverse Lunge,3,18.0,10,8.9,False
+2024-09-06 18:15:00,Reverse Lunge,4,18.0,10,8.6,False
+2024-09-09 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-09-09 18:15:00,Bench Press,2,80.0,6,7.8,False
+2024-09-09 18:15:00,Bench Press,3,80.0,6,8.1,False
+2024-09-09 18:15:00,Bench Press,4,80.0,6,7.6,False
+2024-09-09 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-09-09 18:15:00,Overhead Press,2,50.0,8,7.8,False
+2024-09-09 18:15:00,Overhead Press,3,50.0,8,8.9,False
+2024-09-09 18:15:00,Overhead Press,4,50.0,8,7.7,False
+2024-09-09 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-09-09 18:15:00,Incline Bench Press,2,27.0,10,8.6,False
+2024-09-09 18:15:00,Incline Bench Press,3,27.0,10,7.7,False
+2024-09-09 18:15:00,Incline Bench Press,4,27.0,10,8.4,False
+2024-09-11 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-09-11 18:15:00,Bent Over Row,2,75.0,8,8.8,False
+2024-09-11 18:15:00,Bent Over Row,3,75.0,8,7.8,False
+2024-09-11 18:15:00,Bent Over Row,4,75.0,7,8.3,False
+2024-09-11 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-09-11 18:15:00,Pull Up,2,82.0,7,7.7,False
+2024-09-11 18:15:00,Pull Up,3,82.0,7,8.2,False
+2024-09-11 18:15:00,Pull Up,4,82.0,6,8.4,False
+2024-09-13 18:05:00,Squat,1,57.5,8,5.0,True
+2024-09-13 18:15:00,Squat,2,95.0,6,8.4,False
+2024-09-13 18:15:00,Squat,3,95.0,6,8.3,False
+2024-09-13 18:15:00,Squat,4,95.0,5,7.5,False
+2024-09-13 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-09-13 18:15:00,Romanian Deadlift,2,95.0,8,8.8,False
+2024-09-13 18:15:00,Romanian Deadlift,3,95.0,8,7.6,False
+2024-09-13 18:15:00,Romanian Deadlift,4,95.0,8,7.7,False
+2024-09-13 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-09-13 18:15:00,Reverse Lunge,2,18.0,10,8.2,False
+2024-09-13 18:15:00,Reverse Lunge,3,18.0,10,9.0,False
+2024-09-13 18:15:00,Reverse Lunge,4,18.0,10,8.3,False
+2024-09-16 18:05:00,Bench Press,1,50.0,8,5.0,True
+2024-09-16 18:15:00,Bench Press,2,82.5,6,8.6,False
+2024-09-16 18:15:00,Bench Press,3,82.5,6,7.7,False
+2024-09-16 18:15:00,Bench Press,4,82.5,6,8.5,False
+2024-09-16 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-09-16 18:15:00,Overhead Press,2,50.0,8,8.4,False
+2024-09-16 18:15:00,Overhead Press,3,50.0,8,8.9,False
+2024-09-16 18:15:00,Overhead Press,4,50.0,7,8.9,False
+2024-09-16 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-09-16 18:15:00,Incline Bench Press,2,27.0,10,8.1,False
+2024-09-16 18:15:00,Incline Bench Press,3,27.0,10,7.6,False
+2024-09-16 18:15:00,Incline Bench Press,4,27.0,9,7.8,False
+2024-09-18 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-09-18 18:15:00,Bent Over Row,2,75.0,8,8.3,False
+2024-09-18 18:15:00,Bent Over Row,3,75.0,8,7.6,False
+2024-09-18 18:15:00,Bent Over Row,4,75.0,8,8.5,False
+2024-09-18 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-09-18 18:15:00,Pull Up,2,82.0,7,8.9,False
+2024-09-18 18:15:00,Pull Up,3,82.0,7,7.7,False
+2024-09-18 18:15:00,Pull Up,4,82.0,6,8.2,False
+2024-09-20 18:05:00,Squat,1,57.5,8,5.0,True
+2024-09-20 18:15:00,Squat,2,97.5,6,8.3,False
+2024-09-20 18:15:00,Squat,3,97.5,6,8.1,False
+2024-09-20 18:15:00,Squat,4,97.5,5,7.7,False
+2024-09-20 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-09-20 18:15:00,Romanian Deadlift,2,97.5,8,8.5,False
+2024-09-20 18:15:00,Romanian Deadlift,3,97.5,8,8.4,False
+2024-09-20 18:15:00,Romanian Deadlift,4,97.5,8,8.6,False
+2024-09-20 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-09-20 18:15:00,Reverse Lunge,2,18.0,10,7.7,False
+2024-09-20 18:15:00,Reverse Lunge,3,18.0,10,8.9,False
+2024-09-20 18:15:00,Reverse Lunge,4,18.0,10,8.8,False
+2024-09-23 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-09-23 18:15:00,Bench Press,2,77.5,6,7.8,False
+2024-09-23 18:15:00,Bench Press,3,77.5,6,8.9,False
+2024-09-23 18:15:00,Bench Press,4,77.5,5,8.1,False
+2024-09-23 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-09-23 18:15:00,Overhead Press,2,50.0,8,8.6,False
+2024-09-23 18:15:00,Overhead Press,3,50.0,8,8.4,False
+2024-09-23 18:15:00,Overhead Press,4,50.0,8,7.8,False
+2024-09-23 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-09-23 18:15:00,Incline Bench Press,2,27.0,10,7.7,False
+2024-09-23 18:15:00,Incline Bench Press,3,27.0,10,7.9,False
+2024-09-23 18:15:00,Incline Bench Press,4,27.0,10,8.5,False
+2024-09-25 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-09-25 18:15:00,Bent Over Row,2,72.5,8,8.5,False
+2024-09-25 18:15:00,Bent Over Row,3,72.5,8,8.7,False
+2024-09-25 18:15:00,Bent Over Row,4,72.5,8,7.8,False
+2024-09-25 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-09-25 18:15:00,Pull Up,2,82.0,7,7.7,False
+2024-09-25 18:15:00,Pull Up,3,82.0,7,9.0,False
+2024-09-25 18:15:00,Pull Up,4,82.0,7,8.4,False
+2024-09-27 18:05:00,Squat,1,60.0,8,5.0,True
+2024-09-27 18:15:00,Squat,2,100.0,6,8.1,False
+2024-09-27 18:15:00,Squat,3,100.0,6,8.3,False
+2024-09-27 18:15:00,Squat,4,100.0,6,8.1,False
+2024-09-27 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-09-27 18:15:00,Romanian Deadlift,2,97.5,8,8.4,False
+2024-09-27 18:15:00,Romanian Deadlift,3,97.5,8,8.4,False
+2024-09-27 18:15:00,Romanian Deadlift,4,97.5,8,8.9,False
+2024-09-27 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-09-27 18:15:00,Reverse Lunge,2,18.0,10,8.4,False
+2024-09-27 18:15:00,Reverse Lunge,3,18.0,10,7.7,False
+2024-09-27 18:15:00,Reverse Lunge,4,18.0,10,8.0,False
+2024-09-30 18:05:00,Bench Press,1,50.0,8,5.0,True
+2024-09-30 18:15:00,Bench Press,2,82.5,6,8.5,False
+2024-09-30 18:15:00,Bench Press,3,82.5,6,8.7,False
+2024-09-30 18:15:00,Bench Press,4,82.5,5,8.3,False
+2024-09-30 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-09-30 18:15:00,Overhead Press,2,47.5,8,8.8,False
+2024-09-30 18:15:00,Overhead Press,3,47.5,8,8.5,False
+2024-09-30 18:15:00,Overhead Press,4,47.5,8,8.6,False
+2024-09-30 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-09-30 18:15:00,Incline Bench Press,2,27.0,10,8.7,False
+2024-09-30 18:15:00,Incline Bench Press,3,27.0,10,7.8,False
+2024-09-30 18:15:00,Incline Bench Press,4,27.0,10,7.6,False
+2024-10-02 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-10-02 18:15:00,Bent Over Row,2,75.0,8,8.1,False
+2024-10-02 18:15:00,Bent Over Row,3,75.0,8,8.5,False
+2024-10-02 18:15:00,Bent Over Row,4,75.0,7,7.6,False
+2024-10-02 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-10-02 18:15:00,Pull Up,2,82.0,7,8.4,False
+2024-10-02 18:15:00,Pull Up,3,82.0,7,8.8,False
+2024-10-02 18:15:00,Pull Up,4,82.0,7,7.9,False
+2024-10-04 18:05:00,Squat,1,60.0,8,5.0,True
+2024-10-04 18:15:00,Squat,2,100.0,6,8.2,False
+2024-10-04 18:15:00,Squat,3,100.0,6,8.2,False
+2024-10-04 18:15:00,Squat,4,100.0,6,9.0,False
+2024-10-04 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-10-04 18:15:00,Romanian Deadlift,2,97.5,8,7.8,False
+2024-10-04 18:15:00,Romanian Deadlift,3,97.5,8,7.8,False
+2024-10-04 18:15:00,Romanian Deadlift,4,97.5,8,8.1,False
+2024-10-04 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-10-04 18:15:00,Reverse Lunge,2,18.0,10,8.4,False
+2024-10-04 18:15:00,Reverse Lunge,3,18.0,10,8.9,False
+2024-10-04 18:15:00,Reverse Lunge,4,18.0,10,7.9,False
+2024-10-07 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-10-07 18:15:00,Bench Press,2,77.5,6,8.4,False
+2024-10-07 18:15:00,Bench Press,3,77.5,6,7.6,False
+2024-10-07 18:15:00,Bench Press,4,77.5,6,7.5,False
+2024-10-07 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-10-07 18:15:00,Overhead Press,2,47.5,8,8.2,False
+2024-10-07 18:15:00,Overhead Press,3,47.5,8,8.5,False
+2024-10-07 18:15:00,Overhead Press,4,47.5,8,8.2,False
+2024-10-07 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-10-07 18:15:00,Incline Bench Press,2,27.0,10,8.6,False
+2024-10-07 18:15:00,Incline Bench Press,3,27.0,10,7.6,False
+2024-10-07 18:15:00,Incline Bench Press,4,27.0,10,8.9,False
+2024-10-09 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-10-09 18:15:00,Bent Over Row,2,75.0,8,8.6,False
+2024-10-09 18:15:00,Bent Over Row,3,75.0,8,8.6,False
+2024-10-09 18:15:00,Bent Over Row,4,75.0,7,8.4,False
+2024-10-09 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-10-09 18:15:00,Pull Up,2,82.0,7,8.6,False
+2024-10-09 18:15:00,Pull Up,3,82.0,7,7.8,False
+2024-10-09 18:15:00,Pull Up,4,82.0,6,8.5,False
+2024-10-11 18:05:00,Squat,1,60.0,8,5.0,True
+2024-10-11 18:15:00,Squat,2,100.0,6,7.6,False
+2024-10-11 18:15:00,Squat,3,100.0,6,8.1,False
+2024-10-11 18:15:00,Squat,4,100.0,5,8.9,False
+2024-10-11 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-10-11 18:15:00,Romanian Deadlift,2,97.5,8,8.3,False
+2024-10-11 18:15:00,Romanian Deadlift,3,97.5,8,7.5,False
+2024-10-11 18:15:00,Romanian Deadlift,4,97.5,8,7.5,False
+2024-10-11 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-10-11 18:15:00,Reverse Lunge,2,18.0,10,8.9,False
+2024-10-11 18:15:00,Reverse Lunge,3,18.0,10,8.3,False
+2024-10-11 18:15:00,Reverse Lunge,4,18.0,10,8.9,False
+2024-10-14 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-10-14 18:15:00,Bench Press,2,80.0,6,8.9,False
+2024-10-14 18:15:00,Bench Press,3,80.0,6,8.3,False
+2024-10-14 18:15:00,Bench Press,4,80.0,6,8.2,False
+2024-10-14 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-10-14 18:15:00,Overhead Press,2,50.0,8,7.7,False
+2024-10-14 18:15:00,Overhead Press,3,50.0,8,8.3,False
+2024-10-14 18:15:00,Overhead Press,4,50.0,8,8.0,False
+2024-10-14 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-10-14 18:15:00,Incline Bench Press,2,27.0,10,7.9,False
+2024-10-14 18:15:00,Incline Bench Press,3,27.0,10,8.7,False
+2024-10-14 18:15:00,Incline Bench Press,4,27.0,9,8.1,False
+2024-10-16 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-10-16 18:15:00,Bent Over Row,2,72.5,8,8.0,False
+2024-10-16 18:15:00,Bent Over Row,3,72.5,8,9.0,False
+2024-10-16 18:15:00,Bent Over Row,4,72.5,8,8.7,False
+2024-10-16 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-10-16 18:15:00,Pull Up,2,82.0,7,8.5,False
+2024-10-16 18:15:00,Pull Up,3,82.0,7,8.3,False
+2024-10-16 18:15:00,Pull Up,4,82.0,6,8.9,False
+2024-10-18 18:05:00,Squat,1,57.5,8,5.0,True
+2024-10-18 18:15:00,Squat,2,97.5,6,8.5,False
+2024-10-18 18:15:00,Squat,3,97.5,6,7.5,False
+2024-10-18 18:15:00,Squat,4,97.5,6,7.8,False
+2024-10-18 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-10-18 18:15:00,Romanian Deadlift,2,95.0,8,8.5,False
+2024-10-18 18:15:00,Romanian Deadlift,3,95.0,8,8.9,False
+2024-10-18 18:15:00,Romanian Deadlift,4,95.0,7,7.9,False
+2024-10-18 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-10-18 18:15:00,Reverse Lunge,2,18.0,10,8.7,False
+2024-10-18 18:15:00,Reverse Lunge,3,18.0,10,8.7,False
+2024-10-18 18:15:00,Reverse Lunge,4,18.0,10,9.0,False
+2024-10-21 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-10-21 18:15:00,Bench Press,2,80.0,6,8.9,False
+2024-10-21 18:15:00,Bench Press,3,80.0,6,8.2,False
+2024-10-21 18:15:00,Bench Press,4,80.0,5,8.0,False
+2024-10-21 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-10-21 18:15:00,Overhead Press,2,50.0,8,8.9,False
+2024-10-21 18:15:00,Overhead Press,3,50.0,8,7.9,False
+2024-10-21 18:15:00,Overhead Press,4,50.0,8,8.9,False
+2024-10-21 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-10-21 18:15:00,Incline Bench Press,2,27.0,10,8.1,False
+2024-10-21 18:15:00,Incline Bench Press,3,27.0,10,8.3,False
+2024-10-21 18:15:00,Incline Bench Press,4,27.0,10,8.4,False
+2024-10-23 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-10-23 18:15:00,Bent Over Row,2,75.0,8,7.5,False
+2024-10-23 18:15:00,Bent Over Row,3,75.0,8,7.7,False
+2024-10-23 18:15:00,Bent Over Row,4,75.0,8,7.9,False
+2024-10-23 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-10-23 18:15:00,Pull Up,2,82.0,7,7.8,False
+2024-10-23 18:15:00,Pull Up,3,82.0,7,8.2,False
+2024-10-23 18:15:00,Pull Up,4,82.0,7,7.6,False
+2024-10-25 18:05:00,Squat,1,57.5,8,5.0,True
+2024-10-25 18:15:00,Squat,2,97.5,6,8.7,False
+2024-10-25 18:15:00,Squat,3,97.5,6,8.7,False
+2024-10-25 18:15:00,Squat,4,97.5,5,7.8,False
+2024-10-25 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-10-25 18:15:00,Romanian Deadlift,2,95.0,8,8.4,False
+2024-10-25 18:15:00,Romanian Deadlift,3,95.0,8,8.3,False
+2024-10-25 18:15:00,Romanian Deadlift,4,95.0,7,8.5,False
+2024-10-25 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-10-25 18:15:00,Reverse Lunge,2,18.0,10,8.9,False
+2024-10-25 18:15:00,Reverse Lunge,3,18.0,10,8.9,False
+2024-10-25 18:15:00,Reverse Lunge,4,18.0,10,7.9,False
+2024-10-28 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-10-28 18:15:00,Bench Press,2,80.0,6,8.2,False
+2024-10-28 18:15:00,Bench Press,3,80.0,6,8.9,False
+2024-10-28 18:15:00,Bench Press,4,80.0,6,8.0,False
+2024-10-28 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-10-28 18:15:00,Overhead Press,2,47.5,8,8.5,False
+2024-10-28 18:15:00,Overhead Press,3,47.5,8,7.7,False
+2024-10-28 18:15:00,Overhead Press,4,47.5,8,7.9,False
+2024-10-28 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-10-28 18:15:00,Incline Bench Press,2,27.0,10,8.6,False
+2024-10-28 18:15:00,Incline Bench Press,3,27.0,10,8.4,False
+2024-10-28 18:15:00,Incline Bench Press,4,27.0,10,8.6,False
+2024-10-30 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-10-30 18:15:00,Bent Over Row,2,75.0,8,8.5,False
+2024-10-30 18:15:00,Bent Over Row,3,75.0,8,8.7,False
+2024-10-30 18:15:00,Bent Over Row,4,75.0,8,8.4,False
+2024-10-30 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-10-30 18:15:00,Pull Up,2,82.0,7,8.7,False
+2024-10-30 18:15:00,Pull Up,3,82.0,7,7.7,False
+2024-10-30 18:15:00,Pull Up,4,82.0,7,7.9,False
+2024-11-01 18:05:00,Squat,1,57.5,8,5.0,True
+2024-11-01 18:15:00,Squat,2,97.5,6,8.4,False
+2024-11-01 18:15:00,Squat,3,97.5,6,8.0,False
+2024-11-01 18:15:00,Squat,4,97.5,6,8.2,False
+2024-11-01 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-11-01 18:15:00,Romanian Deadlift,2,92.5,8,8.0,False
+2024-11-01 18:15:00,Romanian Deadlift,3,92.5,8,7.8,False
+2024-11-01 18:15:00,Romanian Deadlift,4,92.5,8,8.7,False
+2024-11-01 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-11-01 18:15:00,Reverse Lunge,2,18.0,10,7.7,False
+2024-11-01 18:15:00,Reverse Lunge,3,18.0,10,8.8,False
+2024-11-01 18:15:00,Reverse Lunge,4,18.0,9,7.7,False
+2024-11-04 18:05:00,Bench Press,1,50.0,8,5.0,True
+2024-11-04 18:15:00,Bench Press,2,82.5,6,7.5,False
+2024-11-04 18:15:00,Bench Press,3,82.5,6,8.2,False
+2024-11-04 18:15:00,Bench Press,4,82.5,6,8.0,False
+2024-11-04 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-11-04 18:15:00,Overhead Press,2,50.0,8,8.0,False
+2024-11-04 18:15:00,Overhead Press,3,50.0,8,7.6,False
+2024-11-04 18:15:00,Overhead Press,4,50.0,8,7.8,False
+2024-11-04 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-11-04 18:15:00,Incline Bench Press,2,27.0,10,8.4,False
+2024-11-04 18:15:00,Incline Bench Press,3,27.0,10,8.5,False
+2024-11-04 18:15:00,Incline Bench Press,4,27.0,10,7.7,False
+2024-11-06 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-11-06 18:15:00,Bent Over Row,2,72.5,8,8.1,False
+2024-11-06 18:15:00,Bent Over Row,3,72.5,8,7.6,False
+2024-11-06 18:15:00,Bent Over Row,4,72.5,8,8.6,False
+2024-11-06 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-11-06 18:15:00,Pull Up,2,82.0,7,8.2,False
+2024-11-06 18:15:00,Pull Up,3,82.0,7,7.6,False
+2024-11-06 18:15:00,Pull Up,4,82.0,7,7.7,False
+2024-11-08 18:05:00,Squat,1,62.5,8,5.0,True
+2024-11-08 18:15:00,Squat,2,102.5,6,8.5,False
+2024-11-08 18:15:00,Squat,3,102.5,6,8.0,False
+2024-11-08 18:15:00,Squat,4,102.5,6,7.7,False
+2024-11-08 18:05:00,Romanian Deadlift,1,55.0,8,5.0,True
+2024-11-08 18:15:00,Romanian Deadlift,2,92.5,8,8.7,False
+2024-11-08 18:15:00,Romanian Deadlift,3,92.5,8,8.7,False
+2024-11-08 18:15:00,Romanian Deadlift,4,92.5,7,7.6,False
+2024-11-08 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-11-08 18:15:00,Reverse Lunge,2,18.0,10,8.1,False
+2024-11-08 18:15:00,Reverse Lunge,3,18.0,10,7.7,False
+2024-11-08 18:15:00,Reverse Lunge,4,18.0,10,8.7,False
+2024-11-13 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-11-13 18:15:00,Bent Over Row,2,75.0,8,7.8,False
+2024-11-13 18:15:00,Bent Over Row,3,75.0,8,8.0,False
+2024-11-13 18:15:00,Bent Over Row,4,75.0,8,7.7,False
+2024-11-13 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-11-13 18:15:00,Pull Up,2,82.0,7,8.5,False
+2024-11-13 18:15:00,Pull Up,3,82.0,7,8.4,False
+2024-11-13 18:15:00,Pull Up,4,82.0,7,8.3,False
+2024-11-18 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-11-18 18:15:00,Bench Press,2,77.5,6,8.8,False
+2024-11-18 18:15:00,Bench Press,3,77.5,6,9.0,False
+2024-11-18 18:15:00,Bench Press,4,77.5,6,8.8,False
+2024-11-18 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-11-18 18:15:00,Overhead Press,2,50.0,8,8.2,False
+2024-11-18 18:15:00,Overhead Press,3,50.0,8,7.7,False
+2024-11-18 18:15:00,Overhead Press,4,50.0,8,8.1,False
+2024-11-18 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-11-18 18:15:00,Incline Bench Press,2,27.0,10,7.5,False
+2024-11-18 18:15:00,Incline Bench Press,3,27.0,10,7.7,False
+2024-11-18 18:15:00,Incline Bench Press,4,27.0,10,9.0,False
+2024-11-20 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-11-20 18:15:00,Bent Over Row,2,72.5,8,8.0,False
+2024-11-20 18:15:00,Bent Over Row,3,72.5,8,8.2,False
+2024-11-20 18:15:00,Bent Over Row,4,72.5,8,7.9,False
+2024-11-20 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-11-20 18:15:00,Pull Up,2,82.0,7,8.9,False
+2024-11-20 18:15:00,Pull Up,3,82.0,7,8.7,False
+2024-11-20 18:15:00,Pull Up,4,82.0,7,7.5,False
+2024-11-22 18:05:00,Squat,1,57.5,8,5.0,True
+2024-11-22 18:15:00,Squat,2,97.5,6,8.0,False
+2024-11-22 18:15:00,Squat,3,97.5,6,8.4,False
+2024-11-22 18:15:00,Squat,4,97.5,6,7.8,False
+2024-11-22 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-11-22 18:15:00,Romanian Deadlift,2,95.0,8,8.4,False
+2024-11-22 18:15:00,Romanian Deadlift,3,95.0,8,7.9,False
+2024-11-22 18:15:00,Romanian Deadlift,4,95.0,8,8.2,False
+2024-11-22 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-11-22 18:15:00,Reverse Lunge,2,18.0,10,8.2,False
+2024-11-22 18:15:00,Reverse Lunge,3,18.0,10,7.5,False
+2024-11-22 18:15:00,Reverse Lunge,4,18.0,10,7.6,False
+2024-11-25 18:05:00,Bench Press,1,50.0,8,5.0,True
+2024-11-25 18:15:00,Bench Press,2,82.5,6,8.6,False
+2024-11-25 18:15:00,Bench Press,3,82.5,6,7.8,False
+2024-11-25 18:15:00,Bench Press,4,82.5,6,7.9,False
+2024-11-25 18:05:00,Overhead Press,1,32.5,8,5.0,True
+2024-11-25 18:15:00,Overhead Press,2,52.5,8,8.7,False
+2024-11-25 18:15:00,Overhead Press,3,52.5,8,8.1,False
+2024-11-25 18:15:00,Overhead Press,4,52.5,8,7.5,False
+2024-11-25 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-11-25 18:15:00,Incline Bench Press,2,27.0,10,7.9,False
+2024-11-25 18:15:00,Incline Bench Press,3,27.0,10,7.7,False
+2024-11-25 18:15:00,Incline Bench Press,4,27.0,9,8.5,False
+2024-11-27 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-11-27 18:15:00,Bent Over Row,2,75.0,8,8.0,False
+2024-11-27 18:15:00,Bent Over Row,3,75.0,8,8.8,False
+2024-11-27 18:15:00,Bent Over Row,4,75.0,7,7.9,False
+2024-11-27 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-11-27 18:15:00,Pull Up,2,82.0,7,8.3,False
+2024-11-27 18:15:00,Pull Up,3,82.0,7,8.4,False
+2024-11-27 18:15:00,Pull Up,4,82.0,7,7.6,False
+2024-11-29 18:05:00,Squat,1,57.5,8,5.0,True
+2024-11-29 18:15:00,Squat,2,97.5,6,7.5,False
+2024-11-29 18:15:00,Squat,3,97.5,6,8.5,False
+2024-11-29 18:15:00,Squat,4,97.5,6,8.2,False
+2024-11-29 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-11-29 18:15:00,Romanian Deadlift,2,97.5,8,7.6,False
+2024-11-29 18:15:00,Romanian Deadlift,3,97.5,8,8.6,False
+2024-11-29 18:15:00,Romanian Deadlift,4,97.5,8,8.9,False
+2024-11-29 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-11-29 18:15:00,Reverse Lunge,2,18.0,10,7.7,False
+2024-11-29 18:15:00,Reverse Lunge,3,18.0,10,8.0,False
+2024-11-29 18:15:00,Reverse Lunge,4,18.0,10,8.5,False
+2024-12-02 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-12-02 18:15:00,Bench Press,2,80.0,6,8.4,False
+2024-12-02 18:15:00,Bench Press,3,80.0,6,8.5,False
+2024-12-02 18:15:00,Bench Press,4,80.0,6,8.1,False
+2024-12-02 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-12-02 18:15:00,Overhead Press,2,47.5,8,7.8,False
+2024-12-02 18:15:00,Overhead Press,3,47.5,8,7.6,False
+2024-12-02 18:15:00,Overhead Press,4,47.5,8,8.6,False
+2024-12-02 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-12-02 18:15:00,Incline Bench Press,2,27.0,10,8.8,False
+2024-12-02 18:15:00,Incline Bench Press,3,27.0,10,7.8,False
+2024-12-02 18:15:00,Incline Bench Press,4,27.0,10,8.6,False
+2024-12-04 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-12-04 18:15:00,Bent Over Row,2,75.0,8,7.6,False
+2024-12-04 18:15:00,Bent Over Row,3,75.0,8,7.7,False
+2024-12-04 18:15:00,Bent Over Row,4,75.0,7,7.5,False
+2024-12-04 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-12-04 18:15:00,Pull Up,2,82.0,7,7.6,False
+2024-12-04 18:15:00,Pull Up,3,82.0,7,7.5,False
+2024-12-04 18:15:00,Pull Up,4,82.0,7,7.5,False
+2024-12-06 18:05:00,Squat,1,60.0,8,5.0,True
+2024-12-06 18:15:00,Squat,2,100.0,6,8.8,False
+2024-12-06 18:15:00,Squat,3,100.0,6,8.5,False
+2024-12-06 18:15:00,Squat,4,100.0,6,7.5,False
+2024-12-06 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-12-06 18:15:00,Romanian Deadlift,2,95.0,8,8.3,False
+2024-12-06 18:15:00,Romanian Deadlift,3,95.0,8,7.6,False
+2024-12-06 18:15:00,Romanian Deadlift,4,95.0,8,7.8,False
+2024-12-06 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-12-06 18:15:00,Reverse Lunge,2,18.0,10,8.1,False
+2024-12-06 18:15:00,Reverse Lunge,3,18.0,10,8.1,False
+2024-12-06 18:15:00,Reverse Lunge,4,18.0,9,8.1,False
+2024-12-09 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-12-09 18:15:00,Bench Press,2,80.0,6,8.1,False
+2024-12-09 18:15:00,Bench Press,3,80.0,6,8.3,False
+2024-12-09 18:15:00,Bench Press,4,80.0,5,8.6,False
+2024-12-09 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-12-09 18:15:00,Overhead Press,2,50.0,8,8.0,False
+2024-12-09 18:15:00,Overhead Press,3,50.0,8,7.8,False
+2024-12-09 18:15:00,Overhead Press,4,50.0,8,8.2,False
+2024-12-09 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-12-09 18:15:00,Incline Bench Press,2,27.0,10,8.0,False
+2024-12-09 18:15:00,Incline Bench Press,3,27.0,10,7.9,False
+2024-12-09 18:15:00,Incline Bench Press,4,27.0,10,8.6,False
+2024-12-11 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-12-11 18:15:00,Bent Over Row,2,72.5,8,9.0,False
+2024-12-11 18:15:00,Bent Over Row,3,72.5,8,8.3,False
+2024-12-11 18:15:00,Bent Over Row,4,72.5,8,8.4,False
+2024-12-11 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-12-11 18:15:00,Pull Up,2,82.0,7,7.9,False
+2024-12-11 18:15:00,Pull Up,3,82.0,7,8.3,False
+2024-12-11 18:15:00,Pull Up,4,82.0,7,8.6,False
+2024-12-13 18:05:00,Squat,1,57.5,8,5.0,True
+2024-12-13 18:15:00,Squat,2,97.5,6,8.0,False
+2024-12-13 18:15:00,Squat,3,97.5,6,7.8,False
+2024-12-13 18:15:00,Squat,4,97.5,6,8.9,False
+2024-12-13 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-12-13 18:15:00,Romanian Deadlift,2,97.5,8,7.8,False
+2024-12-13 18:15:00,Romanian Deadlift,3,97.5,8,7.5,False
+2024-12-13 18:15:00,Romanian Deadlift,4,97.5,8,7.8,False
+2024-12-13 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-12-13 18:15:00,Reverse Lunge,2,18.0,10,8.7,False
+2024-12-13 18:15:00,Reverse Lunge,3,18.0,10,8.5,False
+2024-12-13 18:15:00,Reverse Lunge,4,18.0,9,8.2,False
+2024-12-16 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-12-16 18:15:00,Bench Press,2,80.0,6,8.1,False
+2024-12-16 18:15:00,Bench Press,3,80.0,6,8.9,False
+2024-12-16 18:15:00,Bench Press,4,80.0,6,7.6,False
+2024-12-16 18:05:00,Overhead Press,1,32.5,8,5.0,True
+2024-12-16 18:15:00,Overhead Press,2,52.5,8,7.9,False
+2024-12-16 18:15:00,Overhead Press,3,52.5,8,7.6,False
+2024-12-16 18:15:00,Overhead Press,4,52.5,7,8.7,False
+2024-12-16 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-12-16 18:15:00,Incline Bench Press,2,27.0,10,8.4,False
+2024-12-16 18:15:00,Incline Bench Press,3,27.0,10,7.6,False
+2024-12-16 18:15:00,Incline Bench Press,4,27.0,10,8.0,False
+2024-12-18 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2024-12-18 18:15:00,Bent Over Row,2,72.5,8,8.5,False
+2024-12-18 18:15:00,Bent Over Row,3,72.5,8,9.0,False
+2024-12-18 18:15:00,Bent Over Row,4,72.5,7,8.2,False
+2024-12-18 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-12-18 18:15:00,Pull Up,2,82.0,7,7.9,False
+2024-12-18 18:15:00,Pull Up,3,82.0,7,8.1,False
+2024-12-18 18:15:00,Pull Up,4,82.0,7,8.5,False
+2024-12-20 18:05:00,Squat,1,62.5,8,5.0,True
+2024-12-20 18:15:00,Squat,2,102.5,6,8.3,False
+2024-12-20 18:15:00,Squat,3,102.5,6,8.1,False
+2024-12-20 18:15:00,Squat,4,102.5,5,8.2,False
+2024-12-20 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-12-20 18:15:00,Romanian Deadlift,2,95.0,8,8.6,False
+2024-12-20 18:15:00,Romanian Deadlift,3,95.0,8,7.6,False
+2024-12-20 18:15:00,Romanian Deadlift,4,95.0,7,8.8,False
+2024-12-20 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-12-20 18:15:00,Reverse Lunge,2,18.0,10,8.5,False
+2024-12-20 18:15:00,Reverse Lunge,3,18.0,10,8.2,False
+2024-12-20 18:15:00,Reverse Lunge,4,18.0,10,7.9,False
+2024-12-23 18:05:00,Bench Press,1,50.0,8,5.0,True
+2024-12-23 18:15:00,Bench Press,2,82.5,6,8.8,False
+2024-12-23 18:15:00,Bench Press,3,82.5,6,8.7,False
+2024-12-23 18:15:00,Bench Press,4,82.5,5,8.2,False
+2024-12-23 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2024-12-23 18:15:00,Overhead Press,2,47.5,8,8.2,False
+2024-12-23 18:15:00,Overhead Press,3,47.5,8,7.6,False
+2024-12-23 18:15:00,Overhead Press,4,47.5,8,8.5,False
+2024-12-23 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-12-23 18:15:00,Incline Bench Press,2,27.0,10,8.3,False
+2024-12-23 18:15:00,Incline Bench Press,3,27.0,10,8.7,False
+2024-12-23 18:15:00,Incline Bench Press,4,27.0,9,7.7,False
+2024-12-25 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2024-12-25 18:15:00,Bent Over Row,2,75.0,8,8.6,False
+2024-12-25 18:15:00,Bent Over Row,3,75.0,8,7.7,False
+2024-12-25 18:15:00,Bent Over Row,4,75.0,8,7.9,False
+2024-12-25 18:05:00,Pull Up,1,50.0,8,5.0,True
+2024-12-25 18:15:00,Pull Up,2,82.0,7,8.7,False
+2024-12-25 18:15:00,Pull Up,3,82.0,7,8.1,False
+2024-12-25 18:15:00,Pull Up,4,82.0,6,7.6,False
+2024-12-27 18:05:00,Squat,1,60.0,8,5.0,True
+2024-12-27 18:15:00,Squat,2,100.0,6,7.6,False
+2024-12-27 18:15:00,Squat,3,100.0,6,8.4,False
+2024-12-27 18:15:00,Squat,4,100.0,6,8.8,False
+2024-12-27 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2024-12-27 18:15:00,Romanian Deadlift,2,97.5,8,8.4,False
+2024-12-27 18:15:00,Romanian Deadlift,3,97.5,8,7.8,False
+2024-12-27 18:15:00,Romanian Deadlift,4,97.5,8,8.0,False
+2024-12-27 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2024-12-27 18:15:00,Reverse Lunge,2,18.0,10,7.9,False
+2024-12-27 18:15:00,Reverse Lunge,3,18.0,10,7.8,False
+2024-12-27 18:15:00,Reverse Lunge,4,18.0,10,7.8,False
+2024-12-30 18:05:00,Bench Press,1,47.5,8,5.0,True
+2024-12-30 18:15:00,Bench Press,2,80.0,6,7.9,False
+2024-12-30 18:15:00,Bench Press,3,80.0,6,7.6,False
+2024-12-30 18:15:00,Bench Press,4,80.0,5,8.1,False
+2024-12-30 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2024-12-30 18:15:00,Overhead Press,2,50.0,8,8.3,False
+2024-12-30 18:15:00,Overhead Press,3,50.0,8,8.1,False
+2024-12-30 18:15:00,Overhead Press,4,50.0,7,8.7,False
+2024-12-30 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2024-12-30 18:15:00,Incline Bench Press,2,27.0,10,7.9,False
+2024-12-30 18:15:00,Incline Bench Press,3,27.0,10,8.2,False
+2024-12-30 18:15:00,Incline Bench Press,4,27.0,10,8.3,False
+2025-01-01 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2025-01-01 18:15:00,Bent Over Row,2,75.0,8,7.8,False
+2025-01-01 18:15:00,Bent Over Row,3,75.0,8,8.8,False
+2025-01-01 18:15:00,Bent Over Row,4,75.0,8,7.5,False
+2025-01-01 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-01-01 18:15:00,Pull Up,2,82.0,7,8.0,False
+2025-01-01 18:15:00,Pull Up,3,82.0,7,8.4,False
+2025-01-01 18:15:00,Pull Up,4,82.0,7,8.1,False
+2025-01-03 18:05:00,Squat,1,57.5,8,5.0,True
+2025-01-03 18:15:00,Squat,2,97.5,6,7.9,False
+2025-01-03 18:15:00,Squat,3,97.5,6,8.0,False
+2025-01-03 18:15:00,Squat,4,97.5,6,8.4,False
+2025-01-03 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-01-03 18:15:00,Romanian Deadlift,2,95.0,8,8.1,False
+2025-01-03 18:15:00,Romanian Deadlift,3,95.0,8,7.8,False
+2025-01-03 18:15:00,Romanian Deadlift,4,95.0,7,7.6,False
+2025-01-03 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-01-03 18:15:00,Reverse Lunge,2,18.0,10,8.6,False
+2025-01-03 18:15:00,Reverse Lunge,3,18.0,10,8.2,False
+2025-01-03 18:15:00,Reverse Lunge,4,18.0,10,8.1,False
+2025-01-06 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-01-06 18:15:00,Bench Press,2,82.5,6,7.5,False
+2025-01-06 18:15:00,Bench Press,3,82.5,6,8.4,False
+2025-01-06 18:15:00,Bench Press,4,82.5,6,7.5,False
+2025-01-06 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-01-06 18:15:00,Overhead Press,2,50.0,8,8.2,False
+2025-01-06 18:15:00,Overhead Press,3,50.0,8,8.2,False
+2025-01-06 18:15:00,Overhead Press,4,50.0,8,8.2,False
+2025-01-06 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-01-06 18:15:00,Incline Bench Press,2,27.0,10,8.0,False
+2025-01-06 18:15:00,Incline Bench Press,3,27.0,10,7.9,False
+2025-01-06 18:15:00,Incline Bench Press,4,27.0,10,7.9,False
+2025-01-08 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2025-01-08 18:15:00,Bent Over Row,2,72.5,8,7.8,False
+2025-01-08 18:15:00,Bent Over Row,3,72.5,8,8.1,False
+2025-01-08 18:15:00,Bent Over Row,4,72.5,7,7.6,False
+2025-01-08 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-01-08 18:15:00,Pull Up,2,82.0,7,8.8,False
+2025-01-08 18:15:00,Pull Up,3,82.0,7,8.4,False
+2025-01-08 18:15:00,Pull Up,4,82.0,7,8.7,False
+2025-01-10 18:05:00,Squat,1,62.5,8,5.0,True
+2025-01-10 18:15:00,Squat,2,102.5,6,8.3,False
+2025-01-10 18:15:00,Squat,3,102.5,6,7.5,False
+2025-01-10 18:15:00,Squat,4,102.5,6,7.6,False
+2025-01-10 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-01-10 18:15:00,Romanian Deadlift,2,97.5,8,7.7,False
+2025-01-10 18:15:00,Romanian Deadlift,3,97.5,8,7.6,False
+2025-01-10 18:15:00,Romanian Deadlift,4,97.5,7,7.7,False
+2025-01-10 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-01-10 18:15:00,Reverse Lunge,2,18.0,10,8.8,False
+2025-01-10 18:15:00,Reverse Lunge,3,18.0,10,8.8,False
+2025-01-10 18:15:00,Reverse Lunge,4,18.0,10,7.9,False
+2025-01-13 18:05:00,Bench Press,1,47.5,8,5.0,True
+2025-01-13 18:15:00,Bench Press,2,80.0,6,8.1,False
+2025-01-13 18:15:00,Bench Press,3,80.0,6,8.1,False
+2025-01-13 18:15:00,Bench Press,4,80.0,6,8.0,False
+2025-01-13 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-01-13 18:15:00,Overhead Press,2,50.0,8,7.8,False
+2025-01-13 18:15:00,Overhead Press,3,50.0,8,7.5,False
+2025-01-13 18:15:00,Overhead Press,4,50.0,8,8.5,False
+2025-01-13 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-01-13 18:15:00,Incline Bench Press,2,27.0,10,7.7,False
+2025-01-13 18:15:00,Incline Bench Press,3,27.0,10,8.8,False
+2025-01-13 18:15:00,Incline Bench Press,4,27.0,10,8.6,False
+2025-01-15 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-01-15 18:15:00,Bent Over Row,2,77.5,8,8.0,False
+2025-01-15 18:15:00,Bent Over Row,3,77.5,8,7.8,False
+2025-01-15 18:15:00,Bent Over Row,4,77.5,8,7.7,False
+2025-01-15 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-01-15 18:15:00,Pull Up,2,82.0,7,9.0,False
+2025-01-15 18:15:00,Pull Up,3,82.0,7,7.7,False
+2025-01-15 18:15:00,Pull Up,4,82.0,7,7.9,False
+2025-01-17 18:05:00,Squat,1,57.5,8,5.0,True
+2025-01-17 18:15:00,Squat,2,97.5,6,7.8,False
+2025-01-17 18:15:00,Squat,3,97.5,6,8.4,False
+2025-01-17 18:15:00,Squat,4,97.5,6,7.8,False
+2025-01-17 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-01-17 18:15:00,Romanian Deadlift,2,97.5,8,7.6,False
+2025-01-17 18:15:00,Romanian Deadlift,3,97.5,8,7.5,False
+2025-01-17 18:15:00,Romanian Deadlift,4,97.5,7,8.1,False
+2025-01-17 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-01-17 18:15:00,Reverse Lunge,2,18.0,10,7.8,False
+2025-01-17 18:15:00,Reverse Lunge,3,18.0,10,8.7,False
+2025-01-17 18:15:00,Reverse Lunge,4,18.0,10,8.1,False
+2025-01-20 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-01-20 18:15:00,Bench Press,2,82.5,6,7.9,False
+2025-01-20 18:15:00,Bench Press,3,82.5,6,8.9,False
+2025-01-20 18:15:00,Bench Press,4,82.5,6,9.0,False
+2025-01-20 18:05:00,Overhead Press,1,32.5,8,5.0,True
+2025-01-20 18:15:00,Overhead Press,2,52.5,8,9.0,False
+2025-01-20 18:15:00,Overhead Press,3,52.5,8,7.6,False
+2025-01-20 18:15:00,Overhead Press,4,52.5,8,8.7,False
+2025-01-20 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-01-20 18:15:00,Incline Bench Press,2,27.0,10,7.9,False
+2025-01-20 18:15:00,Incline Bench Press,3,27.0,10,8.7,False
+2025-01-20 18:15:00,Incline Bench Press,4,27.0,10,8.8,False
+2025-01-22 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-01-22 18:15:00,Bent Over Row,2,77.5,8,8.4,False
+2025-01-22 18:15:00,Bent Over Row,3,77.5,8,8.1,False
+2025-01-22 18:15:00,Bent Over Row,4,77.5,8,7.9,False
+2025-01-22 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-01-22 18:15:00,Pull Up,2,82.0,7,8.4,False
+2025-01-22 18:15:00,Pull Up,3,82.0,7,7.7,False
+2025-01-22 18:15:00,Pull Up,4,82.0,6,8.0,False
+2025-01-31 18:05:00,Squat,1,60.0,8,5.0,True
+2025-01-31 18:15:00,Squat,2,100.0,6,8.8,False
+2025-01-31 18:15:00,Squat,3,100.0,6,8.7,False
+2025-01-31 18:15:00,Squat,4,100.0,6,8.7,False
+2025-01-31 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-01-31 18:15:00,Romanian Deadlift,2,95.0,8,8.2,False
+2025-01-31 18:15:00,Romanian Deadlift,3,95.0,8,8.9,False
+2025-01-31 18:15:00,Romanian Deadlift,4,95.0,8,8.8,False
+2025-01-31 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-01-31 18:15:00,Reverse Lunge,2,18.0,10,8.2,False
+2025-01-31 18:15:00,Reverse Lunge,3,18.0,10,8.7,False
+2025-01-31 18:15:00,Reverse Lunge,4,18.0,10,8.6,False
+2025-02-03 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-02-03 18:15:00,Bench Press,2,82.5,6,8.3,False
+2025-02-03 18:15:00,Bench Press,3,82.5,6,8.4,False
+2025-02-03 18:15:00,Bench Press,4,82.5,6,7.8,False
+2025-02-03 18:05:00,Overhead Press,1,32.5,8,5.0,True
+2025-02-03 18:15:00,Overhead Press,2,52.5,8,8.7,False
+2025-02-03 18:15:00,Overhead Press,3,52.5,8,8.6,False
+2025-02-03 18:15:00,Overhead Press,4,52.5,7,8.9,False
+2025-02-03 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-02-03 18:15:00,Incline Bench Press,2,27.0,10,8.4,False
+2025-02-03 18:15:00,Incline Bench Press,3,27.0,10,7.9,False
+2025-02-03 18:15:00,Incline Bench Press,4,27.0,10,8.2,False
+2025-02-05 18:05:00,Bent Over Row,1,42.5,8,5.0,True
+2025-02-05 18:15:00,Bent Over Row,2,72.5,8,8.7,False
+2025-02-05 18:15:00,Bent Over Row,3,72.5,8,8.3,False
+2025-02-05 18:15:00,Bent Over Row,4,72.5,8,8.9,False
+2025-02-05 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-02-05 18:15:00,Pull Up,2,82.0,7,7.5,False
+2025-02-05 18:15:00,Pull Up,3,82.0,7,8.8,False
+2025-02-05 18:15:00,Pull Up,4,82.0,7,8.7,False
+2025-02-07 18:05:00,Squat,1,60.0,8,5.0,True
+2025-02-07 18:15:00,Squat,2,100.0,6,8.9,False
+2025-02-07 18:15:00,Squat,3,100.0,6,8.0,False
+2025-02-07 18:15:00,Squat,4,100.0,6,8.3,False
+2025-02-07 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-02-07 18:15:00,Romanian Deadlift,2,95.0,8,7.6,False
+2025-02-07 18:15:00,Romanian Deadlift,3,95.0,8,9.0,False
+2025-02-07 18:15:00,Romanian Deadlift,4,95.0,8,8.8,False
+2025-02-07 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-02-07 18:15:00,Reverse Lunge,2,18.0,10,7.5,False
+2025-02-07 18:15:00,Reverse Lunge,3,18.0,10,7.9,False
+2025-02-07 18:15:00,Reverse Lunge,4,18.0,10,8.7,False
+2025-02-10 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-02-10 18:15:00,Bench Press,2,82.5,6,7.5,False
+2025-02-10 18:15:00,Bench Press,3,82.5,6,8.8,False
+2025-02-10 18:15:00,Bench Press,4,82.5,6,8.1,False
+2025-02-10 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-02-10 18:15:00,Overhead Press,2,50.0,8,8.7,False
+2025-02-10 18:15:00,Overhead Press,3,50.0,8,8.7,False
+2025-02-10 18:15:00,Overhead Press,4,50.0,8,7.8,False
+2025-02-10 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-02-10 18:15:00,Incline Bench Press,2,27.0,10,8.4,False
+2025-02-10 18:15:00,Incline Bench Press,3,27.0,10,8.2,False
+2025-02-10 18:15:00,Incline Bench Press,4,27.0,10,8.5,False
+2025-02-12 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-02-12 18:15:00,Bent Over Row,2,77.5,8,7.7,False
+2025-02-12 18:15:00,Bent Over Row,3,77.5,8,7.7,False
+2025-02-12 18:15:00,Bent Over Row,4,77.5,8,9.0,False
+2025-02-12 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-02-12 18:15:00,Pull Up,2,82.0,7,8.6,False
+2025-02-12 18:15:00,Pull Up,3,82.0,7,8.0,False
+2025-02-12 18:15:00,Pull Up,4,82.0,7,7.5,False
+2025-02-14 18:05:00,Squat,1,60.0,8,5.0,True
+2025-02-14 18:15:00,Squat,2,100.0,6,8.0,False
+2025-02-14 18:15:00,Squat,3,100.0,6,7.6,False
+2025-02-14 18:15:00,Squat,4,100.0,6,8.0,False
+2025-02-14 18:05:00,Romanian Deadlift,1,60.0,8,5.0,True
+2025-02-14 18:15:00,Romanian Deadlift,2,100.0,8,8.8,False
+2025-02-14 18:15:00,Romanian Deadlift,3,100.0,8,7.8,False
+2025-02-14 18:15:00,Romanian Deadlift,4,100.0,7,8.7,False
+2025-02-14 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-02-14 18:15:00,Reverse Lunge,2,18.0,10,7.8,False
+2025-02-14 18:15:00,Reverse Lunge,3,18.0,10,7.9,False
+2025-02-14 18:15:00,Reverse Lunge,4,18.0,10,8.3,False
+2025-02-17 18:05:00,Bench Press,1,47.5,8,5.0,True
+2025-02-17 18:15:00,Bench Press,2,80.0,6,7.7,False
+2025-02-17 18:15:00,Bench Press,3,80.0,6,8.7,False
+2025-02-17 18:15:00,Bench Press,4,80.0,6,8.6,False
+2025-02-17 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-02-17 18:15:00,Overhead Press,2,50.0,8,7.7,False
+2025-02-17 18:15:00,Overhead Press,3,50.0,8,8.6,False
+2025-02-17 18:15:00,Overhead Press,4,50.0,8,8.5,False
+2025-02-17 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-02-17 18:15:00,Incline Bench Press,2,27.0,10,7.9,False
+2025-02-17 18:15:00,Incline Bench Press,3,27.0,10,8.1,False
+2025-02-17 18:15:00,Incline Bench Press,4,27.0,10,8.8,False
+2025-02-19 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2025-02-19 18:15:00,Bent Over Row,2,75.0,8,9.0,False
+2025-02-19 18:15:00,Bent Over Row,3,75.0,8,7.9,False
+2025-02-19 18:15:00,Bent Over Row,4,75.0,8,7.8,False
+2025-02-19 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-02-19 18:15:00,Pull Up,2,82.0,7,7.9,False
+2025-02-19 18:15:00,Pull Up,3,82.0,7,7.6,False
+2025-02-19 18:15:00,Pull Up,4,82.0,6,8.1,False
+2025-02-21 18:05:00,Squat,1,60.0,8,5.0,True
+2025-02-21 18:15:00,Squat,2,100.0,6,8.9,False
+2025-02-21 18:15:00,Squat,3,100.0,6,7.9,False
+2025-02-21 18:15:00,Squat,4,100.0,6,7.9,False
+2025-02-21 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-02-21 18:15:00,Romanian Deadlift,2,97.5,8,7.6,False
+2025-02-21 18:15:00,Romanian Deadlift,3,97.5,8,7.5,False
+2025-02-21 18:15:00,Romanian Deadlift,4,97.5,8,7.6,False
+2025-02-21 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-02-21 18:15:00,Reverse Lunge,2,18.0,10,8.8,False
+2025-02-21 18:15:00,Reverse Lunge,3,18.0,10,7.6,False
+2025-02-21 18:15:00,Reverse Lunge,4,18.0,10,7.9,False
+2025-02-24 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-02-24 18:15:00,Bench Press,2,82.5,6,8.6,False
+2025-02-24 18:15:00,Bench Press,3,82.5,6,7.5,False
+2025-02-24 18:15:00,Bench Press,4,82.5,6,8.8,False
+2025-02-24 18:05:00,Overhead Press,1,32.5,8,5.0,True
+2025-02-24 18:15:00,Overhead Press,2,52.5,8,7.9,False
+2025-02-24 18:15:00,Overhead Press,3,52.5,8,7.9,False
+2025-02-24 18:15:00,Overhead Press,4,52.5,8,8.6,False
+2025-02-24 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-02-24 18:15:00,Incline Bench Press,2,27.0,10,8.5,False
+2025-02-24 18:15:00,Incline Bench Press,3,27.0,10,8.3,False
+2025-02-24 18:15:00,Incline Bench Press,4,27.0,10,8.7,False
+2025-02-26 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2025-02-26 18:15:00,Bent Over Row,2,75.0,8,8.3,False
+2025-02-26 18:15:00,Bent Over Row,3,75.0,8,7.6,False
+2025-02-26 18:15:00,Bent Over Row,4,75.0,8,7.8,False
+2025-02-26 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-02-26 18:15:00,Pull Up,2,82.0,7,7.9,False
+2025-02-26 18:15:00,Pull Up,3,82.0,7,7.6,False
+2025-02-26 18:15:00,Pull Up,4,82.0,7,8.2,False
+2025-02-28 18:05:00,Squat,1,62.5,8,5.0,True
+2025-02-28 18:15:00,Squat,2,102.5,6,8.9,False
+2025-02-28 18:15:00,Squat,3,102.5,6,8.4,False
+2025-02-28 18:15:00,Squat,4,102.5,5,7.9,False
+2025-02-28 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-02-28 18:15:00,Romanian Deadlift,2,95.0,8,8.4,False
+2025-02-28 18:15:00,Romanian Deadlift,3,95.0,8,8.6,False
+2025-02-28 18:15:00,Romanian Deadlift,4,95.0,8,7.9,False
+2025-02-28 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-02-28 18:15:00,Reverse Lunge,2,18.0,10,8.2,False
+2025-02-28 18:15:00,Reverse Lunge,3,18.0,10,7.9,False
+2025-02-28 18:15:00,Reverse Lunge,4,18.0,9,8.6,False
+2025-03-03 18:05:00,Bench Press,1,47.5,8,5.0,True
+2025-03-03 18:15:00,Bench Press,2,80.0,6,7.9,False
+2025-03-03 18:15:00,Bench Press,3,80.0,6,7.6,False
+2025-03-03 18:15:00,Bench Press,4,80.0,6,8.4,False
+2025-03-03 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2025-03-03 18:15:00,Overhead Press,2,47.5,8,7.5,False
+2025-03-03 18:15:00,Overhead Press,3,47.5,8,8.6,False
+2025-03-03 18:15:00,Overhead Press,4,47.5,8,8.0,False
+2025-03-03 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-03-03 18:15:00,Incline Bench Press,2,27.0,10,8.6,False
+2025-03-03 18:15:00,Incline Bench Press,3,27.0,10,8.6,False
+2025-03-03 18:15:00,Incline Bench Press,4,27.0,10,8.1,False
+2025-03-05 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-03-05 18:15:00,Bent Over Row,2,77.5,8,8.9,False
+2025-03-05 18:15:00,Bent Over Row,3,77.5,8,8.1,False
+2025-03-05 18:15:00,Bent Over Row,4,77.5,8,8.7,False
+2025-03-05 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-03-05 18:15:00,Pull Up,2,82.0,7,7.9,False
+2025-03-05 18:15:00,Pull Up,3,82.0,7,7.9,False
+2025-03-05 18:15:00,Pull Up,4,82.0,6,8.6,False
+2025-03-07 18:05:00,Squat,1,57.5,8,5.0,True
+2025-03-07 18:15:00,Squat,2,97.5,6,7.6,False
+2025-03-07 18:15:00,Squat,3,97.5,6,8.3,False
+2025-03-07 18:15:00,Squat,4,97.5,5,7.9,False
+2025-03-07 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-03-07 18:15:00,Romanian Deadlift,2,97.5,8,8.3,False
+2025-03-07 18:15:00,Romanian Deadlift,3,97.5,8,8.7,False
+2025-03-07 18:15:00,Romanian Deadlift,4,97.5,7,8.2,False
+2025-03-07 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-03-07 18:15:00,Reverse Lunge,2,18.0,10,8.8,False
+2025-03-07 18:15:00,Reverse Lunge,3,18.0,10,7.7,False
+2025-03-07 18:15:00,Reverse Lunge,4,18.0,10,8.5,False
+2025-03-10 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-03-10 18:15:00,Bench Press,2,82.5,6,8.4,False
+2025-03-10 18:15:00,Bench Press,3,82.5,6,9.0,False
+2025-03-10 18:15:00,Bench Press,4,82.5,5,7.7,False
+2025-03-10 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-03-10 18:15:00,Overhead Press,2,50.0,8,8.0,False
+2025-03-10 18:15:00,Overhead Press,3,50.0,8,8.1,False
+2025-03-10 18:15:00,Overhead Press,4,50.0,7,8.9,False
+2025-03-10 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-03-10 18:15:00,Incline Bench Press,2,27.0,10,8.5,False
+2025-03-10 18:15:00,Incline Bench Press,3,27.0,10,8.6,False
+2025-03-10 18:15:00,Incline Bench Press,4,27.0,10,7.6,False
+2025-03-12 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2025-03-12 18:15:00,Bent Over Row,2,75.0,8,8.7,False
+2025-03-12 18:15:00,Bent Over Row,3,75.0,8,8.3,False
+2025-03-12 18:15:00,Bent Over Row,4,75.0,8,8.1,False
+2025-03-12 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-03-12 18:15:00,Pull Up,2,82.0,7,7.6,False
+2025-03-12 18:15:00,Pull Up,3,82.0,7,8.0,False
+2025-03-12 18:15:00,Pull Up,4,82.0,6,8.4,False
+2025-03-14 18:05:00,Squat,1,62.5,8,5.0,True
+2025-03-14 18:15:00,Squat,2,102.5,6,8.8,False
+2025-03-14 18:15:00,Squat,3,102.5,6,7.8,False
+2025-03-14 18:15:00,Squat,4,102.5,6,8.2,False
+2025-03-14 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-03-14 18:15:00,Romanian Deadlift,2,97.5,8,8.9,False
+2025-03-14 18:15:00,Romanian Deadlift,3,97.5,8,8.3,False
+2025-03-14 18:15:00,Romanian Deadlift,4,97.5,8,8.6,False
+2025-03-14 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-03-14 18:15:00,Reverse Lunge,2,18.0,10,8.3,False
+2025-03-14 18:15:00,Reverse Lunge,3,18.0,10,7.6,False
+2025-03-14 18:15:00,Reverse Lunge,4,18.0,10,7.7,False
+2025-03-17 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-03-17 18:15:00,Bench Press,2,82.5,6,8.0,False
+2025-03-17 18:15:00,Bench Press,3,82.5,6,8.5,False
+2025-03-17 18:15:00,Bench Press,4,82.5,6,8.9,False
+2025-03-17 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2025-03-17 18:15:00,Overhead Press,2,47.5,8,8.9,False
+2025-03-17 18:15:00,Overhead Press,3,47.5,8,7.5,False
+2025-03-17 18:15:00,Overhead Press,4,47.5,7,8.1,False
+2025-03-17 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-03-17 18:15:00,Incline Bench Press,2,27.0,10,8.1,False
+2025-03-17 18:15:00,Incline Bench Press,3,27.0,10,7.9,False
+2025-03-17 18:15:00,Incline Bench Press,4,27.0,10,8.4,False
+2025-03-19 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2025-03-19 18:15:00,Bent Over Row,2,75.0,8,7.7,False
+2025-03-19 18:15:00,Bent Over Row,3,75.0,8,8.6,False
+2025-03-19 18:15:00,Bent Over Row,4,75.0,8,8.7,False
+2025-03-19 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-03-19 18:15:00,Pull Up,2,82.0,7,7.6,False
+2025-03-19 18:15:00,Pull Up,3,82.0,7,8.6,False
+2025-03-19 18:15:00,Pull Up,4,82.0,7,8.2,False
+2025-03-21 18:05:00,Squat,1,62.5,8,5.0,True
+2025-03-21 18:15:00,Squat,2,102.5,6,8.7,False
+2025-03-21 18:15:00,Squat,3,102.5,6,8.6,False
+2025-03-21 18:15:00,Squat,4,102.5,6,7.5,False
+2025-03-21 18:05:00,Romanian Deadlift,1,60.0,8,5.0,True
+2025-03-21 18:15:00,Romanian Deadlift,2,100.0,8,8.9,False
+2025-03-21 18:15:00,Romanian Deadlift,3,100.0,8,7.8,False
+2025-03-21 18:15:00,Romanian Deadlift,4,100.0,7,8.7,False
+2025-03-21 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-03-21 18:15:00,Reverse Lunge,2,18.0,10,8.4,False
+2025-03-21 18:15:00,Reverse Lunge,3,18.0,10,8.0,False
+2025-03-21 18:15:00,Reverse Lunge,4,18.0,10,8.3,False
+2025-03-24 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-03-24 18:15:00,Bench Press,2,82.5,6,7.8,False
+2025-03-24 18:15:00,Bench Press,3,82.5,6,8.7,False
+2025-03-24 18:15:00,Bench Press,4,82.5,5,7.8,False
+2025-03-24 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-03-24 18:15:00,Overhead Press,2,50.0,8,8.4,False
+2025-03-24 18:15:00,Overhead Press,3,50.0,8,7.7,False
+2025-03-24 18:15:00,Overhead Press,4,50.0,7,7.9,False
+2025-03-24 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-03-24 18:15:00,Incline Bench Press,2,27.0,10,8.0,False
+2025-03-24 18:15:00,Incline Bench Press,3,27.0,10,7.6,False
+2025-03-24 18:15:00,Incline Bench Press,4,27.0,10,7.6,False
+2025-03-26 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-03-26 18:15:00,Bent Over Row,2,77.5,8,7.5,False
+2025-03-26 18:15:00,Bent Over Row,3,77.5,8,7.7,False
+2025-03-26 18:15:00,Bent Over Row,4,77.5,8,8.0,False
+2025-03-26 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-03-26 18:15:00,Pull Up,2,82.0,7,8.6,False
+2025-03-26 18:15:00,Pull Up,3,82.0,7,7.6,False
+2025-03-26 18:15:00,Pull Up,4,82.0,6,7.8,False
+2025-03-28 18:05:00,Squat,1,62.5,8,5.0,True
+2025-03-28 18:15:00,Squat,2,102.5,6,8.0,False
+2025-03-28 18:15:00,Squat,3,102.5,6,8.3,False
+2025-03-28 18:15:00,Squat,4,102.5,6,9.0,False
+2025-03-28 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-03-28 18:15:00,Romanian Deadlift,2,95.0,8,8.7,False
+2025-03-28 18:15:00,Romanian Deadlift,3,95.0,8,8.0,False
+2025-03-28 18:15:00,Romanian Deadlift,4,95.0,7,8.8,False
+2025-03-28 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-03-28 18:15:00,Reverse Lunge,2,18.0,10,8.9,False
+2025-03-28 18:15:00,Reverse Lunge,3,18.0,10,8.6,False
+2025-03-28 18:15:00,Reverse Lunge,4,18.0,10,8.1,False
+2025-03-31 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-03-31 18:15:00,Bench Press,2,82.5,6,8.5,False
+2025-03-31 18:15:00,Bench Press,3,82.5,6,8.6,False
+2025-03-31 18:15:00,Bench Press,4,82.5,6,7.6,False
+2025-03-31 18:05:00,Overhead Press,1,32.5,8,5.0,True
+2025-03-31 18:15:00,Overhead Press,2,52.5,8,8.3,False
+2025-03-31 18:15:00,Overhead Press,3,52.5,8,7.7,False
+2025-03-31 18:15:00,Overhead Press,4,52.5,8,8.4,False
+2025-03-31 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-03-31 18:15:00,Incline Bench Press,2,27.0,10,8.5,False
+2025-03-31 18:15:00,Incline Bench Press,3,27.0,10,8.4,False
+2025-03-31 18:15:00,Incline Bench Press,4,27.0,9,8.3,False
+2025-04-02 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-04-02 18:15:00,Bent Over Row,2,77.5,8,8.6,False
+2025-04-02 18:15:00,Bent Over Row,3,77.5,8,8.3,False
+2025-04-02 18:15:00,Bent Over Row,4,77.5,7,8.5,False
+2025-04-02 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-04-02 18:15:00,Pull Up,2,82.0,7,8.4,False
+2025-04-02 18:15:00,Pull Up,3,82.0,7,8.0,False
+2025-04-02 18:15:00,Pull Up,4,82.0,6,8.9,False
+2025-04-04 18:05:00,Squat,1,60.0,8,5.0,True
+2025-04-04 18:15:00,Squat,2,100.0,6,7.5,False
+2025-04-04 18:15:00,Squat,3,100.0,6,8.2,False
+2025-04-04 18:15:00,Squat,4,100.0,6,8.5,False
+2025-04-04 18:05:00,Romanian Deadlift,1,60.0,8,5.0,True
+2025-04-04 18:15:00,Romanian Deadlift,2,100.0,8,8.5,False
+2025-04-04 18:15:00,Romanian Deadlift,3,100.0,8,7.7,False
+2025-04-04 18:15:00,Romanian Deadlift,4,100.0,7,8.3,False
+2025-04-04 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-04-04 18:15:00,Reverse Lunge,2,18.0,10,8.4,False
+2025-04-04 18:15:00,Reverse Lunge,3,18.0,10,9.0,False
+2025-04-04 18:15:00,Reverse Lunge,4,18.0,10,7.9,False
+2025-04-07 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-04-07 18:15:00,Bench Press,2,85.0,6,8.5,False
+2025-04-07 18:15:00,Bench Press,3,85.0,6,7.6,False
+2025-04-07 18:15:00,Bench Press,4,85.0,6,7.6,False
+2025-04-07 18:05:00,Overhead Press,1,27.5,8,5.0,True
+2025-04-07 18:15:00,Overhead Press,2,47.5,8,8.6,False
+2025-04-07 18:15:00,Overhead Press,3,47.5,8,7.6,False
+2025-04-07 18:15:00,Overhead Press,4,47.5,8,7.8,False
+2025-04-07 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-04-07 18:15:00,Incline Bench Press,2,27.0,10,8.4,False
+2025-04-07 18:15:00,Incline Bench Press,3,27.0,10,7.8,False
+2025-04-07 18:15:00,Incline Bench Press,4,27.0,10,8.2,False
+2025-04-09 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2025-04-09 18:15:00,Bent Over Row,2,75.0,8,8.6,False
+2025-04-09 18:15:00,Bent Over Row,3,75.0,8,8.7,False
+2025-04-09 18:15:00,Bent Over Row,4,75.0,8,8.9,False
+2025-04-09 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-04-09 18:15:00,Pull Up,2,82.0,7,9.0,False
+2025-04-09 18:15:00,Pull Up,3,82.0,7,8.3,False
+2025-04-09 18:15:00,Pull Up,4,82.0,7,7.6,False
+2025-04-11 18:05:00,Squat,1,60.0,8,5.0,True
+2025-04-11 18:15:00,Squat,2,100.0,6,8.7,False
+2025-04-11 18:15:00,Squat,3,100.0,6,9.0,False
+2025-04-11 18:15:00,Squat,4,100.0,6,8.2,False
+2025-04-11 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-04-11 18:15:00,Romanian Deadlift,2,97.5,8,8.3,False
+2025-04-11 18:15:00,Romanian Deadlift,3,97.5,8,9.0,False
+2025-04-11 18:15:00,Romanian Deadlift,4,97.5,8,7.8,False
+2025-04-11 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-04-11 18:15:00,Reverse Lunge,2,18.0,10,8.2,False
+2025-04-11 18:15:00,Reverse Lunge,3,18.0,10,8.8,False
+2025-04-11 18:15:00,Reverse Lunge,4,18.0,10,8.0,False
+2025-04-14 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-04-14 18:15:00,Bench Press,2,82.5,6,9.0,False
+2025-04-14 18:15:00,Bench Press,3,82.5,6,7.8,False
+2025-04-14 18:15:00,Bench Press,4,82.5,6,8.6,False
+2025-04-14 18:05:00,Overhead Press,1,32.5,8,5.0,True
+2025-04-14 18:15:00,Overhead Press,2,52.5,8,8.2,False
+2025-04-14 18:15:00,Overhead Press,3,52.5,8,8.6,False
+2025-04-14 18:15:00,Overhead Press,4,52.5,8,7.9,False
+2025-04-14 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-04-14 18:15:00,Incline Bench Press,2,27.0,10,8.1,False
+2025-04-14 18:15:00,Incline Bench Press,3,27.0,10,8.7,False
+2025-04-14 18:15:00,Incline Bench Press,4,27.0,10,8.3,False
+2025-04-16 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2025-04-16 18:15:00,Bent Over Row,2,75.0,8,8.7,False
+2025-04-16 18:15:00,Bent Over Row,3,75.0,8,8.0,False
+2025-04-16 18:15:00,Bent Over Row,4,75.0,7,8.3,False
+2025-04-16 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-04-16 18:15:00,Pull Up,2,82.0,7,7.6,False
+2025-04-16 18:15:00,Pull Up,3,82.0,7,8.8,False
+2025-04-16 18:15:00,Pull Up,4,82.0,6,8.4,False
+2025-04-18 18:05:00,Squat,1,60.0,8,5.0,True
+2025-04-18 18:15:00,Squat,2,100.0,6,7.5,False
+2025-04-18 18:15:00,Squat,3,100.0,6,7.7,False
+2025-04-18 18:15:00,Squat,4,100.0,6,7.6,False
+2025-04-18 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-04-18 18:15:00,Romanian Deadlift,2,97.5,8,8.0,False
+2025-04-18 18:15:00,Romanian Deadlift,3,97.5,8,7.6,False
+2025-04-18 18:15:00,Romanian Deadlift,4,97.5,8,8.6,False
+2025-04-18 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-04-18 18:15:00,Reverse Lunge,2,18.0,10,8.5,False
+2025-04-18 18:15:00,Reverse Lunge,3,18.0,10,8.3,False
+2025-04-18 18:15:00,Reverse Lunge,4,18.0,10,8.4,False
+2025-04-21 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-04-21 18:15:00,Bench Press,2,82.5,6,8.2,False
+2025-04-21 18:15:00,Bench Press,3,82.5,6,8.3,False
+2025-04-21 18:15:00,Bench Press,4,82.5,6,7.7,False
+2025-04-21 18:05:00,Overhead Press,1,32.5,8,5.0,True
+2025-04-21 18:15:00,Overhead Press,2,52.5,8,8.4,False
+2025-04-21 18:15:00,Overhead Press,3,52.5,8,8.9,False
+2025-04-21 18:15:00,Overhead Press,4,52.5,8,8.6,False
+2025-04-21 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-04-21 18:15:00,Incline Bench Press,2,27.0,10,7.7,False
+2025-04-21 18:15:00,Incline Bench Press,3,27.0,10,8.8,False
+2025-04-21 18:15:00,Incline Bench Press,4,27.0,10,8.4,False
+2025-04-23 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2025-04-23 18:15:00,Bent Over Row,2,75.0,8,7.9,False
+2025-04-23 18:15:00,Bent Over Row,3,75.0,8,8.3,False
+2025-04-23 18:15:00,Bent Over Row,4,75.0,8,8.0,False
+2025-04-23 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-04-23 18:15:00,Pull Up,2,82.0,7,8.1,False
+2025-04-23 18:15:00,Pull Up,3,82.0,7,7.9,False
+2025-04-23 18:15:00,Pull Up,4,82.0,7,8.1,False
+2025-04-25 18:05:00,Squat,1,60.0,8,5.0,True
+2025-04-25 18:15:00,Squat,2,100.0,6,8.1,False
+2025-04-25 18:15:00,Squat,3,100.0,6,9.0,False
+2025-04-25 18:15:00,Squat,4,100.0,5,8.9,False
+2025-04-25 18:05:00,Romanian Deadlift,1,60.0,8,5.0,True
+2025-04-25 18:15:00,Romanian Deadlift,2,100.0,8,7.8,False
+2025-04-25 18:15:00,Romanian Deadlift,3,100.0,8,8.5,False
+2025-04-25 18:15:00,Romanian Deadlift,4,100.0,8,8.4,False
+2025-04-25 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-04-25 18:15:00,Reverse Lunge,2,18.0,10,8.5,False
+2025-04-25 18:15:00,Reverse Lunge,3,18.0,10,7.7,False
+2025-04-25 18:15:00,Reverse Lunge,4,18.0,10,8.9,False
+2025-04-28 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-04-28 18:15:00,Bench Press,2,82.5,6,8.1,False
+2025-04-28 18:15:00,Bench Press,3,82.5,6,7.6,False
+2025-04-28 18:15:00,Bench Press,4,82.5,6,7.7,False
+2025-04-28 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-04-28 18:15:00,Overhead Press,2,50.0,8,8.7,False
+2025-04-28 18:15:00,Overhead Press,3,50.0,8,7.8,False
+2025-04-28 18:15:00,Overhead Press,4,50.0,7,7.8,False
+2025-04-28 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-04-28 18:15:00,Incline Bench Press,2,27.0,10,8.4,False
+2025-04-28 18:15:00,Incline Bench Press,3,27.0,10,7.8,False
+2025-04-28 18:15:00,Incline Bench Press,4,27.0,10,8.6,False
+2025-04-30 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-04-30 18:15:00,Bent Over Row,2,77.5,8,7.5,False
+2025-04-30 18:15:00,Bent Over Row,3,77.5,8,8.0,False
+2025-04-30 18:15:00,Bent Over Row,4,77.5,7,8.3,False
+2025-04-30 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-04-30 18:15:00,Pull Up,2,82.0,7,8.3,False
+2025-04-30 18:15:00,Pull Up,3,82.0,7,8.7,False
+2025-04-30 18:15:00,Pull Up,4,82.0,7,8.8,False
+2025-05-02 18:05:00,Squat,1,62.5,8,5.0,True
+2025-05-02 18:15:00,Squat,2,102.5,6,8.6,False
+2025-05-02 18:15:00,Squat,3,102.5,6,8.4,False
+2025-05-02 18:15:00,Squat,4,102.5,5,7.7,False
+2025-05-02 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-05-02 18:15:00,Romanian Deadlift,2,97.5,8,8.9,False
+2025-05-02 18:15:00,Romanian Deadlift,3,97.5,8,8.9,False
+2025-05-02 18:15:00,Romanian Deadlift,4,97.5,8,8.7,False
+2025-05-02 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-05-02 18:15:00,Reverse Lunge,2,18.0,10,8.1,False
+2025-05-02 18:15:00,Reverse Lunge,3,18.0,10,8.0,False
+2025-05-02 18:15:00,Reverse Lunge,4,18.0,9,8.8,False
+2025-05-05 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-05-05 18:15:00,Bench Press,2,82.5,6,7.7,False
+2025-05-05 18:15:00,Bench Press,3,82.5,6,8.9,False
+2025-05-05 18:15:00,Bench Press,4,82.5,6,8.9,False
+2025-05-05 18:05:00,Overhead Press,1,32.5,8,5.0,True
+2025-05-05 18:15:00,Overhead Press,2,52.5,8,8.1,False
+2025-05-05 18:15:00,Overhead Press,3,52.5,8,8.8,False
+2025-05-05 18:15:00,Overhead Press,4,52.5,8,8.6,False
+2025-05-05 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-05-05 18:15:00,Incline Bench Press,2,27.0,10,7.9,False
+2025-05-05 18:15:00,Incline Bench Press,3,27.0,10,8.1,False
+2025-05-05 18:15:00,Incline Bench Press,4,27.0,10,7.7,False
+2025-05-07 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2025-05-07 18:15:00,Bent Over Row,2,75.0,8,8.3,False
+2025-05-07 18:15:00,Bent Over Row,3,75.0,8,8.7,False
+2025-05-07 18:15:00,Bent Over Row,4,75.0,8,8.6,False
+2025-05-07 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-05-07 18:15:00,Pull Up,2,82.0,7,8.5,False
+2025-05-07 18:15:00,Pull Up,3,82.0,7,7.8,False
+2025-05-07 18:15:00,Pull Up,4,82.0,6,8.0,False
+2025-05-09 18:05:00,Squat,1,62.5,8,5.0,True
+2025-05-09 18:15:00,Squat,2,102.5,6,7.8,False
+2025-05-09 18:15:00,Squat,3,102.5,6,8.3,False
+2025-05-09 18:15:00,Squat,4,102.5,6,7.8,False
+2025-05-09 18:05:00,Romanian Deadlift,1,60.0,8,5.0,True
+2025-05-09 18:15:00,Romanian Deadlift,2,100.0,8,8.8,False
+2025-05-09 18:15:00,Romanian Deadlift,3,100.0,8,7.5,False
+2025-05-09 18:15:00,Romanian Deadlift,4,100.0,7,7.7,False
+2025-05-09 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-05-09 18:15:00,Reverse Lunge,2,18.0,10,8.9,False
+2025-05-09 18:15:00,Reverse Lunge,3,18.0,10,8.9,False
+2025-05-09 18:15:00,Reverse Lunge,4,18.0,9,8.1,False
+2025-05-12 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-05-12 18:15:00,Bench Press,2,82.5,6,8.6,False
+2025-05-12 18:15:00,Bench Press,3,82.5,6,7.8,False
+2025-05-12 18:15:00,Bench Press,4,82.5,6,8.7,False
+2025-05-12 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-05-12 18:15:00,Overhead Press,2,50.0,8,8.8,False
+2025-05-12 18:15:00,Overhead Press,3,50.0,8,8.2,False
+2025-05-12 18:15:00,Overhead Press,4,50.0,7,7.8,False
+2025-05-12 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-05-12 18:15:00,Incline Bench Press,2,27.0,10,7.6,False
+2025-05-12 18:15:00,Incline Bench Press,3,27.0,10,7.6,False
+2025-05-12 18:15:00,Incline Bench Press,4,27.0,9,8.9,False
+2025-05-14 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-05-14 18:15:00,Bent Over Row,2,77.5,8,8.8,False
+2025-05-14 18:15:00,Bent Over Row,3,77.5,8,8.2,False
+2025-05-14 18:15:00,Bent Over Row,4,77.5,8,8.5,False
+2025-05-14 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-05-14 18:15:00,Pull Up,2,82.0,7,8.6,False
+2025-05-14 18:15:00,Pull Up,3,82.0,7,8.8,False
+2025-05-14 18:15:00,Pull Up,4,82.0,7,8.0,False
+2025-05-19 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-05-19 18:15:00,Bench Press,2,85.0,6,8.9,False
+2025-05-19 18:15:00,Bench Press,3,85.0,6,8.1,False
+2025-05-19 18:15:00,Bench Press,4,85.0,6,7.7,False
+2025-05-19 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-05-19 18:15:00,Overhead Press,2,50.0,8,7.7,False
+2025-05-19 18:15:00,Overhead Press,3,50.0,8,8.7,False
+2025-05-19 18:15:00,Overhead Press,4,50.0,8,7.7,False
+2025-05-19 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-05-19 18:15:00,Incline Bench Press,2,27.0,10,8.1,False
+2025-05-19 18:15:00,Incline Bench Press,3,27.0,10,7.7,False
+2025-05-19 18:15:00,Incline Bench Press,4,27.0,10,7.6,False
+2025-05-21 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-05-21 18:15:00,Bent Over Row,2,77.5,8,7.9,False
+2025-05-21 18:15:00,Bent Over Row,3,77.5,8,7.7,False
+2025-05-21 18:15:00,Bent Over Row,4,77.5,8,8.7,False
+2025-05-21 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-05-21 18:15:00,Pull Up,2,82.0,7,8.5,False
+2025-05-21 18:15:00,Pull Up,3,82.0,7,8.4,False
+2025-05-21 18:15:00,Pull Up,4,82.0,6,8.0,False
+2025-05-23 18:05:00,Squat,1,60.0,8,5.0,True
+2025-05-23 18:15:00,Squat,2,100.0,6,8.1,False
+2025-05-23 18:15:00,Squat,3,100.0,6,8.0,False
+2025-05-23 18:15:00,Squat,4,100.0,6,8.1,False
+2025-05-23 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-05-23 18:15:00,Romanian Deadlift,2,97.5,8,8.0,False
+2025-05-23 18:15:00,Romanian Deadlift,3,97.5,8,8.9,False
+2025-05-23 18:15:00,Romanian Deadlift,4,97.5,7,7.5,False
+2025-05-23 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-05-23 18:15:00,Reverse Lunge,2,18.0,10,8.9,False
+2025-05-23 18:15:00,Reverse Lunge,3,18.0,10,8.8,False
+2025-05-23 18:15:00,Reverse Lunge,4,18.0,10,7.5,False
+2025-05-26 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-05-26 18:15:00,Bench Press,2,85.0,6,8.9,False
+2025-05-26 18:15:00,Bench Press,3,85.0,6,8.1,False
+2025-05-26 18:15:00,Bench Press,4,85.0,6,8.9,False
+2025-05-26 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-05-26 18:15:00,Overhead Press,2,50.0,8,8.5,False
+2025-05-26 18:15:00,Overhead Press,3,50.0,8,8.1,False
+2025-05-26 18:15:00,Overhead Press,4,50.0,8,8.0,False
+2025-05-26 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-05-26 18:15:00,Incline Bench Press,2,27.0,10,7.6,False
+2025-05-26 18:15:00,Incline Bench Press,3,27.0,10,8.2,False
+2025-05-26 18:15:00,Incline Bench Press,4,27.0,10,9.0,False
+2025-05-30 18:05:00,Squat,1,60.0,8,5.0,True
+2025-05-30 18:15:00,Squat,2,100.0,6,7.9,False
+2025-05-30 18:15:00,Squat,3,100.0,6,8.2,False
+2025-05-30 18:15:00,Squat,4,100.0,5,7.6,False
+2025-05-30 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-05-30 18:15:00,Romanian Deadlift,2,97.5,8,7.6,False
+2025-05-30 18:15:00,Romanian Deadlift,3,97.5,8,8.8,False
+2025-05-30 18:15:00,Romanian Deadlift,4,97.5,8,8.3,False
+2025-05-30 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-05-30 18:15:00,Reverse Lunge,2,18.0,10,7.9,False
+2025-05-30 18:15:00,Reverse Lunge,3,18.0,10,8.0,False
+2025-05-30 18:15:00,Reverse Lunge,4,18.0,10,7.8,False
+2025-06-02 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-06-02 18:15:00,Bench Press,2,85.0,6,8.1,False
+2025-06-02 18:15:00,Bench Press,3,85.0,6,8.0,False
+2025-06-02 18:15:00,Bench Press,4,85.0,6,8.4,False
+2025-06-02 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-06-02 18:15:00,Overhead Press,2,50.0,8,8.6,False
+2025-06-02 18:15:00,Overhead Press,3,50.0,8,8.7,False
+2025-06-02 18:15:00,Overhead Press,4,50.0,7,8.4,False
+2025-06-02 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-06-02 18:15:00,Incline Bench Press,2,27.0,10,8.5,False
+2025-06-02 18:15:00,Incline Bench Press,3,27.0,10,7.7,False
+2025-06-02 18:15:00,Incline Bench Press,4,27.0,10,7.5,False
+2025-06-04 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-06-04 18:15:00,Bent Over Row,2,77.5,8,7.8,False
+2025-06-04 18:15:00,Bent Over Row,3,77.5,8,8.4,False
+2025-06-04 18:15:00,Bent Over Row,4,77.5,8,8.7,False
+2025-06-04 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-06-04 18:15:00,Pull Up,2,82.0,7,8.1,False
+2025-06-04 18:15:00,Pull Up,3,82.0,7,8.3,False
+2025-06-04 18:15:00,Pull Up,4,82.0,7,8.1,False
+2025-06-06 18:05:00,Squat,1,60.0,8,5.0,True
+2025-06-06 18:15:00,Squat,2,100.0,6,8.3,False
+2025-06-06 18:15:00,Squat,3,100.0,6,8.7,False
+2025-06-06 18:15:00,Squat,4,100.0,6,7.8,False
+2025-06-06 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-06-06 18:15:00,Romanian Deadlift,2,97.5,8,7.6,False
+2025-06-06 18:15:00,Romanian Deadlift,3,97.5,8,7.6,False
+2025-06-06 18:15:00,Romanian Deadlift,4,97.5,7,8.5,False
+2025-06-06 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-06-06 18:15:00,Reverse Lunge,2,18.0,10,7.5,False
+2025-06-06 18:15:00,Reverse Lunge,3,18.0,10,8.7,False
+2025-06-06 18:15:00,Reverse Lunge,4,18.0,10,7.6,False
+2025-06-09 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-06-09 18:15:00,Bench Press,2,85.0,6,8.9,False
+2025-06-09 18:15:00,Bench Press,3,85.0,6,8.8,False
+2025-06-09 18:15:00,Bench Press,4,85.0,6,7.7,False
+2025-06-09 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-06-09 18:15:00,Overhead Press,2,50.0,8,8.6,False
+2025-06-09 18:15:00,Overhead Press,3,50.0,8,8.2,False
+2025-06-09 18:15:00,Overhead Press,4,50.0,8,8.0,False
+2025-06-09 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-06-09 18:15:00,Incline Bench Press,2,27.0,10,8.3,False
+2025-06-09 18:15:00,Incline Bench Press,3,27.0,10,8.9,False
+2025-06-09 18:15:00,Incline Bench Press,4,27.0,10,8.2,False
+2025-06-11 18:05:00,Bent Over Row,1,47.5,8,5.0,True
+2025-06-11 18:15:00,Bent Over Row,2,77.5,8,8.1,False
+2025-06-11 18:15:00,Bent Over Row,3,77.5,8,8.9,False
+2025-06-11 18:15:00,Bent Over Row,4,77.5,8,8.8,False
+2025-06-11 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-06-11 18:15:00,Pull Up,2,82.0,7,8.5,False
+2025-06-11 18:15:00,Pull Up,3,82.0,7,7.6,False
+2025-06-11 18:15:00,Pull Up,4,82.0,6,8.0,False
+2025-06-13 18:05:00,Squat,1,62.5,8,5.0,True
+2025-06-13 18:15:00,Squat,2,102.5,6,8.4,False
+2025-06-13 18:15:00,Squat,3,102.5,6,8.1,False
+2025-06-13 18:15:00,Squat,4,102.5,5,7.9,False
+2025-06-13 18:05:00,Romanian Deadlift,1,57.5,8,5.0,True
+2025-06-13 18:15:00,Romanian Deadlift,2,97.5,8,8.4,False
+2025-06-13 18:15:00,Romanian Deadlift,3,97.5,8,7.5,False
+2025-06-13 18:15:00,Romanian Deadlift,4,97.5,8,8.0,False
+2025-06-13 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-06-13 18:15:00,Reverse Lunge,2,18.0,10,7.6,False
+2025-06-13 18:15:00,Reverse Lunge,3,18.0,10,7.5,False
+2025-06-13 18:15:00,Reverse Lunge,4,18.0,10,7.7,False
+2025-06-20 18:05:00,Squat,1,62.5,8,5.0,True
+2025-06-20 18:15:00,Squat,2,105.0,6,7.6,False
+2025-06-20 18:15:00,Squat,3,105.0,6,8.3,False
+2025-06-20 18:15:00,Squat,4,105.0,6,8.4,False
+2025-06-20 18:05:00,Romanian Deadlift,1,60.0,8,5.0,True
+2025-06-20 18:15:00,Romanian Deadlift,2,100.0,8,8.4,False
+2025-06-20 18:15:00,Romanian Deadlift,3,100.0,8,8.3,False
+2025-06-20 18:15:00,Romanian Deadlift,4,100.0,7,8.3,False
+2025-06-20 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-06-20 18:15:00,Reverse Lunge,2,18.0,10,8.9,False
+2025-06-20 18:15:00,Reverse Lunge,3,18.0,10,7.5,False
+2025-06-20 18:15:00,Reverse Lunge,4,18.0,10,8.7,False
+2025-06-23 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-06-23 18:15:00,Bench Press,2,85.0,6,8.1,False
+2025-06-23 18:15:00,Bench Press,3,85.0,6,8.1,False
+2025-06-23 18:15:00,Bench Press,4,85.0,5,9.0,False
+2025-06-23 18:05:00,Overhead Press,1,30.0,8,5.0,True
+2025-06-23 18:15:00,Overhead Press,2,50.0,8,8.5,False
+2025-06-23 18:15:00,Overhead Press,3,50.0,8,7.7,False
+2025-06-23 18:15:00,Overhead Press,4,50.0,8,8.0,False
+2025-06-23 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-06-23 18:15:00,Incline Bench Press,2,27.0,10,8.4,False
+2025-06-23 18:15:00,Incline Bench Press,3,27.0,10,8.1,False
+2025-06-23 18:15:00,Incline Bench Press,4,27.0,9,7.5,False
+2025-06-25 18:05:00,Bent Over Row,1,45.0,8,5.0,True
+2025-06-25 18:15:00,Bent Over Row,2,75.0,8,8.0,False
+2025-06-25 18:15:00,Bent Over Row,3,75.0,8,7.9,False
+2025-06-25 18:15:00,Bent Over Row,4,75.0,7,8.4,False
+2025-06-25 18:05:00,Pull Up,1,50.0,8,5.0,True
+2025-06-25 18:15:00,Pull Up,2,82.0,7,8.4,False
+2025-06-25 18:15:00,Pull Up,3,82.0,7,8.0,False
+2025-06-25 18:15:00,Pull Up,4,82.0,7,7.5,False
+2025-06-27 18:05:00,Squat,1,62.5,8,5.0,True
+2025-06-27 18:15:00,Squat,2,102.5,6,8.2,False
+2025-06-27 18:15:00,Squat,3,102.5,6,8.7,False
+2025-06-27 18:15:00,Squat,4,102.5,5,8.7,False
+2025-06-27 18:05:00,Romanian Deadlift,1,62.5,8,5.0,True
+2025-06-27 18:15:00,Romanian Deadlift,2,102.5,8,8.2,False
+2025-06-27 18:15:00,Romanian Deadlift,3,102.5,8,9.0,False
+2025-06-27 18:15:00,Romanian Deadlift,4,102.5,8,7.9,False
+2025-06-27 18:05:00,Reverse Lunge,1,10.0,8,5.0,True
+2025-06-27 18:15:00,Reverse Lunge,2,18.0,10,7.7,False
+2025-06-27 18:15:00,Reverse Lunge,3,18.0,10,8.7,False
+2025-06-27 18:15:00,Reverse Lunge,4,18.0,9,8.6,False
+2025-06-30 18:05:00,Bench Press,1,50.0,8,5.0,True
+2025-06-30 18:15:00,Bench Press,2,82.5,6,8.6,False
+2025-06-30 18:15:00,Bench Press,3,82.5,6,9.0,False
+2025-06-30 18:15:00,Bench Press,4,82.5,6,8.9,False
+2025-06-30 18:05:00,Overhead Press,1,32.5,8,5.0,True
+2025-06-30 18:15:00,Overhead Press,2,52.5,8,8.1,False
+2025-06-30 18:15:00,Overhead Press,3,52.5,8,7.8,False
+2025-06-30 18:15:00,Overhead Press,4,52.5,8,8.5,False
+2025-06-30 18:05:00,Incline Bench Press,1,15.0,8,5.0,True
+2025-06-30 18:15:00,Incline Bench Press,2,27.0,10,8.5,False
+2025-06-30 18:15:00,Incline Bench Press,3,27.0,10,7.7,False
+2025-06-30 18:15:00,Incline Bench Press,4,27.0,9,7.8,False

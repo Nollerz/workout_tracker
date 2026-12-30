@@ -1,0 +1,27 @@
+source_app,raw_exercise_name,canonical_exercise_id,canonical_exercise_name,primary_muscle,movement_pattern,equipment
+fitnotes,Flat Barbell Bench Press,barbell_bench_press,Barbell Bench Press,chest,horizontal_push,barbell
+liftosaur,Bench Press,barbell_bench_press,Barbell Bench Press,chest,horizontal_push,barbell
+macrofactor,Bench Press (Barbell),barbell_bench_press,Barbell Bench Press,chest,horizontal_push,barbell
+fitnotes,Overhead Press,barbell_overhead_press,Barbell Overhead Press,shoulders,vertical_push,barbell
+liftosaur,Overhead Press,barbell_overhead_press,Barbell Overhead Press,shoulders,vertical_push,barbell
+macrofactor,Overhead Press (Barbell),barbell_overhead_press,Barbell Overhead Press,shoulders,vertical_push,barbell
+fitnotes,Barbell Row,barbell_bent_over_row,Barbell Bent-Over Row,back,horizontal_pull,barbell
+liftosaur,Bent Over Row,barbell_bent_over_row,Barbell Bent-Over Row,back,horizontal_pull,barbell
+macrofactor,Bent-Over Row (Barbell),barbell_bent_over_row,Barbell Bent-Over Row,back,horizontal_pull,barbell
+fitnotes,Barbell Squat,barbell_back_squat,Barbell Back Squat,quads,squat,barbell
+liftosaur,Squat,barbell_back_squat,Barbell Back Squat,quads,squat,barbell
+macrofactor,Back Squat (Barbell),barbell_back_squat,Barbell Back Squat,quads,squat,barbell
+fitnotes,Romanian Deadlift,romanian_deadlift,Romanian Deadlift,hamstrings,hinge,barbell
+liftosaur,Romanian Deadlift,romanian_deadlift,Romanian Deadlift,hamstrings,hinge,barbell
+macrofactor,Romanian Deadlift (Barbell),romanian_deadlift,Romanian Deadlift,hamstrings,hinge,barbell
+liftosaur,Reverse Lunge,dumbbell_reverse_lunge,Dumbbell Reverse Lunge,quads,lunge,dumbbell
+macrofactor,Reverse Lunge (Dumbbell),dumbbell_reverse_lunge,Dumbbell Reverse Lunge,quads,lunge,dumbbell
+fitnotes,Pull Up,pull_up,Pull-Up,back,vertical_pull,bodyweight
+liftosaur,Pull Up,pull_up,Pull-Up,back,vertical_pull,bodyweight
+macrofactor,Pull-Up,pull_up,Pull-Up,back,vertical_pull,bodyweight
+fitnotes,Lat Pulldown,lat_pulldown,Lat Pulldown,back,vertical_pull,cable
+macrofactor,Lat Pulldown (Cable),lat_pulldown,Lat Pulldown,back,vertical_pull,cable
+macrofactor,Incline Bench Press (Dumbbell),incline_dumbbell_press,Incline Dumbbell Press,chest,horizontal_push,dumbbell
+liftosaur,Incline Bench Press,incline_dumbbell_press,Incline Dumbbell Press,chest,horizontal_push,dumbbell
+macrofactor,Hip Adduction (Machine),hip_adduction_machine,Hip Adduction Machine,adductors,isolation,machine
+macrofactor,Hip Abduction (Machine),hip_abduction_machine,Hip Abduction Machine,glutes,isolation,machine

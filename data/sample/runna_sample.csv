@@ -1,0 +1,261 @@
+date,workout_name,workout_intent,plan_name,duration_min,distance_km,avg_pace_min_per_km
+2025-01-02 07:30:00,Tempo 10k,tempo,Half Marathon Build 2025,55.7,10.08,5.535
+2025-01-05 07:30:00,Long Run 18k,long_run,Half Marathon Build 2025,104.8,17.81,5.875
+2025-01-09 07:30:00,Easy 7k,easy,Half Marathon Build 2025,41.6,7.04,5.958
+2025-01-12 07:30:00,Long Run 17k,long_run,Half Marathon Build 2025,102.2,17.23,5.924
+2025-01-14 07:30:00,Easy 6k,easy,Half Marathon Build 2025,37.6,5.97,6.228
+2025-01-16 07:30:00,Easy 8k,easy,Half Marathon Build 2025,52.1,8.47,6.159
+2025-01-19 07:30:00,Long Run 21k,long_run,Half Marathon Build 2025,120.6,20.67,5.828
+2025-01-21 07:30:00,Easy 6k,easy,Half Marathon Build 2025,34.9,5.54,6.226
+2025-01-23 07:30:00,Tempo 6k,tempo,Half Marathon Build 2025,32.3,6.06,5.382
+2025-01-26 07:30:00,Long Run 16k,long_run,Half Marathon Build 2025,95.8,15.85,6.032
+2025-01-28 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,32.5,5.83,5.626
+2025-01-30 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,39.2,7.26,5.447
+2025-02-02 07:30:00,Long Run 15k,long_run,Half Marathon Build 2025,88.2,14.66,6.008
+2025-02-04 07:30:00,Easy 6k,easy,Half Marathon Build 2025,35.0,5.75,6.042
+2025-02-06 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,39.9,7.45,5.402
+2025-02-09 07:30:00,Long Run 14k,long_run,Half Marathon Build 2025,83.1,14.36,5.797
+2025-02-11 07:30:00,Easy 6k,easy,Half Marathon Build 2025,35.5,5.95,5.95
+2025-02-13 07:30:00,Easy 9k,easy,Half Marathon Build 2025,56.4,9.41,5.979
+2025-02-16 07:30:00,Long Run 12k,long_run,Half Marathon Build 2025,66.4,11.46,5.761
+2025-02-18 07:30:00,Easy 6k,easy,Half Marathon Build 2025,37.3,5.95,6.204
+2025-02-20 07:30:00,Tempo 6k,tempo,Half Marathon Build 2025,32.7,6.12,5.4
+2025-02-23 07:30:00,Long Run 15k,long_run,Half Marathon Build 2025,90.5,15.36,5.882
+2025-02-27 07:30:00,Easy 8k,easy,Half Marathon Build 2025,45.6,7.67,5.899
+2025-03-04 07:30:00,Easy 6k,easy,Half Marathon Build 2025,32.7,5.53,5.911
+2025-03-06 07:30:00,Easy 9k,easy,Half Marathon Build 2025,52.9,8.98,5.912
+2025-03-11 07:30:00,Easy 5k,easy,Half Marathon Build 2025,30.1,5.03,5.884
+2025-03-13 07:30:00,Easy 6k,easy,Half Marathon Build 2025,37.0,6.0,6.098
+2025-03-16 07:30:00,Long Run 11k,long_run,Half Marathon Build 2025,67.7,11.15,6.064
+2025-03-18 07:30:00,Easy 7k,easy,Half Marathon Build 2025,45.8,7.46,6.167
+2025-03-20 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,37.3,6.89,5.463
+2025-03-23 07:30:00,Long Run 19k,long_run,Half Marathon Build 2025,108.8,18.81,5.764
+2025-03-25 07:30:00,Easy 6k,easy,Half Marathon Build 2025,36.8,5.93,6.15
+2025-03-30 07:30:00,Long Run 18k,long_run,Half Marathon Build 2025,105.8,18.02,5.877
+2025-04-01 07:30:00,Intervals 5k,intervals,Half Marathon Build 2025,29.2,5.38,5.459
+2025-04-03 07:30:00,Easy 10k,easy,Half Marathon Build 2025,58.9,9.77,6.019
+2025-04-06 07:30:00,Long Run 14k,long_run,Half Marathon Build 2025,86.7,14.42,6.031
+2025-04-10 07:30:00,Easy 7k,easy,Half Marathon Build 2025,43.3,7.33,5.922
+2025-04-13 07:30:00,Long Run 16k,long_run,Half Marathon Build 2025,96.6,15.98,6.044
+2025-04-15 07:30:00,Easy 6k,easy,Half Marathon Build 2025,39.4,6.45,6.125
+2025-04-17 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,36.8,6.6,5.543
+2025-04-20 07:30:00,Long Run 15k,long_run,Half Marathon Build 2025,87.2,14.92,5.836
+2025-04-24 07:30:00,Easy 9k,easy,Half Marathon Build 2025,55.3,9.33,5.936
+2025-04-27 07:30:00,Long Run 17k,long_run,Half Marathon Build 2025,98.0,17.11,5.749
+2025-04-29 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,31.4,5.71,5.556
+2025-05-01 07:30:00,Tempo 8k,tempo,Half Marathon Build 2025,47.1,8.39,5.576
+2025-05-04 07:30:00,Long Run 20k,long_run,Half Marathon Build 2025,113.0,19.68,5.728
+2025-05-06 07:30:00,Easy 5k,easy,Half Marathon Build 2025,32.4,5.28,6.154
+2025-05-08 07:30:00,Easy 8k,easy,Half Marathon Build 2025,49.7,8.19,6.093
+2025-05-11 07:30:00,Long Run 16k,long_run,Half Marathon Build 2025,94.3,16.27,5.812
+2025-05-13 07:30:00,Intervals 5k,intervals,Half Marathon Build 2025,29.9,5.42,5.572
+2025-05-15 07:30:00,Tempo 8k,tempo,Half Marathon Build 2025,42.0,7.61,5.506
+2025-05-18 07:30:00,Long Run 17k,long_run,Half Marathon Build 2025,97.3,16.81,5.77
+2025-05-22 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,41.7,7.54,5.583
+2025-05-25 07:30:00,Long Run 20k,long_run,Half Marathon Build 2025,112.1,19.67,5.705
+2025-05-29 07:30:00,Tempo 10k,tempo,Half Marathon Build 2025,54.3,10.0,5.449
+2025-06-01 07:30:00,Long Run 12k,long_run,Half Marathon Build 2025,70.3,11.81,5.987
+2025-06-03 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,32.1,5.81,5.549
+2025-06-05 07:30:00,Easy 7k,easy,Half Marathon Build 2025,41.5,6.83,6.029
+2025-06-10 07:30:00,Easy 5k,easy,Half Marathon Build 2025,32.9,5.48,6.045
+2025-06-12 07:30:00,Easy 9k,easy,Half Marathon Build 2025,53.3,8.87,6.041
+2025-06-15 07:30:00,Long Run 20k,long_run,Half Marathon Build 2025,114.0,19.9,5.74
+2025-06-17 07:30:00,Easy 7k,easy,Half Marathon Build 2025,42.3,6.83,6.134
+2025-06-19 07:30:00,Easy 8k,easy,Half Marathon Build 2025,45.9,7.5,6.11
+2025-06-22 07:30:00,Long Run 18k,long_run,Half Marathon Build 2025,100.6,17.64,5.71
+2025-06-24 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,32.1,5.81,5.494
+2025-06-26 07:30:00,Easy 7k,easy,Half Marathon Build 2025,42.8,7.07,6.068
+2025-06-29 07:30:00,Long Run 14k,long_run,Half Marathon Build 2025,83.6,14.18,5.921
+2025-07-01 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,31.2,5.62,5.603
+2025-07-06 07:30:00,Long Run 13k,long_run,Half Marathon Build 2025,75.6,12.68,5.97
+2025-07-10 07:30:00,Tempo 8k,tempo,Half Marathon Build 2025,45.0,8.55,5.31
+2025-07-13 07:30:00,Long Run 11k,long_run,Half Marathon Build 2025,61.5,10.87,5.693
+2025-07-15 07:30:00,Easy 7k,easy,Half Marathon Build 2025,40.3,6.59,6.131
+2025-07-20 07:30:00,Long Run 20k,long_run,Half Marathon Build 2025,119.6,19.96,5.999
+2025-07-22 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,31.0,5.5,5.566
+2025-07-24 07:30:00,Tempo 9k,tempo,Half Marathon Build 2025,52.7,9.34,5.604
+2025-07-27 07:30:00,Long Run 11k,long_run,Half Marathon Build 2025,64.0,10.67,5.989
+2025-07-29 07:30:00,Easy 6k,easy,Half Marathon Build 2025,35.2,5.75,6.054
+2025-07-31 07:30:00,Tempo 10k,tempo,Half Marathon Build 2025,56.1,10.01,5.587
+2025-08-03 07:30:00,Race 21k,race,Half Marathon Build 2025,120.7,20.83,5.778
+2025-08-05 07:30:00,Intervals 5k,intervals,Half Marathon Build 2025,27.4,5.14,5.362
+2025-08-07 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,36.8,6.95,5.309
+2025-08-10 07:30:00,Long Run 11k,long_run,Half Marathon Build 2025,68.5,11.37,6.001
+2025-08-12 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,34.9,6.35,5.534
+2025-08-14 07:30:00,Easy 7k,easy,Half Marathon Build 2025,39.4,6.55,5.994
+2025-08-17 07:30:00,Long Run 18k,long_run,Half Marathon Build 2025,106.4,17.9,5.924
+2025-08-21 07:30:00,Easy 10k,easy,Half Marathon Build 2025,58.0,9.78,5.971
+2025-08-24 07:30:00,Long Run 12k,long_run,Half Marathon Build 2025,69.1,11.7,5.914
+2025-08-26 07:30:00,Easy 6k,easy,Half Marathon Build 2025,37.6,6.36,5.954
+2025-08-28 07:30:00,Easy 6k,easy,Half Marathon Build 2025,35.4,6.16,5.821
+2025-09-02 07:30:00,Easy 6k,easy,Half Marathon Build 2025,36.8,6.1,6.025
+2025-09-04 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,35.5,6.69,5.31
+2025-09-07 07:30:00,Long Run 16k,long_run,Half Marathon Build 2025,93.7,15.53,6.011
+2025-09-11 07:30:00,Tempo 9k,tempo,Half Marathon Build 2025,52.2,9.42,5.505
+2025-09-14 07:30:00,Long Run 10k,long_run,Half Marathon Build 2025,58.4,10.26,5.724
+2025-09-16 07:30:00,Easy 6k,easy,Half Marathon Build 2025,32.9,5.62,5.888
+2025-09-18 07:30:00,Tempo 9k,tempo,Half Marathon Build 2025,49.4,9.27,5.369
+2025-09-21 07:30:00,Long Run 19k,long_run,Half Marathon Build 2025,109.1,18.51,5.882
+2025-09-23 07:30:00,Easy 6k,easy,Half Marathon Build 2025,33.9,5.62,6.105
+2025-09-28 07:30:00,Long Run 10k,long_run,Half Marathon Build 2025,58.6,10.24,5.743
+2025-09-30 07:30:00,Easy 7k,easy,Half Marathon Build 2025,38.8,6.56,5.949
+2025-10-02 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,37.2,6.99,5.349
+2025-10-07 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,35.4,6.29,5.586
+2025-10-09 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,36.6,6.72,5.433
+2025-10-12 07:30:00,Long Run 17k,long_run,Half Marathon Build 2025,99.2,17.33,5.713
+2025-10-14 07:30:00,Easy 7k,easy,Half Marathon Build 2025,43.8,7.4,5.94
+2025-10-16 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,38.3,7.13,5.394
+2025-10-19 07:30:00,Long Run 17k,long_run,Half Marathon Build 2025,96.4,16.91,5.708
+2025-10-21 07:30:00,Easy 7k,easy,Half Marathon Build 2025,42.9,7.09,6.04
+2025-10-23 07:30:00,Easy 7k,easy,Half Marathon Build 2025,40.6,6.63,6.107
+2025-10-26 07:30:00,Long Run 14k,long_run,Half Marathon Build 2025,83.0,13.96,5.949
+2025-10-28 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,30.3,5.68,5.32
+2025-10-30 07:30:00,Tempo 8k,tempo,Half Marathon Build 2025,40.0,7.57,5.329
+2025-11-02 07:30:00,Long Run 16k,long_run,Half Marathon Build 2025,95.5,16.32,5.83
+2025-11-04 07:30:00,Intervals 5k,intervals,Half Marathon Build 2025,29.5,5.26,5.525
+2025-11-09 07:30:00,Long Run 17k,long_run,Half Marathon Build 2025,99.0,17.19,5.775
+2025-11-11 07:30:00,Easy 6k,easy,Half Marathon Build 2025,37.4,6.4,5.859
+2025-11-16 07:30:00,Long Run 18k,long_run,Half Marathon Build 2025,103.6,18.0,5.77
+2025-11-18 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,34.7,6.34,5.549
+2025-11-20 07:30:00,Tempo 7k,tempo,Half Marathon Build 2025,36.3,6.69,5.412
+2025-11-23 07:30:00,Long Run 20k,long_run,Half Marathon Build 2025,120.4,20.18,5.978
+2025-11-25 07:30:00,Easy 6k,easy,Half Marathon Build 2025,35.9,6.2,5.802
+2025-11-30 07:30:00,Long Run 19k,long_run,Half Marathon Build 2025,111.3,18.87,5.913
+2025-12-02 07:30:00,Intervals 7k,intervals,Half Marathon Build 2025,38.8,6.93,5.572
+2025-12-07 07:30:00,Long Run 12k,long_run,Half Marathon Build 2025,67.5,11.61,5.782
+2025-12-09 07:30:00,Intervals 6k,intervals,Half Marathon Build 2025,34.7,6.36,5.408
+2025-12-14 07:30:00,Long Run 19k,long_run,Half Marathon Build 2025,110.7,19.46,5.697
+2025-12-16 07:30:00,Intervals 7k,intervals,Half Marathon Build 2025,36.7,6.87,5.308
+2025-12-21 07:30:00,Long Run 12k,long_run,Half Marathon Build 2025,72.1,12.44,5.79
+2025-12-25 07:30:00,Tempo 10k,tempo,Half Marathon Build 2025,55.9,9.93,5.591
+2025-12-30 07:30:00,Easy 6k,easy,Half Marathon Build 2025,36.8,6.01,6.12
+2026-01-01 07:30:00,Tempo 10k,tempo,Half Marathon Build 2026,53.9,10.13,5.343
+2026-01-04 07:30:00,Long Run 17k,long_run,Half Marathon Build 2026,97.4,17.24,5.661
+2026-01-06 07:30:00,Intervals 5k,intervals,Half Marathon Build 2026,26.6,5.12,5.247
+2026-01-08 07:30:00,Easy 10k,easy,Half Marathon Build 2026,59.7,9.89,6.001
+2026-01-13 07:30:00,Easy 7k,easy,Half Marathon Build 2026,42.8,7.1,6.017
+2026-01-15 07:30:00,Tempo 8k,tempo,Half Marathon Build 2026,46.7,8.5,5.534
+2026-01-20 07:30:00,Intervals 6k,intervals,Half Marathon Build 2026,34.1,6.2,5.496
+2026-01-22 07:30:00,Easy 6k,easy,Half Marathon Build 2026,36.7,6.26,5.849
+2026-01-25 07:30:00,Long Run 12k,long_run,Half Marathon Build 2026,69.9,11.83,5.93
+2026-01-27 07:30:00,Intervals 7k,intervals,Half Marathon Build 2026,37.1,7.15,5.226
+2026-02-01 07:30:00,Long Run 18k,long_run,Half Marathon Build 2026,101.6,17.91,5.7
+2026-02-03 07:30:00,Intervals 5k,intervals,Half Marathon Build 2026,27.9,4.94,5.578
+2026-02-05 07:30:00,Tempo 10k,tempo,Half Marathon Build 2026,55.9,10.12,5.539
+2026-02-08 07:30:00,Long Run 14k,long_run,Half Marathon Build 2026,83.4,14.36,5.833
+2026-02-12 07:30:00,Tempo 8k,tempo,Half Marathon Build 2026,43.7,8.27,5.283
+2026-02-15 07:30:00,Long Run 12k,long_run,Half Marathon Build 2026,66.9,11.76,5.683
+2026-02-17 07:30:00,Easy 5k,easy,Half Marathon Build 2026,33.3,5.42,6.067
+2026-02-19 07:30:00,Tempo 9k,tempo,Half Marathon Build 2026,47.0,8.99,5.221
+2026-02-22 07:30:00,Long Run 20k,long_run,Half Marathon Build 2026,110.8,19.67,5.651
+2026-02-24 07:30:00,Intervals 6k,intervals,Half Marathon Build 2026,33.4,6.26,5.31
+2026-02-26 07:30:00,Tempo 7k,tempo,Half Marathon Build 2026,38.1,7.09,5.382
+2026-03-01 07:30:00,Long Run 12k,long_run,Half Marathon Build 2026,67.7,11.53,5.877
+2026-03-03 07:30:00,Intervals 6k,intervals,Half Marathon Build 2026,35.1,6.32,5.488
+2026-03-08 07:30:00,Long Run 16k,long_run,Half Marathon Build 2026,92.3,16.01,5.76
+2026-03-10 07:30:00,Intervals 5k,intervals,Half Marathon Build 2026,29.3,5.46,5.408
+2026-03-12 07:30:00,Tempo 10k,tempo,Half Marathon Build 2026,51.9,9.74,5.306
+2026-03-15 07:30:00,Long Run 12k,long_run,Half Marathon Build 2026,66.8,11.71,5.689
+2026-03-17 07:30:00,Easy 6k,easy,Half Marathon Build 2026,36.6,6.32,5.858
+2026-03-19 07:30:00,Easy 9k,easy,Half Marathon Build 2026,54.8,9.1,6.022
+2026-03-24 07:30:00,Intervals 6k,intervals,Half Marathon Build 2026,35.2,6.5,5.486
+2026-03-26 07:30:00,Easy 6k,easy,Half Marathon Build 2026,37.1,6.34,5.881
+2026-03-29 07:30:00,Race 21k,race,Half Marathon Build 2026,117.9,20.93,5.637
+2026-03-31 07:30:00,Intervals 7k,intervals,Half Marathon Build 2026,39.5,7.31,5.462
+2026-04-05 07:30:00,Long Run 20k,long_run,Half Marathon Build 2026,117.7,20.1,5.846
+2026-04-07 07:30:00,Easy 5k,easy,Half Marathon Build 2026,31.7,5.3,5.952
+2026-04-09 07:30:00,Easy 8k,easy,Half Marathon Build 2026,44.9,7.56,5.958
+2026-04-14 07:30:00,Easy 6k,easy,Half Marathon Build 2026,34.3,5.74,5.962
+2026-04-16 07:30:00,Easy 9k,easy,Half Marathon Build 2026,53.9,8.97,6.037
+2026-04-19 07:30:00,Long Run 12k,long_run,Half Marathon Build 2026,71.2,12.19,5.872
+2026-04-21 07:30:00,Easy 6k,easy,Half Marathon Build 2026,36.3,6.26,5.826
+2026-04-23 07:30:00,Tempo 8k,tempo,Half Marathon Build 2026,41.6,7.75,5.331
+2026-04-26 07:30:00,Long Run 11k,long_run,Half Marathon Build 2026,62.7,11.15,5.632
+2026-04-28 07:30:00,Easy 7k,easy,Half Marathon Build 2026,43.7,7.38,5.885
+2026-04-30 07:30:00,Tempo 9k,tempo,Half Marathon Build 2026,47.0,8.84,5.295
+2026-05-03 07:30:00,Long Run 18k,long_run,Half Marathon Build 2026,104.7,18.2,5.757
+2026-05-05 07:30:00,Intervals 7k,intervals,Half Marathon Build 2026,39.5,7.47,5.293
+2026-05-07 07:30:00,Easy 8k,easy,Half Marathon Build 2026,50.2,8.48,5.94
+2026-05-12 07:30:00,Easy 6k,easy,Half Marathon Build 2026,36.8,6.08,6.075
+2026-05-14 07:30:00,Tempo 9k,tempo,Half Marathon Build 2026,51.6,9.44,5.446
+2026-05-17 07:30:00,Long Run 12k,long_run,Half Marathon Build 2026,67.8,11.74,5.803
+2026-05-19 07:30:00,Intervals 5k,intervals,Half Marathon Build 2026,28.9,5.37,5.423
+2026-05-21 07:30:00,Easy 9k,easy,Half Marathon Build 2026,55.0,9.08,6.041
+2026-05-24 07:30:00,Long Run 17k,long_run,Half Marathon Build 2026,95.0,16.59,5.745
+2026-05-26 07:30:00,Easy 6k,easy,Half Marathon Build 2026,33.9,5.59,6.083
+2026-05-28 07:30:00,Easy 10k,easy,Half Marathon Build 2026,57.3,9.86,5.778
+2026-06-02 07:30:00,Easy 7k,easy,Half Marathon Build 2026,38.7,6.55,5.88
+2026-06-04 07:30:00,Easy 10k,easy,Half Marathon Build 2026,59.1,10.16,5.855
+2026-06-14 07:30:00,Long Run 13k,long_run,Half Marathon Build 2026,78.3,13.3,5.871
+2026-06-16 07:30:00,Easy 7k,easy,Half Marathon Build 2026,40.0,6.93,5.787
+2026-06-18 07:30:00,Tempo 9k,tempo,Half Marathon Build 2026,46.9,8.88,5.251
+2026-06-21 07:30:00,Long Run 16k,long_run,Half Marathon Build 2026,92.4,16.38,5.622
+2026-06-23 07:30:00,Easy 7k,easy,Half Marathon Build 2026,40.4,6.61,6.049
+2026-06-25 07:30:00,Easy 6k,easy,Half Marathon Build 2026,37.3,6.17,6.055
+2026-06-28 07:30:00,Long Run 14k,long_run,Half Marathon Build 2026,80.1,14.21,5.606
+2026-06-30 07:30:00,Intervals 6k,intervals,Half Marathon Build 2026,31.2,5.88,5.244
+2026-07-02 07:30:00,Tempo 9k,tempo,Half Marathon Build 2026,49.0,9.03,5.431
+2026-07-05 07:30:00,Long Run 13k,long_run,Half Marathon Build 2026,75.7,12.84,5.858
+2026-07-12 07:30:00,Long Run 15k,long_run,Half Marathon Build 2026,83.9,14.49,5.78
+2026-07-14 07:30:00,Easy 5k,easy,Half Marathon Build 2026,30.6,5.13,5.921
+2026-07-16 07:30:00,Tempo 8k,tempo,Half Marathon Build 2026,44.3,8.42,5.234
+2026-07-19 07:30:00,Long Run 14k,long_run,Half Marathon Build 2026,80.6,14.36,5.646
+2026-07-21 07:30:00,Easy 7k,easy,Half Marathon Build 2026,40.0,6.76,5.897
+2026-07-26 07:30:00,Long Run 14k,long_run,Half Marathon Build 2026,83.3,14.43,5.794
+2026-07-28 07:30:00,Intervals 7k,intervals,Half Marathon Build 2026,36.5,6.76,5.421
+2026-07-30 07:30:00,Easy 8k,easy,Half Marathon Build 2026,44.5,7.62,5.893
+2026-08-02 07:30:00,Long Run 17k,long_run,Half Marathon Build 2026,93.4,16.48,5.644
+2026-08-04 07:30:00,Intervals 7k,intervals,Half Marathon Build 2026,39.6,7.27,5.499
+2026-08-06 07:30:00,Tempo 10k,tempo,Half Marathon Build 2026,53.6,10.08,5.311
+2026-08-11 07:30:00,Easy 7k,easy,Half Marathon Build 2026,39.4,6.67,5.932
+2026-08-13 07:30:00,Easy 8k,easy,Half Marathon Build 2026,49.0,8.48,5.772
+2026-08-18 07:30:00,Easy 7k,easy,Half Marathon Build 2026,44.1,7.41,5.949
+2026-08-20 07:30:00,Tempo 8k,tempo,Half Marathon Build 2026,42.9,7.89,5.411
+2026-08-23 07:30:00,Long Run 19k,long_run,Half Marathon Build 2026,109.2,19.24,5.699
+2026-08-25 07:30:00,Easy 6k,easy,Half Marathon Build 2026,34.3,5.86,5.911
+2026-08-27 07:30:00,Easy 10k,easy,Half Marathon Build 2026,56.0,9.77,5.774
+2026-08-30 07:30:00,Long Run 17k,long_run,Half Marathon Build 2026,96.2,16.83,5.729
+2026-09-03 07:30:00,Tempo 10k,tempo,Half Marathon Build 2026,54.1,9.95,5.435
+2026-09-06 07:30:00,Long Run 17k,long_run,Half Marathon Build 2026,97.5,17.04,5.734
+2026-09-08 07:30:00,Intervals 7k,intervals,Half Marathon Build 2026,39.0,7.3,5.288
+2026-09-10 07:30:00,Tempo 6k,tempo,Half Marathon Build 2026,32.4,6.06,5.374
+2026-09-13 07:30:00,Long Run 20k,long_run,Half Marathon Build 2026,117.8,20.25,5.794
+2026-09-15 07:30:00,Intervals 7k,intervals,Half Marathon Build 2026,37.5,7.26,5.207
+2026-09-17 07:30:00,Tempo 7k,tempo,Half Marathon Build 2026,38.5,7.03,5.456
+2026-09-20 07:30:00,Long Run 11k,long_run,Half Marathon Build 2026,62.4,11.16,5.614
+2026-09-22 07:30:00,Easy 7k,easy,Half Marathon Build 2026,39.2,6.7,5.791
+2026-09-24 07:30:00,Tempo 9k,tempo,Half Marathon Build 2026,47.1,8.88,5.325
+2026-09-27 07:30:00,Long Run 11k,long_run,Half Marathon Build 2026,61.8,11.03,5.577
+2026-09-29 07:30:00,Easy 7k,easy,Half Marathon Build 2026,41.8,7.03,5.977
+2026-10-01 07:30:00,Easy 9k,easy,Half Marathon Build 2026,55.5,9.33,5.94
+2026-10-04 07:30:00,Long Run 11k,long_run,Half Marathon Build 2026,61.1,10.59,5.81
+2026-10-06 07:30:00,Easy 6k,easy,Half Marathon Build 2026,33.1,5.54,5.977
+2026-10-11 07:30:00,Long Run 14k,long_run,Half Marathon Build 2026,80.0,14.05,5.672
+2026-10-13 07:30:00,Easy 5k,easy,Half Marathon Build 2026,31.0,5.18,6.036
+2026-10-15 07:30:00,Tempo 9k,tempo,Half Marathon Build 2026,51.7,9.43,5.45
+2026-10-18 07:30:00,Long Run 20k,long_run,Half Marathon Build 2026,112.4,20.18,5.582
+2026-10-20 07:30:00,Easy 6k,easy,Half Marathon Build 2026,37.0,6.14,6.014
+2026-10-22 07:30:00,Tempo 7k,tempo,Half Marathon Build 2026,38.3,7.33,5.249
+2026-10-27 07:30:00,Easy 8k,easy,Half Marathon Build 2026,44.8,7.43,5.97
+2026-10-29 07:30:00,Tempo 10k,tempo,Half Marathon Build 2026,50.4,9.74,5.153
+2026-11-01 07:30:00,Long Run 17k,long_run,Half Marathon Build 2026,95.7,16.85,5.684
+2026-11-03 07:30:00,Easy 7k,easy,Half Marathon Build 2026,40.0,6.74,6.008
+2026-11-05 07:30:00,Easy 8k,easy,Half Marathon Build 2026,46.1,7.77,5.973
+2026-11-10 07:30:00,Intervals 6k,intervals,Half Marathon Build 2026,30.6,5.99,5.168
+2026-11-12 07:30:00,Easy 8k,easy,Half Marathon Build 2026,46.1,7.96,5.787
+2026-11-15 07:30:00,Long Run 19k,long_run,Half Marathon Build 2026,107.3,18.89,5.669
+2026-11-17 07:30:00,Easy 5k,easy,Half Marathon Build 2026,31.3,5.29,6.003
+2026-11-19 07:30:00,Tempo 7k,tempo,Half Marathon Build 2026,37.7,7.15,5.234
+2026-11-22 07:30:00,Long Run 11k,long_run,Half Marathon Build 2026,61.6,11.02,5.565
+2026-11-24 07:30:00,Intervals 6k,intervals,Half Marathon Build 2026,30.9,5.71,5.338
+2026-11-26 07:30:00,Tempo 6k,tempo,Half Marathon Build 2026,32.3,6.19,5.242
+2026-11-29 07:30:00,Long Run 12k,long_run,Half Marathon Build 2026,66.3,11.78,5.621
+2026-12-01 07:30:00,Intervals 5k,intervals,Half Marathon Build 2026,27.3,5.08,5.368
+2026-12-06 07:30:00,Long Run 17k,long_run,Half Marathon Build 2026,94.7,16.93,5.606
+2026-12-08 07:30:00,Easy 6k,easy,Half Marathon Build 2026,35.7,6.04,5.947
+2026-12-10 07:30:00,Tempo 9k,tempo,Half Marathon Build 2026,49.2,9.49,5.18
+2026-12-15 07:30:00,Easy 6k,easy,Half Marathon Build 2026,34.4,5.73,5.978
+2026-12-17 07:30:00,Tempo 8k,tempo,Half Marathon Build 2026,41.2,7.57,5.478
+2026-12-20 07:30:00,Long Run 19k,long_run,Half Marathon Build 2026,105.7,18.5,5.711
+2026-12-22 07:30:00,Intervals 6k,intervals,Half Marathon Build 2026,30.4,5.75,5.279
+2026-12-27 07:30:00,Long Run 18k,long_run,Half Marathon Build 2026,105.9,18.23,5.806

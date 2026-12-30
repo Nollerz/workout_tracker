@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/raw/**/*
+!data/raw/**/.gitkeep
+data/warehouse/*.db
+data/warehouse/*.sqlite
+.DS_Store
